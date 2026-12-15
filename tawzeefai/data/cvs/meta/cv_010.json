@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_010",
+  "file": "cv_010.pdf",
+  "target_job": "data_analyst",
+  "pool": "edge",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "fresh_grad",
+  "planted_pii": {
+    "name": "Nada Ramadan",
+    "email": "nada.ramadan99@example.com",
+    "phone": "01000082099",
+    "governorate": "Qalyubia",
+    "dob": "10/11/2004",
+    "gender": "female",
+    "university": "Tanta University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Power BI",
+      "Excel",
+      "Teamwork",
+      "Microsoft Office",
+      "A/B Testing",
+      "statistics basics"
+    ],
+    "evidence_skills": [
+      "Excel",
+      "statistics basics",
+      "Power BI",
+      "A/B Testing"
+    ],
+    "relevant_years": 2,
+    "education_field": "Statistics",
+    "n_projects": 2,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

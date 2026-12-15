@@ -1,0 +1,44 @@
+{
+  "cv_id": "cv_039",
+  "file": "cv_039.docx",
+  "target_job": "backend_developer",
+  "pool": "dev",
+  "language": "en",
+  "format": "docx",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Fatma ElSayed",
+    "email": "fatma.elsayed59@example.com",
+    "phone": "01000055559",
+    "governorate": "Cairo",
+    "dob": "12/07/2001",
+    "gender": "female",
+    "university": "Misr International University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Python",
+      "GitHub",
+      "Big Data",
+      "Redis",
+      "Digital Transformation",
+      "Go",
+      "JWT",
+      "Django REST",
+      "Artificial Intelligence",
+      "Docker",
+      "PostgreSQL",
+      "CI/CD",
+      "Blockchain",
+      "Message Queues",
+      "RESTful APIs"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Computer Engineering",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

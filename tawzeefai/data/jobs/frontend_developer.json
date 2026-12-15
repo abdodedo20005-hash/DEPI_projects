@@ -1,0 +1,120 @@
+{
+  "job_id": "frontend_developer",
+  "title": "Frontend Developer",
+  "title_ar": "مطور فرونت إند",
+  "department": "Engineering",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Information Systems",
+      "Multimedia"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "JavaScript or TypeScript",
+      "aliases": [
+        "JavaScript",
+        "TypeScript",
+        "ES6"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Modern Frontend Framework",
+      "aliases": [
+        "React",
+        "Vue",
+        "Angular",
+        "Next.js"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "HTML and CSS",
+      "aliases": [
+        "HTML5",
+        "CSS3",
+        "Flexbox",
+        "Grid",
+        "Tailwind",
+        "Sass"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Consuming REST APIs",
+      "aliases": [
+        "fetch",
+        "Axios",
+        "async/await",
+        "REST"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Git",
+      "aliases": [
+        "GitHub",
+        "GitLab",
+        "version control"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build responsive, accessible user interfaces from design mockups",
+    "Integrate frontend screens with backend REST APIs",
+    "Support right-to-left Arabic and left-to-right English layouts",
+    "Write component tests and improve page performance"
+  ],
+  "confusable_with": [
+    "fullstack_developer",
+    "mobile_developer"
+  ],
+  "description_text": "We are looking for a Frontend Developer to build fast, responsive and accessible interfaces for customers across Egypt and the region. You will turn Figma designs into reusable components, connect screens to backend APIs, handle loading and error states gracefully, and make sure every page works in both Arabic (right-to-left) and English. You will collaborate with designers and backend developers, write component tests and help improve performance and accessibility across the product.",
+  "nice_to_have": [
+    {
+      "skill": "Frontend Testing",
+      "aliases": [
+        "Jest",
+        "Cypress",
+        "Testing Library",
+        "Playwright"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Accessibility",
+      "aliases": [
+        "WCAG",
+        "a11y",
+        "ARIA"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Design Tools",
+      "aliases": [
+        "Figma",
+        "Adobe XD"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "State Management",
+      "aliases": [
+        "Redux",
+        "Zustand",
+        "Pinia"
+      ],
+      "mandatory": false
+    }
+  ],
+  "tier": "core"
+}

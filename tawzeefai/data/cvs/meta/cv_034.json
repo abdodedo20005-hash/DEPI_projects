@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_034",
+  "file": "cv_034.docx",
+  "target_job": "ml_engineer",
+  "pool": "edge",
+  "language": "en",
+  "format": "docx",
+  "quality_label": "fresh_grad",
+  "planted_pii": {
+    "name": "Heba Ghanem",
+    "email": "heba.ghanem16@example.com",
+    "phone": "01000064116",
+    "governorate": "Dakahlia",
+    "dob": "20/04/2003",
+    "gender": "female",
+    "university": "Assiut University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "scikit-learn",
+      "FastAPI",
+      "Problem Solving",
+      "AWS",
+      "Git",
+      "Communication"
+    ],
+    "evidence_skills": [
+      "scikit-learn",
+      "FastAPI",
+      "Git",
+      "AWS"
+    ],
+    "relevant_years": 3,
+    "education_field": "Software Engineering",
+    "n_projects": 2,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

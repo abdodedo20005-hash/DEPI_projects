@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_019",
+  "file": "cv_019.docx",
+  "target_job": "data_scientist",
+  "pool": "test",
+  "language": "mixed",
+  "format": "docx",
+  "quality_label": "missing_mandatory",
+  "planted_pii": {
+    "name": "علي ناصر",
+    "email": "ali.nasser62@example.com",
+    "phone": "01000052262",
+    "governorate": "الدقهلية",
+    "dob": "09/02/2002",
+    "gender": "male",
+    "university": "جامعة عين شمس"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "SQL",
+      "Teamwork",
+      "Deep Learning",
+      "Jupyter",
+      "Data Wrangling",
+      "Microsoft Office"
+    ],
+    "evidence_skills": [
+      "Jupyter",
+      "SQL",
+      "Data Wrangling",
+      "Deep Learning"
+    ],
+    "relevant_years": 3,
+    "education_field": "Computer Science",
+    "n_projects": 1,
+    "missing_mandatory": "Machine Learning",
+    "marital_status": "Married",
+    "military_status": "Exempted"
+  }
+}

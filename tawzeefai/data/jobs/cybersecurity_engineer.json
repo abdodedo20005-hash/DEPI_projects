@@ -1,0 +1,121 @@
+{
+  "job_id": "cybersecurity_engineer",
+  "title": "Cybersecurity Engineer",
+  "title_ar": "مهندس أمن سيبراني",
+  "department": "Security",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Networks Engineering"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Network Security",
+      "aliases": [
+        "TCP/IP",
+        "firewalls",
+        "IDS/IPS",
+        "VPN",
+        "Wireshark"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Vulnerability Assessment",
+      "aliases": [
+        "Nessus",
+        "OpenVAS",
+        "Burp Suite",
+        "OWASP Top 10",
+        "penetration testing"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "SIEM and Incident Response",
+      "aliases": [
+        "Splunk",
+        "ELK",
+        "QRadar",
+        "SOC",
+        "incident handling"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Linux and Scripting",
+      "aliases": [
+        "Linux",
+        "Bash",
+        "Python"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Security Standards",
+      "aliases": [
+        "ISO 27001",
+        "NIST",
+        "compliance",
+        "risk assessment"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Cloud Security",
+      "aliases": [
+        "AWS security",
+        "Azure security",
+        "IAM review"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Threat Intelligence",
+      "aliases": [
+        "MITRE ATT&CK",
+        "IOC analysis"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Malware Analysis",
+      "aliases": [
+        "reverse engineering",
+        "sandboxing"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Security Certifications",
+      "aliases": [
+        "CEH",
+        "Security+",
+        "OSCP",
+        "CISSP"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Monitor alerts and investigate security incidents",
+    "Run vulnerability scans and penetration tests and track remediation",
+    "Harden systems and review configurations against standards",
+    "Document findings and advise engineering teams on fixes"
+  ],
+  "description_text": "We are hiring a Cybersecurity Engineer to protect our systems and data. You will monitor alerts in a SIEM, investigate and respond to incidents, run vulnerability assessments and penetration tests, and work with engineers to fix findings. You will help the company meet standards such as ISO 27001 and write clear reports for technical and non-technical readers. Strong networking and Linux fundamentals are essential for this role.",
+  "tier": "catalog",
+  "confusable_with": [
+    "devops_engineer"
+  ]
+}

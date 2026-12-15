@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_043",
+  "file": "cv_043.pdf",
+  "target_job": "backend_developer",
+  "pool": "test",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "missing_mandatory",
+  "planted_pii": {
+    "name": "أحمد السيد",
+    "email": "ahmed.elsayed57@example.com",
+    "phone": "01000062257",
+    "governorate": "الإسكندرية",
+    "dob": "03/03/2002",
+    "gender": "male",
+    "university": "جامعة الإسكندرية"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Teamwork",
+      "CI/CD",
+      "Authentication and Security",
+      "Spring Boot",
+      "GitLab",
+      "Microsoft Office"
+    ],
+    "evidence_skills": [
+      "Spring Boot",
+      "GitLab",
+      "Authentication and Security",
+      "CI/CD"
+    ],
+    "relevant_years": 2,
+    "education_field": "Computer Science",
+    "n_projects": 1,
+    "missing_mandatory": "Backend Programming Language",
+    "marital_status": "Married",
+    "military_status": "Completed"
+  }
+}

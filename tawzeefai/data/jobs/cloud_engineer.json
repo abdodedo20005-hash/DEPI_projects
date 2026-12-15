@@ -1,0 +1,123 @@
+{
+  "job_id": "cloud_engineer",
+  "title": "Cloud Engineer",
+  "title_ar": "مهندس سحابة",
+  "department": "Infrastructure",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Networks Engineering"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Cloud Platform Services",
+      "aliases": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "EC2",
+        "S3",
+        "Lambda",
+        "serverless"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Cloud Networking and Security",
+      "aliases": [
+        "VPC",
+        "subnets",
+        "IAM",
+        "load balancers",
+        "DNS",
+        "security groups"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Infrastructure as Code",
+      "aliases": [
+        "Terraform",
+        "CloudFormation",
+        "Bicep",
+        "ARM templates"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Linux",
+      "aliases": [
+        "Bash",
+        "shell scripting"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Cost Management",
+      "aliases": [
+        "FinOps",
+        "cost optimization",
+        "budgets"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Kubernetes",
+      "aliases": [
+        "EKS",
+        "AKS",
+        "GKE"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Monitoring",
+      "aliases": [
+        "CloudWatch",
+        "Azure Monitor",
+        "Grafana"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Certifications",
+      "aliases": [
+        "AWS Solutions Architect",
+        "AZ-104",
+        "GCP Associate"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Disaster Recovery",
+      "aliases": [
+        "backups",
+        "multi-region",
+        "high availability"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Design and operate secure, highly available cloud environments",
+    "Provision networks, compute and storage with infrastructure as code",
+    "Control cloud spending and right-size resources",
+    "Migrate on-premises workloads to the cloud"
+  ],
+  "description_text": "We are looking for a Cloud Engineer to design and run our cloud environments on AWS or Azure. You will design networks and identity access, provision resources with Terraform or CloudFormation, plan backups and high availability, and keep costs under control. You will lead migrations of on-premises systems to the cloud. Compared with the DevOps Engineer role, the emphasis is on cloud architecture, networking and governance rather than on CI/CD pipelines.",
+  "tier": "catalog",
+  "confusable_with": [
+    "devops_engineer",
+    "mlops_engineer"
+  ]
+}

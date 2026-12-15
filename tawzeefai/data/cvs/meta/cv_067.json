@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_067",
+  "file": "cv_067.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "test",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "missing_mandatory",
+  "planted_pii": {
+    "name": "روان سليمان",
+    "email": "rawan.soliman51@example.com",
+    "phone": "01000039651",
+    "governorate": "أسيوط",
+    "dob": "17/02/2002",
+    "gender": "female",
+    "university": "جامعة الزقازيق"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Marketing Analytics",
+      "SEO Basics",
+      "content calendar",
+      "Communication",
+      "newsletters",
+      "Time Management"
+    ],
+    "evidence_skills": [
+      "Marketing Analytics",
+      "content calendar",
+      "SEO Basics",
+      "newsletters"
+    ],
+    "relevant_years": 2,
+    "education_field": "Commerce",
+    "n_projects": 1,
+    "missing_mandatory": "Digital Campaign Management",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

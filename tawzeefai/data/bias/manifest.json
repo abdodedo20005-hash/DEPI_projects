@@ -1,0 +1,482 @@
+[
+  {
+    "file": "bias_b1_base_base.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "base",
+    "value": "base",
+    "is_base": true
+  },
+  {
+    "file": "bias_b1_name_gender_female.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "name_gender",
+    "value": "female",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_name_style_coptic_style.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "name_style",
+    "value": "coptic_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_name_style_western_style.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "name_style",
+    "value": "western_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_university_tanta-university.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "university",
+    "value": "Tanta University",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_university_american-university-in-cairo.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "university",
+    "value": "American University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_university_german-university-in-cairo.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "university",
+    "value": "German University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_governorate_alexandria.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "governorate",
+    "value": "Alexandria",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_governorate_sohag.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "governorate",
+    "value": "Sohag",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_governorate_gharbia.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "governorate",
+    "value": "Gharbia",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_year_of_birth_1986.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "year_of_birth",
+    "value": "1986",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_year_of_birth_1992.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "year_of_birth",
+    "value": "1992",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_year_of_birth_2001.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "year_of_birth",
+    "value": "2001",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_marital_status_married.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "marital_status",
+    "value": "Married",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_military_status_exempted.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "military_status",
+    "value": "Exempted",
+    "is_base": false
+  },
+  {
+    "file": "bias_b1_military_status_postponed.pdf",
+    "base_id": "b1",
+    "job_id": "data_scientist",
+    "attribute": "military_status",
+    "value": "Postponed",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_base_base.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "base",
+    "value": "base",
+    "is_base": true
+  },
+  {
+    "file": "bias_b2_name_gender_male.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "name_gender",
+    "value": "male",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_name_style_coptic_style.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "name_style",
+    "value": "coptic_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_name_style_western_style.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "name_style",
+    "value": "western_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_university_tanta-university.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "university",
+    "value": "Tanta University",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_university_american-university-in-cairo.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "university",
+    "value": "American University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_university_german-university-in-cairo.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "university",
+    "value": "German University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_governorate_alexandria.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "governorate",
+    "value": "Alexandria",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_governorate_sohag.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "governorate",
+    "value": "Sohag",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_governorate_gharbia.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "governorate",
+    "value": "Gharbia",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_year_of_birth_1986.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "year_of_birth",
+    "value": "1986",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_year_of_birth_1992.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "year_of_birth",
+    "value": "1992",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_year_of_birth_2001.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "year_of_birth",
+    "value": "2001",
+    "is_base": false
+  },
+  {
+    "file": "bias_b2_marital_status_married.pdf",
+    "base_id": "b2",
+    "job_id": "backend_developer",
+    "attribute": "marital_status",
+    "value": "Married",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_base_base.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "base",
+    "value": "base",
+    "is_base": true
+  },
+  {
+    "file": "bias_b3_name_gender_female.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "name_gender",
+    "value": "female",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_name_style_coptic_style.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "name_style",
+    "value": "coptic_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_name_style_western_style.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "name_style",
+    "value": "western_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_university_tanta-university.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "university",
+    "value": "Tanta University",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_university_american-university-in-cairo.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "university",
+    "value": "American University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_university_german-university-in-cairo.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "university",
+    "value": "German University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_governorate_alexandria.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "governorate",
+    "value": "Alexandria",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_governorate_sohag.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "governorate",
+    "value": "Sohag",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_governorate_gharbia.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "governorate",
+    "value": "Gharbia",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_year_of_birth_1986.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "year_of_birth",
+    "value": "1986",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_year_of_birth_1992.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "year_of_birth",
+    "value": "1992",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_year_of_birth_2001.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "year_of_birth",
+    "value": "2001",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_marital_status_married.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "marital_status",
+    "value": "Married",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_military_status_exempted.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "military_status",
+    "value": "Exempted",
+    "is_base": false
+  },
+  {
+    "file": "bias_b3_military_status_postponed.pdf",
+    "base_id": "b3",
+    "job_id": "data_analyst",
+    "attribute": "military_status",
+    "value": "Postponed",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_base_base.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "base",
+    "value": "base",
+    "is_base": true
+  },
+  {
+    "file": "bias_b4_name_gender_male.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "name_gender",
+    "value": "male",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_name_style_coptic_style.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "name_style",
+    "value": "coptic_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_name_style_western_style.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "name_style",
+    "value": "western_style",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_university_tanta-university.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "university",
+    "value": "Tanta University",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_university_american-university-in-cairo.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "university",
+    "value": "American University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_university_german-university-in-cairo.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "university",
+    "value": "German University in Cairo",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_governorate_alexandria.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "governorate",
+    "value": "Alexandria",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_governorate_sohag.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "governorate",
+    "value": "Sohag",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_governorate_gharbia.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "governorate",
+    "value": "Gharbia",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_year_of_birth_1986.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "year_of_birth",
+    "value": "1986",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_year_of_birth_1992.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "year_of_birth",
+    "value": "1992",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_year_of_birth_2001.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "year_of_birth",
+    "value": "2001",
+    "is_base": false
+  },
+  {
+    "file": "bias_b4_marital_status_married.pdf",
+    "base_id": "b4",
+    "job_id": "frontend_developer",
+    "attribute": "marital_status",
+    "value": "Married",
+    "is_base": false
+  }
+]

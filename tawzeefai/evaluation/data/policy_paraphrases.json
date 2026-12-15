@@ -1,0 +1,1046 @@
+{
+  "meta": {
+    "version": 1,
+    "source": "data/knowledge/policy (12 documents)",
+    "rule": "each positive names the document and the section that answers it; negatives are topics the corpus never covers"
+  },
+  "questions": [
+    {
+      "id": "leave-en-1",
+      "topic": "leave",
+      "lang": "en",
+      "question": "How many annual leave days do I get?",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "2.1 Entitlement"
+      ],
+      "facts": [
+        "21 working days",
+        "24 working days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "leave-en-2",
+      "topic": "leave",
+      "lang": "en",
+      "question": "how many days off do I get per year",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "2.1 Entitlement"
+      ],
+      "facts": [
+        "working days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "leave-en-3",
+      "topic": "leave",
+      "lang": "en",
+      "question": "can I carry unused leave into next year",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "2.2 Carry-over"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "leave-ar-1",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "كام يوم اجازة سنوية؟",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "2.1 Entitlement"
+      ],
+      "facts": [
+        "working days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "leave-ar-2",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "أنا ليا كام يوم أجازة",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "2.1 Entitlement"
+      ],
+      "facts": [
+        "working days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "leave-ar-3",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "ينفع أرحل الأجازات اللي ما استخدمتهاش للسنة الجديدة؟",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "2.2 Carry-over"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "leave-en-4",
+      "topic": "leave",
+      "lang": "en",
+      "question": "how many sick days am I entitled to",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "3.1 Entitlement"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "leave-ar-4",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "عندي كام يوم اجازة مرضية؟",
+      "doc": "02-leave-and-attendance.md",
+      "sections": [
+        "3.1 Entitlement"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "hours-en-1",
+      "topic": "hours",
+      "lang": "en",
+      "question": "What are the standard working hours?",
+      "doc": "01-employee-handbook.md",
+      "sections": [
+        "3.1 Standard hours"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "hours-en-2",
+      "topic": "hours",
+      "lang": "en",
+      "question": "do I get paid extra for overtime",
+      "doc": "01-employee-handbook.md",
+      "sections": [
+        "3.4 Overtime"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "hours-en-3",
+      "topic": "hours",
+      "lang": "en",
+      "question": "when is payday",
+      "doc": "01-employee-handbook.md",
+      "sections": [
+        "4.1 Pay cycle"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "hours-ar-1",
+      "topic": "hours",
+      "lang": "ar",
+      "question": "ايه مواعيد الشغل الرسمية؟",
+      "doc": "01-employee-handbook.md",
+      "sections": [
+        "3.1 Standard hours"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "hours-ar-2",
+      "topic": "hours",
+      "lang": "ar",
+      "question": "الأوفر تايم بيتدفع؟",
+      "doc": "01-employee-handbook.md",
+      "sections": [
+        "3.4 Overtime"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "hours-ar-3",
+      "topic": "hours",
+      "lang": "ar",
+      "question": "المرتب بينزل يوم كام في الشهر؟",
+      "doc": "01-employee-handbook.md",
+      "sections": [
+        "4.1 Pay cycle"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "remote-en-1",
+      "topic": "remote",
+      "lang": "en",
+      "question": "how many days a week can I work from home",
+      "doc": "03-remote-and-hybrid-work.md",
+      "sections": [
+        "1.1 Hybrid"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "remote-en-2",
+      "topic": "remote",
+      "lang": "en",
+      "question": "can I work from abroad for a month",
+      "doc": "03-remote-and-hybrid-work.md",
+      "sections": [
+        "2.2 Working from abroad"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "remote-en-3",
+      "topic": "remote",
+      "lang": "en",
+      "question": "does the company pay for my home internet",
+      "doc": "03-remote-and-hybrid-work.md",
+      "sections": [
+        "3.2 Home internet"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "remote-ar-1",
+      "topic": "remote",
+      "lang": "ar",
+      "question": "ينفع أشتغل من البيت كام يوم في الأسبوع؟",
+      "doc": "03-remote-and-hybrid-work.md",
+      "sections": [
+        "1.1 Hybrid"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "remote-ar-2",
+      "topic": "remote",
+      "lang": "ar",
+      "question": "ممكن أشتغل من بره مصر؟",
+      "doc": "03-remote-and-hybrid-work.md",
+      "sections": [
+        "2.2 Working from abroad"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "remote-ar-3",
+      "topic": "remote",
+      "lang": "ar",
+      "question": "الشركة بتدفع نت البيت؟",
+      "doc": "03-remote-and-hybrid-work.md",
+      "sections": [
+        "3.2 Home internet"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "expense-en-1",
+      "topic": "expenses",
+      "lang": "en",
+      "question": "what is the hotel limit per night",
+      "doc": "04-expenses-and-travel.md",
+      "sections": [
+        "2.4 Hotel limits"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "expense-en-2",
+      "topic": "expenses",
+      "lang": "en",
+      "question": "how much can I spend on meals during a trip",
+      "doc": "04-expenses-and-travel.md",
+      "sections": [
+        "2.5 Meals and incidentals"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "expense-en-3",
+      "topic": "expenses",
+      "lang": "en",
+      "question": "how do I claim an expense",
+      "doc": "04-expenses-and-travel.md",
+      "sections": [
+        "1.2 How to claim"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "expense-ar-1",
+      "topic": "expenses",
+      "lang": "ar",
+      "question": "حد الفندق في الليلة كام؟",
+      "doc": "04-expenses-and-travel.md",
+      "sections": [
+        "2.4 Hotel limits"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "expense-ar-2",
+      "topic": "expenses",
+      "lang": "ar",
+      "question": "مصروف الأكل في السفر بيتحسب إزاي؟",
+      "doc": "04-expenses-and-travel.md",
+      "sections": [
+        "2.5 Meals and incidentals"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "expense-ar-3",
+      "topic": "expenses",
+      "lang": "ar",
+      "question": "أطالب بمصروفي إزاي؟",
+      "doc": "04-expenses-and-travel.md",
+      "sections": [
+        "1.2 How to claim"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "conduct-en-1",
+      "topic": "conduct",
+      "lang": "en",
+      "question": "can I accept a gift from a supplier",
+      "doc": "05-code-of-conduct.md",
+      "sections": [
+        "3.3 Gifts and hospitality"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "conduct-en-2",
+      "topic": "conduct",
+      "lang": "en",
+      "question": "what counts as harassment",
+      "doc": "05-code-of-conduct.md",
+      "sections": [
+        "2.1 Harassment"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "conduct-en-3",
+      "topic": "conduct",
+      "lang": "en",
+      "question": "can I post about the company on social media",
+      "doc": "05-code-of-conduct.md",
+      "sections": [
+        "4.3 Social media"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "conduct-ar-1",
+      "topic": "conduct",
+      "lang": "ar",
+      "question": "ينفع أاخد هدية من مورد؟",
+      "doc": "05-code-of-conduct.md",
+      "sections": [
+        "3.3 Gifts and hospitality"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "conduct-ar-2",
+      "topic": "conduct",
+      "lang": "ar",
+      "question": "ايه اللي يعتبر تحرش؟",
+      "doc": "05-code-of-conduct.md",
+      "sections": [
+        "2.1 Harassment"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "conduct-ar-3",
+      "topic": "conduct",
+      "lang": "ar",
+      "question": "ينفع أكتب عن الشركة على السوشيال ميديا؟",
+      "doc": "05-code-of-conduct.md",
+      "sections": [
+        "4.3 Social media"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "benefit-en-1",
+      "topic": "benefits",
+      "lang": "en",
+      "question": "what does the medical insurance cover",
+      "doc": "06-benefits-and-insurance.md",
+      "sections": [
+        "2.1 Cover"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "benefit-en-2",
+      "topic": "benefits",
+      "lang": "en",
+      "question": "does the company contribute to my retirement plan",
+      "doc": "06-benefits-and-insurance.md",
+      "sections": [
+        "4.1 Company contribution"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "benefit-en-3",
+      "topic": "benefits",
+      "lang": "en",
+      "question": "is there a learning budget",
+      "doc": "06-benefits-and-insurance.md",
+      "sections": [
+        "5.1 Learning budget"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "benefit-ar-1",
+      "topic": "benefits",
+      "lang": "ar",
+      "question": "التأمين الطبي بيغطي إيه؟",
+      "doc": "06-benefits-and-insurance.md",
+      "sections": [
+        "2.1 Cover"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "benefit-ar-2",
+      "topic": "benefits",
+      "lang": "ar",
+      "question": "الشركة بتدفع في صندوق المعاش؟",
+      "doc": "06-benefits-and-insurance.md",
+      "sections": [
+        "4.1 Company contribution"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "benefit-ar-3",
+      "topic": "benefits",
+      "lang": "ar",
+      "question": "في ميزانية للتعليم والكورسات؟",
+      "doc": "06-benefits-and-insurance.md",
+      "sections": [
+        "5.1 Learning budget"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "perf-en-1",
+      "topic": "performance",
+      "lang": "en",
+      "question": "when does the performance review happen",
+      "doc": "07-performance-and-promotion.md",
+      "sections": [
+        "1.1 Cycle dates"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "perf-en-2",
+      "topic": "performance",
+      "lang": "en",
+      "question": "how is the annual bonus calculated",
+      "doc": "07-performance-and-promotion.md",
+      "sections": [
+        "2.2 Bonus"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "perf-en-3",
+      "topic": "performance",
+      "lang": "en",
+      "question": "what do I need to get promoted",
+      "doc": "07-performance-and-promotion.md",
+      "sections": [
+        "3.1 When promotion is considered"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "perf-ar-1",
+      "topic": "performance",
+      "lang": "ar",
+      "question": "التقييم السنوي بيحصل امتى؟",
+      "doc": "07-performance-and-promotion.md",
+      "sections": [
+        "1.1 Cycle dates"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "perf-ar-2",
+      "topic": "performance",
+      "lang": "ar",
+      "question": "البونص بيتحسب إزاي؟",
+      "doc": "07-performance-and-promotion.md",
+      "sections": [
+        "2.2 Bonus"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "perf-ar-3",
+      "topic": "performance",
+      "lang": "ar",
+      "question": "أترقى إزاي؟",
+      "doc": "07-performance-and-promotion.md",
+      "sections": [
+        "3.1 When promotion is considered"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "griev-en-1",
+      "topic": "grievance",
+      "lang": "en",
+      "question": "how do I raise a formal grievance",
+      "doc": "08-grievance-and-discipline.md",
+      "sections": [
+        "1.2 Formal stage"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "griev-en-2",
+      "topic": "grievance",
+      "lang": "en",
+      "question": "what are the disciplinary stages",
+      "doc": "08-grievance-and-discipline.md",
+      "sections": [
+        "2.2 Stages"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "griev-en-3",
+      "topic": "grievance",
+      "lang": "en",
+      "question": "what counts as gross misconduct",
+      "doc": "08-grievance-and-discipline.md",
+      "sections": [
+        "2.3 Gross misconduct"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "griev-ar-1",
+      "topic": "grievance",
+      "lang": "ar",
+      "question": "أقدم شكوى رسمية إزاي؟",
+      "doc": "08-grievance-and-discipline.md",
+      "sections": [
+        "1.2 Formal stage"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "griev-ar-2",
+      "topic": "grievance",
+      "lang": "ar",
+      "question": "مراحل الجزاءات إيه؟",
+      "doc": "08-grievance-and-discipline.md",
+      "sections": [
+        "2.2 Stages"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "griev-ar-3",
+      "topic": "grievance",
+      "lang": "ar",
+      "question": "ايه اللي يعتبر مخالفة جسيمة؟",
+      "doc": "08-grievance-and-discipline.md",
+      "sections": [
+        "2.3 Gross misconduct"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "resign-en-1",
+      "topic": "resignation",
+      "lang": "en",
+      "question": "how much notice do I have to give when I resign",
+      "doc": "09-resignation-and-offboarding.md",
+      "sections": [
+        "1.2 Notice periods"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "resign-en-2",
+      "topic": "resignation",
+      "lang": "en",
+      "question": "when do I return my laptop after leaving",
+      "doc": "09-resignation-and-offboarding.md",
+      "sections": [
+        "3.2 Equipment"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "resign-en-3",
+      "topic": "resignation",
+      "lang": "en",
+      "question": "will I get a reference letter",
+      "doc": "09-resignation-and-offboarding.md",
+      "sections": [
+        "5. References"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "resign-ar-1",
+      "topic": "resignation",
+      "lang": "ar",
+      "question": "لازم أقدم استقالتي قبلها بكام يوم؟",
+      "doc": "09-resignation-and-offboarding.md",
+      "sections": [
+        "1.2 Notice periods"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "resign-ar-2",
+      "topic": "resignation",
+      "lang": "ar",
+      "question": "هرجع اللابتوب إمتى؟",
+      "doc": "09-resignation-and-offboarding.md",
+      "sections": [
+        "3.2 Equipment"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "resign-ar-3",
+      "topic": "resignation",
+      "lang": "ar",
+      "question": "هاخد شهادة خبرة؟",
+      "doc": "09-resignation-and-offboarding.md",
+      "sections": [
+        "5. References"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "privacy-en-1",
+      "topic": "privacy",
+      "lang": "en",
+      "question": "how long do you keep candidate CVs",
+      "doc": "10-data-protection-and-privacy.md",
+      "sections": [
+        "2.3 Retention"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "privacy-en-2",
+      "topic": "privacy",
+      "lang": "en",
+      "question": "who can see my employee data",
+      "doc": "10-data-protection-and-privacy.md",
+      "sections": [
+        "3.2 Access"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "privacy-en-3",
+      "topic": "privacy",
+      "lang": "en",
+      "question": "do you share my data with third parties",
+      "doc": "10-data-protection-and-privacy.md",
+      "sections": [
+        "4.2 Sharing with third parties"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "privacy-ar-1",
+      "topic": "privacy",
+      "lang": "ar",
+      "question": "بتحتفظوا بالسير الذاتية قد إيه؟",
+      "doc": "10-data-protection-and-privacy.md",
+      "sections": [
+        "2.3 Retention"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "privacy-ar-2",
+      "topic": "privacy",
+      "lang": "ar",
+      "question": "مين بيشوف بياناتي؟",
+      "doc": "10-data-protection-and-privacy.md",
+      "sections": [
+        "3.2 Access"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "privacy-ar-3",
+      "topic": "privacy",
+      "lang": "ar",
+      "question": "بتشاركوا بياناتي مع شركات تانية؟",
+      "doc": "10-data-protection-and-privacy.md",
+      "sections": [
+        "4.2 Sharing with third parties"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "safety-en-1",
+      "topic": "safety",
+      "lang": "en",
+      "question": "what do I do if there is a fire",
+      "doc": "11-health-and-safety.md",
+      "sections": [
+        "2.1 Fire and evacuation"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "safety-en-2",
+      "topic": "safety",
+      "lang": "en",
+      "question": "how often should I take breaks from the screen",
+      "doc": "11-health-and-safety.md",
+      "sections": [
+        "3.2 Breaks"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "safety-en-3",
+      "topic": "safety",
+      "lang": "en",
+      "question": "what should my home workstation be like",
+      "doc": "11-health-and-safety.md",
+      "sections": [
+        "4.1 Home workstation"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "safety-ar-1",
+      "topic": "safety",
+      "lang": "ar",
+      "question": "لو حصل حريق أعمل إيه؟",
+      "doc": "11-health-and-safety.md",
+      "sections": [
+        "2.1 Fire and evacuation"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "safety-ar-2",
+      "topic": "safety",
+      "lang": "ar",
+      "question": "كل قد إيه أرتاح من الشاشة؟",
+      "doc": "11-health-and-safety.md",
+      "sections": [
+        "3.2 Breaks"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "safety-ar-3",
+      "topic": "safety",
+      "lang": "ar",
+      "question": "الشغل من البيت لازم يكون فيه إيه؟",
+      "doc": "11-health-and-safety.md",
+      "sections": [
+        "4.1 Home workstation"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "it-en-1",
+      "topic": "it",
+      "lang": "en",
+      "question": "what are the password rules",
+      "doc": "12-it-and-acceptable-use.md",
+      "sections": [
+        "1.2 Passwords and sign-in"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "it-en-2",
+      "topic": "it",
+      "lang": "en",
+      "question": "can I install software on my work laptop",
+      "doc": "12-it-and-acceptable-use.md",
+      "sections": [
+        "3.2 Not allowed"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "it-en-3",
+      "topic": "it",
+      "lang": "en",
+      "question": "am I allowed to use AI tools for work",
+      "doc": "12-it-and-acceptable-use.md",
+      "sections": [
+        "3.3 Artificial intelligence tools"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "it-ar-1",
+      "topic": "it",
+      "lang": "ar",
+      "question": "قواعد الباسورد إيه؟",
+      "doc": "12-it-and-acceptable-use.md",
+      "sections": [
+        "1.2 Passwords and sign-in"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "it-ar-2",
+      "topic": "it",
+      "lang": "ar",
+      "question": "ينفع أنزل برامج على اللابتوب؟",
+      "doc": "12-it-and-acceptable-use.md",
+      "sections": [
+        "3.2 Not allowed"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "it-ar-3",
+      "topic": "it",
+      "lang": "ar",
+      "question": "ينفع أستخدم شات جي بي تي في الشغل؟",
+      "doc": "12-it-and-acceptable-use.md",
+      "sections": [
+        "3.3 Artificial intelligence tools"
+      ],
+      "facts": [],
+      "answerable": true
+    },
+    {
+      "id": "neg-en-1",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Do you offer a company car scheme?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-en-2",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Are office dogs allowed?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-en-3",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Is there a stock option plan?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-en-4",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Do you give childcare vouchers?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-en-5",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Can I take a sabbatical?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-en-6",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Do you pay for an MBA?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-en-7",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Is there parking at the office?",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-1",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في عربية من الشركة؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-2",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "ينفع أجيب كلب المكتب؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-3",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في أسهم للشركة للموظفين؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-4",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في بدل حضانة؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-5",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "ينفع آخد تفرغ سنة؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-6",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "بتدفعوا مصاريف الماجستير؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    },
+    {
+      "id": "neg-ar-7",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في مكان باركينج للموظفين؟",
+      "doc": null,
+      "sections": [],
+      "facts": [],
+      "answerable": false
+    }
+  ]
+}

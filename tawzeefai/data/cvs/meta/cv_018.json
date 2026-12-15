@@ -1,0 +1,42 @@
+{
+  "cv_id": "cv_018",
+  "file": "cv_018.pdf",
+  "target_job": "data_scientist",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "طارق فهمي",
+    "email": "tarek.fahmy04@example.com",
+    "phone": "01000007304",
+    "governorate": "الشرقية",
+    "dob": "03/11/2002",
+    "gender": "male",
+    "university": "جامعة عين شمس"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Communication",
+      "Data Wrangling",
+      "Python",
+      "Teamwork",
+      "Cloud Platforms",
+      "Statistics and Probability",
+      "feature engineering"
+    ],
+    "evidence_skills": [
+      "Python",
+      "Statistics and Probability",
+      "feature engineering",
+      "Data Wrangling",
+      "Cloud Platforms"
+    ],
+    "relevant_years": 3,
+    "education_field": "Engineering",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": "Postponed"
+  }
+}

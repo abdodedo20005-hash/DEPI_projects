@@ -1,0 +1,38 @@
+{
+  "cv_id": "cv_007",
+  "file": "cv_007.pdf",
+  "target_job": "data_analyst",
+  "pool": "test",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "missing_mandatory",
+  "planted_pii": {
+    "name": "دينا ناصر",
+    "email": "dina.nasser76@example.com",
+    "phone": "01000071176",
+    "governorate": "الشرقية",
+    "dob": "20/02/2002",
+    "gender": "female",
+    "university": "جامعة المستقبل في مصر"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Data Studio",
+      "ETL",
+      "statistics basics",
+      "Time Management",
+      "Problem Solving"
+    ],
+    "evidence_skills": [
+      "statistics basics",
+      "Data Studio",
+      "ETL"
+    ],
+    "relevant_years": 2,
+    "education_field": "Commerce",
+    "n_projects": 1,
+    "missing_mandatory": "SQL",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "job_id": "backend_developer",
+  "title": "Backend Developer",
+  "title_ar": "مطور باك إند",
+  "department": "Engineering",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Backend Programming Language",
+      "aliases": [
+        "Python",
+        "Java",
+        "Node.js",
+        "C#",
+        ".NET",
+        "Go"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "REST API Design",
+      "aliases": [
+        "RESTful APIs",
+        "FastAPI",
+        "Django REST",
+        "Spring Boot",
+        "Express"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Relational Databases",
+      "aliases": [
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server",
+        "SQL"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Authentication and Security",
+      "aliases": [
+        "JWT",
+        "OAuth",
+        "RBAC",
+        "password hashing"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Git",
+      "aliases": [
+        "GitHub",
+        "GitLab",
+        "version control"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Design and implement REST APIs for web and mobile clients",
+    "Model data and write efficient queries on relational databases",
+    "Implement authentication, authorization and input validation",
+    "Write automated tests and maintain service documentation"
+  ],
+  "confusable_with": [
+    "fullstack_developer",
+    "qa_automation_engineer"
+  ],
+  "description_text": "We are hiring a Backend Developer to build the services behind our web and mobile products. You will design REST APIs, model data in a relational database, implement authentication and role-based access control, and write tests that keep releases safe. You will work closely with frontend developers and product managers, review code from teammates and take part in on-call rotation for the services you own. We value clean, well-tested code and clear API documentation more than familiarity with any single framework.",
+  "nice_to_have": [
+    {
+      "skill": "Docker",
+      "aliases": [
+        "containers",
+        "Docker Compose"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Caching",
+      "aliases": [
+        "Redis",
+        "Memcached"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Message Queues",
+      "aliases": [
+        "RabbitMQ",
+        "Kafka",
+        "Celery"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "CI/CD",
+      "aliases": [
+        "GitHub Actions",
+        "Jenkins",
+        "GitLab CI"
+      ],
+      "mandatory": false
+    }
+  ],
+  "tier": "core"
+}

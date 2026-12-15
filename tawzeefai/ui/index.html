@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TawzeefAI - HR screening assistant</title>
+<meta name="description" content="TawzeefAI: explainable CV screening, ranked shortlists and cited HR policy answers. The AI recommends, HR decides." />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M21 19v-1a4 4 0 0 0-3-3.9M16.5 3.1a3.5 3.5 0 0 1 0 6.8"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H8l-5 3 1.4-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-rank" viewBox="0 0 24 24"><path d="M4 20V9M10 20V4M16 20v-6M22 20H2"/><circle cx="4" cy="6" r="0"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M7 3v4M17 3v4M3 9h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8.2-8 9-4.5-.8-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 7 19.4l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 7l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3V3a2 2 0 1 1 4 0v.1A1.7 1.7 0 0 0 17 4.6l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 11h.1a2 2 0 1 1 0 4z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l-5-5 5-5M5 12h10"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l9 17H3z"/><path d="M12 9v5M12 17.5v.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h7M8 11h7"/></symbol>
+</svg>
+
+<!-- ============================ login ============================ -->
+<section id="login" class="auth">
+  <div class="auth-brand">
+    <div class="brand-mark lg"><span>T</span></div>
+    <h1>TawzeefAI</h1>
+    <p class="tagline">Explainable CV screening, ranked shortlists and cited HR policy answers.</p>
+    <ul class="auth-points">
+      <li><svg class="ico"><use href="#i-shield"/></svg><div><strong>Blind screening</strong><span>Names, contact details and graduation years never reach the scorer.</span></div></li>
+      <li><svg class="ico"><use href="#i-check"/></svg><div><strong>No automatic rejection</strong><span>Every low score goes to a human, with the reasons written down.</span></div></li>
+      <li><svg class="ico"><use href="#i-book"/></svg><div><strong>Answers with sources</strong><span>Policy answers cite the handbook page, or say the answer is not there.</span></div></li>
+    </ul>
+    <p class="auth-foot">Synthetic demo data only. The AI recommends, HR decides.</p>
+  </div>
+
+  <div class="auth-panel">
+    <form id="login-form" class="card auth-card" autocomplete="on">
+      <h2 id="auth-title">Sign in</h2>
+      <p class="muted" id="auth-sub">Use a demo account or your own candidate account.</p>
+      <label class="field" id="login-email-field"><span>Email</span><input id="login-email" type="email" name="email" required placeholder="name@example.com" autocomplete="username" /></label>
+      <label class="field"><span>Password</span><input id="login-password" type="password" name="password" required placeholder="Your password" autocomplete="current-password" /></label>
+      <label class="field hidden" id="login-name-field"><span>Full name</span><input id="login-name" type="text" name="full_name" placeholder="Your full name" autocomplete="name" /></label>
+      <p class="form-error hidden" id="login-error"></p>
+      <button class="btn primary block" id="login-submit" type="submit">Sign in</button>
+      <div id="auth-controls" class="auth-switch">
+        <span id="auth-switch-text">New here?</span>
+        <button type="button" class="link" id="auth-switch">Create a candidate account</button>
+      </div>
+      <button type="button" class="link hidden" id="password-reset">Forgot password?</button>
+      <div class="demo-accounts" id="demo-accounts">
+        <span>Demo accounts (password from <code>SEED_PASSWORD</code>):</span>
+        <div class="chips" id="demo-chips"></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============================ app shell ============================ -->
+<div id="shell" class="shell hidden">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><span>T</span></div>
+      <div class="brand-text"><strong>TawzeefAI</strong><small>HR screening</small></div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sidebar-foot">
+      <div class="user-chip" id="user-chip"></div>
+      <button class="btn ghost block" id="logout"><svg class="ico"><use href="#i-logout"/></svg>Sign out</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-text">
+        <h1 id="page-title">Dashboard</h1>
+        <p id="page-sub"></p>
+      </div>
+      <div class="topbar-actions" id="page-actions"></div>
+    </header>
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="modal-root"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

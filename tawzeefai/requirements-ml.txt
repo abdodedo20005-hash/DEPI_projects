@@ -1,0 +1,3 @@
+# Optional pieces the default pipeline never needs.
+sentence-transformers      # real embeddings for the RAG index and the semantic skill fallback (set FAKE_EMBEDDINGS=false)
+anthropic                  # LLM_PROVIDER=anthropic instead of the free OpenAI-compatible chain

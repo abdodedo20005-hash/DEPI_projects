@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_028",
+  "file": "cv_028.pdf",
+  "target_job": "ml_engineer",
+  "pool": "dev",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "فاطمة ناصر",
+    "email": "fatma.nasser26@example.com",
+    "phone": "01000055226",
+    "governorate": "الغربية",
+    "dob": "09/10/2002",
+    "gender": "female",
+    "university": "جامعة حلوان"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "GitHub",
+      "Teamwork",
+      "Microsoft Office",
+      "Keras"
+    ],
+    "evidence_skills": [
+      "Keras",
+      "GitHub"
+    ],
+    "relevant_years": 2,
+    "education_field": "Agriculture",
+    "n_projects": 0,
+    "missing_mandatory": "MLOps and Model Deployment",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

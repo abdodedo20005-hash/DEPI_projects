@@ -1,0 +1,117 @@
+{
+  "job_id": "fullstack_developer",
+  "title": "Full-Stack Developer",
+  "title_ar": "مطور فول ستاك",
+  "department": "Engineering",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Frontend Framework",
+      "aliases": [
+        "React",
+        "Vue",
+        "Angular",
+        "Next.js"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Backend Framework",
+      "aliases": [
+        "Node.js",
+        "Express",
+        "Django",
+        "FastAPI",
+        "Spring Boot",
+        "ASP.NET"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Databases",
+      "aliases": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "SQL"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "REST API Design",
+      "aliases": [
+        "RESTful APIs",
+        "GraphQL"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Git",
+      "aliases": [
+        "GitHub",
+        "GitLab",
+        "version control"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "TypeScript",
+      "aliases": [
+        "TS"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Docker",
+      "aliases": [
+        "containers",
+        "Docker Compose"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Automated Testing",
+      "aliases": [
+        "Jest",
+        "pytest",
+        "Cypress"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Deployment",
+      "aliases": [
+        "AWS",
+        "Vercel",
+        "Heroku",
+        "DigitalOcean"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build complete features from database schema to user interface",
+    "Design and consume REST APIs",
+    "Deploy and monitor applications",
+    "Review code and keep documentation up to date"
+  ],
+  "description_text": "We are looking for a Full-Stack Developer who can own features end to end. You will design database tables, build backend APIs, create the user interface in a modern frontend framework, and deploy the result. You will work in a small team where flexibility matters more than deep specialization in one layer. Compared with specialist frontend or backend roles, breadth across the whole web stack is the key requirement here.",
+  "tier": "catalog",
+  "confusable_with": [
+    "backend_developer",
+    "frontend_developer"
+  ]
+}

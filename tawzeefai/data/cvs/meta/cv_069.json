@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_069",
+  "file": "cv_069.docx",
+  "target_job": "marketing_specialist",
+  "pool": "test",
+  "language": "ar",
+  "format": "docx",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "علي فاروق",
+    "email": "ali.farouk53@example.com",
+    "phone": "01000020753",
+    "governorate": "القليوبية",
+    "dob": "06/03/2002",
+    "gender": "male",
+    "university": "جامعة القاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Problem Solving",
+      "Teamwork",
+      "SEO Basics",
+      "copywriting"
+    ],
+    "evidence_skills": [
+      "SEO Basics",
+      "copywriting"
+    ],
+    "relevant_years": 1,
+    "education_field": "Law",
+    "n_projects": 0,
+    "missing_mandatory": "Digital Campaign Management",
+    "marital_status": "Married",
+    "military_status": "Exempted"
+  }
+}

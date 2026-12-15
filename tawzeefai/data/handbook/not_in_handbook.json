@@ -1,0 +1,50 @@
+[
+  {
+    "id": "N01",
+    "topic": "stock options",
+    "q_en": "Does the company offer stock options?",
+    "q_ar": "الشركة بتدّي أسهم أو stock options؟"
+  },
+  {
+    "id": "N02",
+    "topic": "sabbatical leave",
+    "q_en": "Can I take a sabbatical leave?",
+    "q_ar": "أقدر آخد إجازة سنة تفرّغ (sabbatical)؟"
+  },
+  {
+    "id": "N03",
+    "topic": "relocation allowance",
+    "q_en": "Is there a relocation allowance if I move to another city?",
+    "q_ar": "فيه بدل انتقال لو اتنقلت مدينة تانية؟"
+  },
+  {
+    "id": "N04",
+    "topic": "company car",
+    "q_en": "Does the company provide a company car?",
+    "q_ar": "الشركة بتوفّر عربية للموظفين؟"
+  },
+  {
+    "id": "N05",
+    "topic": "gym membership",
+    "q_en": "Is a gym membership covered?",
+    "q_ar": "اشتراك الجيم متغطّي؟"
+  },
+  {
+    "id": "N06",
+    "topic": "childcare allowance",
+    "q_en": "Does the company pay a childcare or nursery allowance?",
+    "q_ar": "فيه بدل حضانة؟"
+  },
+  {
+    "id": "N07",
+    "topic": "degree reimbursement",
+    "q_en": "Will the company pay for my master's degree?",
+    "q_ar": "الشركة هتدفع مصاريف الماجستير؟"
+  },
+  {
+    "id": "N08",
+    "topic": "adoption leave",
+    "q_en": "Is there leave for adopting a child?",
+    "q_ar": "فيه إجازة لتبنّي طفل؟"
+  }
+]

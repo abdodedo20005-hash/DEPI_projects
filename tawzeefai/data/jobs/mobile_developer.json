@@ -1,0 +1,122 @@
+{
+  "job_id": "mobile_developer",
+  "title": "Mobile Developer",
+  "title_ar": "مطور تطبيقات موبايل",
+  "department": "Engineering",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Mobile Framework",
+      "aliases": [
+        "Flutter",
+        "React Native",
+        "Android SDK",
+        "SwiftUI",
+        "Jetpack Compose"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Mobile Programming Language",
+      "aliases": [
+        "Dart",
+        "Kotlin",
+        "Swift",
+        "Java",
+        "TypeScript"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "REST API Integration",
+      "aliases": [
+        "Dio",
+        "Retrofit",
+        "Axios",
+        "JSON parsing"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "State Management",
+      "aliases": [
+        "Bloc",
+        "Provider",
+        "Riverpod",
+        "Redux",
+        "MVVM"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Local Storage",
+      "aliases": [
+        "SQLite",
+        "Room",
+        "Hive",
+        "SharedPreferences"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Firebase",
+      "aliases": [
+        "Firestore",
+        "FCM push notifications",
+        "Firebase Auth"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "App Store Publishing",
+      "aliases": [
+        "Google Play",
+        "App Store",
+        "TestFlight"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Mobile CI/CD",
+      "aliases": [
+        "Fastlane",
+        "Codemagic",
+        "GitHub Actions"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Mobile Testing",
+      "aliases": [
+        "widget testing",
+        "Espresso",
+        "XCTest"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build and maintain Android and iOS apps",
+    "Integrate apps with backend APIs and handle offline cases",
+    "Publish releases and respond to store reviews and crash reports",
+    "Work with designers to deliver smooth, responsive interfaces"
+  ],
+  "description_text": "We are hiring a Mobile Developer to build and maintain our customer-facing apps for Android and iOS. You will implement screens from design files, integrate with REST APIs, manage app state and local storage, and handle push notifications and offline behavior. You will own releases to the app stores and monitor crashes and performance. Experience with a cross-platform framework such as Flutter or React Native is welcome alongside native experience.",
+  "tier": "catalog",
+  "confusable_with": [
+    "frontend_developer"
+  ]
+}

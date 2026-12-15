@@ -1,0 +1,117 @@
+{
+  "job_id": "qa_automation_engineer",
+  "title": "QA Automation Engineer",
+  "title_ar": "مهندس اختبار آلي",
+  "department": "Quality",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Test Automation Frameworks",
+      "aliases": [
+        "Selenium",
+        "Cypress",
+        "Playwright",
+        "Appium"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Programming for Testing",
+      "aliases": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "API Testing",
+      "aliases": [
+        "Postman",
+        "REST Assured",
+        "pytest",
+        "SoapUI"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Test Design",
+      "aliases": [
+        "test plans",
+        "test cases",
+        "regression testing",
+        "boundary value analysis"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Bug Tracking",
+      "aliases": [
+        "Jira",
+        "bug reports",
+        "defect lifecycle"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "CI Integration",
+      "aliases": [
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Performance Testing",
+      "aliases": [
+        "JMeter",
+        "k6",
+        "Locust"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "BDD",
+      "aliases": [
+        "Cucumber",
+        "Gherkin",
+        "Behave"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Mobile Testing",
+      "aliases": [
+        "Appium",
+        "device farms"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Design test plans and automated regression suites",
+    "Automate API and UI tests and run them in CI",
+    "Report and triage defects with clear reproduction steps",
+    "Work with developers to improve testability"
+  ],
+  "description_text": "We are hiring a QA Automation Engineer to keep our releases stable. You will design test strategies, write automated UI and API tests, run them in the CI pipeline and report defects with clear reproduction steps. You will work with developers early in the cycle to improve testability and reduce regressions. This is an engineering role in quality: scripting skills and a sharp eye for edge cases matter more than familiarity with any single tool.",
+  "tier": "catalog",
+  "confusable_with": [
+    "backend_developer"
+  ]
+}

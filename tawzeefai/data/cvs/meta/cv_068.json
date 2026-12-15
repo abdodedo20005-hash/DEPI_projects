@@ -1,0 +1,46 @@
+{
+  "cv_id": "cv_068",
+  "file": "cv_068.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf_complex",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Nour ElSayed",
+    "email": "nour.elsayed71@example.com",
+    "phone": "01000050771",
+    "governorate": "Dakahlia",
+    "dob": "28/05/2000",
+    "gender": "female",
+    "university": "American University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Agile",
+      "Social Media Management",
+      "Big Data",
+      "Design Tools",
+      "campaign reporting",
+      "marketing automation",
+      "Meta Ads",
+      "on-page SEO",
+      "copywriting",
+      "Arabic content",
+      "Artificial Intelligence",
+      "community management",
+      "creator partnerships",
+      "Salesforce",
+      "Digital Transformation",
+      "Google Analytics",
+      "keyword research"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Mass Communication",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

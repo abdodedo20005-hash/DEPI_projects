@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_052",
+  "file": "cv_052.pdf",
+  "target_job": "frontend_developer",
+  "pool": "dev",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "رنا منصور",
+    "email": "rana.mansour15@example.com",
+    "phone": "01000055015",
+    "governorate": "أسيوط",
+    "dob": "19/06/2004",
+    "gender": "female",
+    "university": "جامعة المستقبل في مصر"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Communication",
+      "Microsoft Office",
+      "REST",
+      "GitLab"
+    ],
+    "evidence_skills": [
+      "REST",
+      "GitLab"
+    ],
+    "relevant_years": 1,
+    "education_field": "Law",
+    "n_projects": 0,
+    "missing_mandatory": "HTML and CSS",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

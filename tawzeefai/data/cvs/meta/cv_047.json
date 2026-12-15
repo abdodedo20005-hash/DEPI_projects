@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_047",
+  "file": "cv_047.pdf",
+  "target_job": "backend_developer",
+  "pool": "edge",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "career_changer",
+  "planted_pii": {
+    "name": "رنا شحاتة",
+    "email": "rana.shehata40@example.com",
+    "phone": "01000049740",
+    "governorate": "القاهرة",
+    "dob": "10/04/1997",
+    "gender": "female",
+    "university": "جامعة الزقازيق"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Problem Solving",
+      "containers",
+      "MySQL",
+      "Git",
+      "Teamwork",
+      "JWT"
+    ],
+    "evidence_skills": [
+      "JWT",
+      "Git",
+      "MySQL",
+      "containers"
+    ],
+    "relevant_years": 3,
+    "education_field": "Tourism",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

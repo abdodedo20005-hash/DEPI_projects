@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_057",
+  "file": "cv_057.pdf",
+  "target_job": "frontend_developer",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "ياسمين غانم",
+    "email": "yasmin.ghanem63@example.com",
+    "phone": "01000089363",
+    "governorate": "سوهاج",
+    "dob": "11/01/2003",
+    "gender": "female",
+    "university": "الجامعة الأمريكية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "HTML and CSS",
+      "Teamwork",
+      "React",
+      "Microsoft Office"
+    ],
+    "evidence_skills": [
+      "React",
+      "HTML and CSS"
+    ],
+    "relevant_years": 1,
+    "education_field": "Agriculture",
+    "n_projects": 0,
+    "missing_mandatory": "JavaScript or TypeScript",
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

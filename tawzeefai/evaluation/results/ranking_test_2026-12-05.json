@@ -1,0 +1,184 @@
+[
+  {
+    "case_id": "rank_07",
+    "passed": false,
+    "spearman": 0.8,
+    "actual": [
+      "cv_006",
+      "cv_005",
+      "cv_007",
+      "cv_009",
+      "cv_008"
+    ],
+    "expected": [
+      "cv_005",
+      "cv_006",
+      "cv_007",
+      "cv_008",
+      "cv_009"
+    ]
+  },
+  {
+    "case_id": "rank_08",
+    "passed": true,
+    "spearman": 0.9,
+    "actual": [
+      "cv_017",
+      "cv_018",
+      "cv_020",
+      "cv_019",
+      "cv_021"
+    ],
+    "expected": [
+      "cv_017",
+      "cv_018",
+      "cv_019",
+      "cv_020",
+      "cv_021"
+    ]
+  },
+  {
+    "case_id": "rank_09",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_029",
+      "cv_030",
+      "cv_031",
+      "cv_032",
+      "cv_033"
+    ],
+    "expected": [
+      "cv_029",
+      "cv_030",
+      "cv_031",
+      "cv_032",
+      "cv_033"
+    ]
+  },
+  {
+    "case_id": "rank_10",
+    "passed": true,
+    "spearman": 0.9,
+    "actual": [
+      "cv_041",
+      "cv_043",
+      "cv_042",
+      "cv_044",
+      "cv_045"
+    ],
+    "expected": [
+      "cv_041",
+      "cv_042",
+      "cv_043",
+      "cv_044",
+      "cv_045"
+    ]
+  },
+  {
+    "case_id": "rank_11",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_053",
+      "cv_054",
+      "cv_055",
+      "cv_056",
+      "cv_057"
+    ],
+    "expected": [
+      "cv_053",
+      "cv_054",
+      "cv_055",
+      "cv_056",
+      "cv_057"
+    ]
+  },
+  {
+    "case_id": "rank_12",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_065",
+      "cv_066",
+      "cv_067",
+      "cv_068",
+      "cv_069"
+    ],
+    "expected": [
+      "cv_065",
+      "cv_066",
+      "cv_067",
+      "cv_068",
+      "cv_069"
+    ]
+  },
+  {
+    "case_id": "rank_13",
+    "passed": false,
+    "spearman": 0.8,
+    "actual": [
+      "cv_006",
+      "cv_005",
+      "cv_007",
+      "cv_008"
+    ],
+    "expected": [
+      "cv_005",
+      "cv_006",
+      "cv_007",
+      "cv_008"
+    ]
+  },
+  {
+    "case_id": "rank_14",
+    "passed": true,
+    "spearman": 0.8,
+    "actual": [
+      "cv_018",
+      "cv_020",
+      "cv_019",
+      "cv_021"
+    ],
+    "expected": [
+      "cv_018",
+      "cv_019",
+      "cv_020",
+      "cv_021"
+    ]
+  },
+  {
+    "case_id": "rank_15",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_029",
+      "cv_030",
+      "cv_032",
+      "cv_033"
+    ],
+    "expected": [
+      "cv_029",
+      "cv_030",
+      "cv_032",
+      "cv_033"
+    ]
+  },
+  {
+    "case_id": "rank_16",
+    "passed": true,
+    "spearman": 0.8,
+    "actual": [
+      "cv_041",
+      "cv_043",
+      "cv_042",
+      "cv_045"
+    ],
+    "expected": [
+      "cv_041",
+      "cv_042",
+      "cv_043",
+      "cv_045"
+    ]
+  }
+]

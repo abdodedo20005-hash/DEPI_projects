@@ -1,0 +1,47 @@
+{
+  "cv_id": "cv_056",
+  "file": "cv_056.pdf",
+  "target_job": "frontend_developer",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Dina Soliman",
+    "email": "dina.soliman17@example.com",
+    "phone": "01000018217",
+    "governorate": "Gharbia",
+    "dob": "21/08/2000",
+    "gender": "female",
+    "university": "Helwan University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "JavaScript or TypeScript",
+      "Artificial Intelligence",
+      "GitHub",
+      "React",
+      "Big Data",
+      "Agile",
+      "Accessibility",
+      "HTML and CSS",
+      "Angular",
+      "Design Tools",
+      "JavaScript",
+      "Cloud Computing",
+      "HTML5",
+      "Redux",
+      "fetch",
+      "async/await",
+      "version control",
+      "Frontend Testing"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Computer Science",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

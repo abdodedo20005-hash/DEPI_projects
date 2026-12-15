@@ -1,0 +1,46 @@
+{
+  "cv_id": "cv_005",
+  "file": "cv_005.pdf",
+  "target_job": "data_analyst",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf_complex",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Hassan Habib",
+    "email": "hassan.habib91@example.com",
+    "phone": "01000077591",
+    "governorate": "Minya",
+    "dob": "14/07/2001",
+    "gender": "male",
+    "university": "Alexandria University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "PostgreSQL",
+      "experimentation",
+      "Descriptive Statistics",
+      "Problem Solving",
+      "Google Sheets",
+      "Data Visualization",
+      "Teamwork",
+      "Python",
+      "Google Analytics"
+    ],
+    "evidence_skills": [
+      "PostgreSQL",
+      "Data Visualization",
+      "Google Sheets",
+      "Descriptive Statistics",
+      "experimentation",
+      "Google Analytics",
+      "Python"
+    ],
+    "relevant_years": 4,
+    "education_field": "Statistics",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Postponed"
+  }
+}

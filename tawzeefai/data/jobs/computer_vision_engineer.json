@@ -1,0 +1,122 @@
+{
+  "job_id": "computer_vision_engineer",
+  "title": "Computer Vision Engineer",
+  "title_ar": "مهندس رؤية حاسوبية",
+  "department": "AI Engineering",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Electronics and Communications",
+      "Biomedical Engineering"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Python",
+      "aliases": [
+        "NumPy"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Computer Vision Fundamentals",
+      "aliases": [
+        "OpenCV",
+        "image processing",
+        "feature extraction",
+        "camera geometry"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Deep Learning Frameworks",
+      "aliases": [
+        "PyTorch",
+        "TensorFlow",
+        "Keras"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "CNN and Detection Models",
+      "aliases": [
+        "CNN",
+        "ResNet",
+        "YOLO",
+        "U-Net",
+        "object detection",
+        "image segmentation"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Dataset Annotation and Augmentation",
+      "aliases": [
+        "CVAT",
+        "Labelme",
+        "Albumentations",
+        "data augmentation"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Model Optimization for Edge",
+      "aliases": [
+        "ONNX",
+        "TensorRT",
+        "OpenVINO",
+        "quantization",
+        "Jetson"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Video Analytics",
+      "aliases": [
+        "object tracking",
+        "video processing",
+        "DeepSORT"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Vision Transformers",
+      "aliases": [
+        "ViT",
+        "DETR",
+        "SAM"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Medical Imaging",
+      "aliases": [
+        "DICOM",
+        "MRI",
+        "X-ray"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Train and evaluate models for detection, classification and segmentation",
+    "Build annotation and augmentation pipelines for image and video datasets",
+    "Optimize models for real-time inference on servers or edge devices",
+    "Analyze failure cases and improve robustness to lighting and camera conditions"
+  ],
+  "description_text": "We are hiring a Computer Vision Engineer to build systems that understand images and video, such as defect detection, document analysis and medical image support. You will train convolutional and transformer-based models, build annotation and augmentation pipelines, and optimize models to run in real time. You will analyze failure cases carefully and measure performance with task-appropriate metrics. The role focuses on visual data; text and language modeling experience is not required.",
+  "tier": "catalog",
+  "confusable_with": [
+    "ai_research_scientist",
+    "ml_engineer"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_064",
+  "file": "cv_064.docx",
+  "target_job": "marketing_specialist",
+  "pool": "dev",
+  "language": "mixed",
+  "format": "docx",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "خالد ناصر",
+    "email": "khaled.nasser21@example.com",
+    "phone": "01000023521",
+    "governorate": "الجيزة",
+    "dob": "23/01/2004",
+    "gender": "male",
+    "university": "جامعة القاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Microsoft Office",
+      "Social Media Management",
+      "Problem Solving",
+      "campaign reporting"
+    ],
+    "evidence_skills": [
+      "campaign reporting",
+      "Social Media Management"
+    ],
+    "relevant_years": 1,
+    "education_field": "Agriculture",
+    "n_projects": 0,
+    "missing_mandatory": "Content Writing",
+    "marital_status": "Single",
+    "military_status": "Completed"
+  }
+}

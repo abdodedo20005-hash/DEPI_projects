@@ -1,0 +1,113 @@
+{
+  "job_id": "marketing_specialist",
+  "title": "Digital Marketing Specialist",
+  "title_ar": "أخصائي تسويق رقمي",
+  "department": "Marketing",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Marketing",
+      "Business Administration",
+      "Mass Communication",
+      "Commerce"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Digital Campaign Management",
+      "aliases": [
+        "Meta Ads",
+        "Facebook Ads",
+        "Instagram Ads",
+        "Google Ads",
+        "TikTok Ads",
+        "paid social"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Content Writing",
+      "aliases": [
+        "copywriting",
+        "Arabic content",
+        "English content",
+        "content strategy"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Marketing Analytics",
+      "aliases": [
+        "Google Analytics",
+        "GA4",
+        "Meta Business Suite",
+        "campaign reporting"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Social Media Management",
+      "aliases": [
+        "community management",
+        "content calendar"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "SEO Basics",
+      "aliases": [
+        "on-page SEO",
+        "keyword research"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Plan, launch and optimize paid campaigns on social and search platforms",
+    "Write Arabic and English copy for ads, posts and landing pages",
+    "Track campaign KPIs and report results with clear recommendations",
+    "Manage the monthly content calendar across social channels"
+  ],
+  "confusable_with": [],
+  "description_text": "We are hiring a Digital Marketing Specialist to grow our brand and generate qualified leads. You will plan and run paid campaigns on Meta, Google and TikTok, write bilingual Arabic and English copy, manage the monthly content calendar and report results with clear numbers and recommendations. You will work with sales and design teams, test creative variations, and adjust budgets based on performance. Experience with the Egyptian and wider MENA audience is a plus.",
+  "nice_to_have": [
+    {
+      "skill": "Email Marketing",
+      "aliases": [
+        "Mailchimp",
+        "newsletters",
+        "marketing automation"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Design Tools",
+      "aliases": [
+        "Canva",
+        "Adobe Photoshop",
+        "Adobe Illustrator"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "CRM Tools",
+      "aliases": [
+        "HubSpot",
+        "Zoho",
+        "Salesforce"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Influencer Marketing",
+      "aliases": [
+        "creator partnerships"
+      ],
+      "mandatory": false
+    }
+  ],
+  "tier": "core"
+}

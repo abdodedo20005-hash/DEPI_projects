@@ -1,0 +1,124 @@
+{
+  "job_id": "ai_engineer",
+  "title": "AI Engineer (LLM Applications)",
+  "title_ar": "مهندس ذكاء اصطناعي (تطبيقات النماذج اللغوية)",
+  "department": "AI Engineering",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Data Science"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Python",
+      "aliases": [
+        "FastAPI",
+        "asyncio"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "LLM APIs and Prompt Engineering",
+      "aliases": [
+        "OpenAI API",
+        "Claude API",
+        "Gemini API",
+        "function calling",
+        "prompt design",
+        "structured outputs"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "RAG and Vector Databases",
+      "aliases": [
+        "LangChain",
+        "LlamaIndex",
+        "FAISS",
+        "pgvector",
+        "Chroma",
+        "embeddings",
+        "semantic search"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "REST API Development",
+      "aliases": [
+        "FastAPI",
+        "Flask",
+        "API design"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "LLM Evaluation",
+      "aliases": [
+        "RAGAS",
+        "guardrails",
+        "hallucination testing",
+        "offline evaluation"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Agent Frameworks",
+      "aliases": [
+        "LangGraph",
+        "AutoGen",
+        "CrewAI",
+        "tool use",
+        "multi-agent"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Model Fine-tuning",
+      "aliases": [
+        "LoRA",
+        "PEFT",
+        "Hugging Face"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Docker",
+      "aliases": [
+        "containers"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Platforms",
+      "aliases": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build LLM-powered features such as chat assistants, document Q&A and agents",
+    "Design retrieval pipelines, prompts and guardrails, and measure answer quality",
+    "Integrate model APIs into backend services with logging, caching and cost control",
+    "Evaluate and iterate on systems using test sets and user feedback"
+  ],
+  "description_text": "We are hiring an AI Engineer to build products on top of large language models. You will design retrieval-augmented generation pipelines, write and test prompts, connect models to tools and internal data, and build the APIs that serve them. Quality is central: you will create evaluation sets, measure hallucinations and keep cost and latency under control. This role uses existing foundation models through APIs and open-source models; it does not require training new models from scratch, which distinguishes it from the research and classical ML roles.",
+  "tier": "catalog",
+  "confusable_with": [
+    "data_scientist",
+    "ml_engineer",
+    "nlp_engineer"
+  ]
+}

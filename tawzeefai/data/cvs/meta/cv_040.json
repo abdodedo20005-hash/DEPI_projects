@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_040",
+  "file": "cv_040.pdf",
+  "target_job": "backend_developer",
+  "pool": "dev",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "محمود زكي",
+    "email": "mahmoud.zaki49@example.com",
+    "phone": "01000010249",
+    "governorate": "الغربية",
+    "dob": "01/05/2002",
+    "gender": "male",
+    "university": "جامعة المستقبل في مصر"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Git",
+      "Microsoft Office",
+      "Node.js",
+      "Communication"
+    ],
+    "evidence_skills": [
+      "Node.js",
+      "Git"
+    ],
+    "relevant_years": 1,
+    "education_field": "Tourism",
+    "n_projects": 0,
+    "missing_mandatory": "REST API Design",
+    "marital_status": "Single",
+    "military_status": "Postponed"
+  }
+}

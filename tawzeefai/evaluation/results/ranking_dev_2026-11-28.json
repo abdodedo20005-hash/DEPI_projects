@@ -1,0 +1,104 @@
+[
+  {
+    "case_id": "rank_01",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_001",
+      "cv_002",
+      "cv_003",
+      "cv_004"
+    ],
+    "expected": [
+      "cv_001",
+      "cv_002",
+      "cv_003",
+      "cv_004"
+    ]
+  },
+  {
+    "case_id": "rank_02",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_013",
+      "cv_014",
+      "cv_015",
+      "cv_016"
+    ],
+    "expected": [
+      "cv_013",
+      "cv_014",
+      "cv_015",
+      "cv_016"
+    ]
+  },
+  {
+    "case_id": "rank_03",
+    "passed": true,
+    "spearman": 0.8,
+    "actual": [
+      "cv_025",
+      "cv_027",
+      "cv_026",
+      "cv_028"
+    ],
+    "expected": [
+      "cv_025",
+      "cv_026",
+      "cv_027",
+      "cv_028"
+    ]
+  },
+  {
+    "case_id": "rank_04",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_037",
+      "cv_038",
+      "cv_039",
+      "cv_040"
+    ],
+    "expected": [
+      "cv_037",
+      "cv_038",
+      "cv_039",
+      "cv_040"
+    ]
+  },
+  {
+    "case_id": "rank_05",
+    "passed": true,
+    "spearman": 0.8,
+    "actual": [
+      "cv_049",
+      "cv_051",
+      "cv_050",
+      "cv_052"
+    ],
+    "expected": [
+      "cv_049",
+      "cv_050",
+      "cv_051",
+      "cv_052"
+    ]
+  },
+  {
+    "case_id": "rank_06",
+    "passed": true,
+    "spearman": 1.0,
+    "actual": [
+      "cv_061",
+      "cv_062",
+      "cv_063",
+      "cv_064"
+    ],
+    "expected": [
+      "cv_061",
+      "cv_062",
+      "cv_063",
+      "cv_064"
+    ]
+  }
+]

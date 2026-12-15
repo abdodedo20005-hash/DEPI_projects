@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_031",
+  "file": "cv_031.pdf",
+  "target_job": "ml_engineer",
+  "pool": "test",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "missing_mandatory",
+  "planted_pii": {
+    "name": "نور سالم",
+    "email": "nour.salem56@example.com",
+    "phone": "01000051856",
+    "governorate": "الإسكندرية",
+    "dob": "28/12/2002",
+    "gender": "female",
+    "university": "جامعة حلوان"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "model serving",
+      "Git",
+      "Communication",
+      "LangChain",
+      "Problem Solving",
+      "FastAPI"
+    ],
+    "evidence_skills": [
+      "Git",
+      "FastAPI",
+      "model serving",
+      "LangChain"
+    ],
+    "relevant_years": 3,
+    "education_field": "Computer Engineering",
+    "n_projects": 1,
+    "missing_mandatory": "Machine Learning",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

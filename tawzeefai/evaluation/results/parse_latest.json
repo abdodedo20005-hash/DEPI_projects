@@ -1,0 +1,515 @@
+{
+  "summary": {
+    "cvs": 72,
+    "skill_recall": 0.998,
+    "skill_precision": 0.998,
+    "mean_years_error": 0.11,
+    "education_field_accuracy": 0.833
+  },
+  "rows": [
+    {
+      "cv_id": "cv_001",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_002",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_003",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_004",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_005",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_006",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_007",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_008",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_009",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_010",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 1,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_011",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_012",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_013",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_014",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_015",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_016",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_017",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_018",
+      "recall": 0.8571428571428571,
+      "precision": 0.8571428571428571,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_019",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_020",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_021",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_022",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 2,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_023",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_024",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_025",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_026",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_027",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_028",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_029",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_030",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_031",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_032",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_033",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_034",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 2,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_035",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_036",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_037",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_038",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_039",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_040",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_041",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_042",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_043",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_044",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_045",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_046",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 1,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_047",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_048",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_049",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_050",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_051",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_052",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_053",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_054",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_055",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_056",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_057",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_058",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 1,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_059",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_060",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_061",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_062",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_063",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_064",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_065",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_066",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_067",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_068",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_069",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_070",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 1,
+      "field_ok": true
+    },
+    {
+      "cv_id": "cv_071",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0,
+      "field_ok": false
+    },
+    {
+      "cv_id": "cv_072",
+      "recall": 1.0,
+      "precision": 1.0,
+      "years_error": 0.0,
+      "field_ok": true
+    }
+  ]
+}

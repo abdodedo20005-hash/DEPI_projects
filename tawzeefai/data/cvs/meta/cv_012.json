@@ -1,0 +1,46 @@
+{
+  "cv_id": "cv_012",
+  "file": "cv_012.pdf",
+  "target_job": "data_analyst",
+  "pool": "edge",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "overqualified",
+  "planted_pii": {
+    "name": "آية طه",
+    "email": "aya.taha20@example.com",
+    "phone": "01000018420",
+    "governorate": "الإسكندرية",
+    "dob": "12/09/1996",
+    "gender": "female",
+    "university": "جامعة المستقبل في مصر"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "experimentation",
+      "SQL Server",
+      "Descriptive Statistics",
+      "Problem Solving",
+      "data cleaning pipelines",
+      "Microsoft Office",
+      "Data Visualization",
+      "Google Sheets",
+      "Python"
+    ],
+    "evidence_skills": [
+      "SQL Server",
+      "Data Visualization",
+      "Google Sheets",
+      "Descriptive Statistics",
+      "Python",
+      "experimentation",
+      "data cleaning pipelines"
+    ],
+    "relevant_years": 9,
+    "education_field": "Commerce",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

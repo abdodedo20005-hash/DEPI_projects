@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_066",
+  "file": "cv_066.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "طارق رمضان",
+    "email": "tarek.ramadan76@example.com",
+    "phone": "01000000276",
+    "governorate": "الإسكندرية",
+    "dob": "14/01/2001",
+    "gender": "male",
+    "university": "الجامعة الألمانية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "CRM Tools",
+      "Microsoft Office",
+      "Marketing Analytics",
+      "copywriting",
+      "paid social",
+      "Problem Solving"
+    ],
+    "evidence_skills": [
+      "paid social",
+      "copywriting",
+      "Marketing Analytics",
+      "CRM Tools"
+    ],
+    "relevant_years": 2,
+    "education_field": "Commerce",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Postponed"
+  }
+}

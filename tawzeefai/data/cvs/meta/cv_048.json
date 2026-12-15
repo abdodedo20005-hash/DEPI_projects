@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_048",
+  "file": "cv_048.pdf",
+  "target_job": "backend_developer",
+  "pool": "edge",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "overqualified",
+  "planted_pii": {
+    "name": "روان منصور",
+    "email": "rawan.mansour79@example.com",
+    "phone": "01000042179",
+    "governorate": "أسيوط",
+    "dob": "09/07/1995",
+    "gender": "female",
+    "university": "جامعة حلوان"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "MySQL",
+      "Teamwork",
+      "GitLab",
+      "REST API Design",
+      "Backend Programming Language",
+      "Time Management",
+      "RBAC",
+      "Memcached",
+      "containers",
+      "Message Queues"
+    ],
+    "evidence_skills": [
+      "Backend Programming Language",
+      "REST API Design",
+      "MySQL",
+      "RBAC",
+      "GitLab",
+      "Memcached",
+      "containers",
+      "Message Queues"
+    ],
+    "relevant_years": 9,
+    "education_field": "Computer Science",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

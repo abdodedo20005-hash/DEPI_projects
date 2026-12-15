@@ -1,0 +1,125 @@
+{
+  "job_id": "ai_research_scientist",
+  "title": "AI Research Scientist",
+  "title_ar": "باحث ذكاء اصطناعي",
+  "department": "AI Research",
+  "seniority": "senior",
+  "min_years": 3,
+  "education": {
+    "level": "master",
+    "fields": [
+      "Computer Science",
+      "Artificial Intelligence",
+      "Mathematics",
+      "Statistics",
+      "Electrical Engineering"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Deep Learning Theory and Methods",
+      "aliases": [
+        "neural networks",
+        "optimization",
+        "transformers",
+        "representation learning"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Research Publications",
+      "aliases": [
+        "peer-reviewed papers",
+        "NeurIPS",
+        "ICML",
+        "ACL",
+        "CVPR",
+        "arXiv"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "PyTorch or JAX",
+      "aliases": [
+        "PyTorch",
+        "JAX",
+        "TensorFlow"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Mathematical Foundations",
+      "aliases": [
+        "linear algebra",
+        "probability",
+        "calculus",
+        "optimization theory"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Experimental Design and Ablations",
+      "aliases": [
+        "ablation studies",
+        "reproducibility",
+        "benchmarking",
+        "baselines"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Generative Models",
+      "aliases": [
+        "diffusion models",
+        "GANs",
+        "LLM pretraining",
+        "VAEs"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Reinforcement Learning",
+      "aliases": [
+        "RLHF",
+        "policy gradient",
+        "Q-learning"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Distributed Training",
+      "aliases": [
+        "DeepSpeed",
+        "DDP",
+        "multi-GPU",
+        "FSDP"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Scientific Writing",
+      "aliases": [
+        "technical writing",
+        "LaTeX",
+        "literature review"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Propose and test new model architectures and training methods",
+    "Run rigorous experiments with baselines and ablations and report results honestly",
+    "Write papers and internal technical reports",
+    "Review recent literature and turn promising ideas into prototypes"
+  ],
+  "description_text": "We are hiring an AI Research Scientist to advance our core modeling capabilities. You will read and reproduce recent papers, propose new methods, run rigorous experiments with proper baselines and ablations, and publish results. A strong mathematical background and a track record of research output are expected, usually through a master's or PhD degree. This role is about creating new methods, not about productionizing models or building applications, which are handled by the engineering teams.",
+  "tier": "catalog",
+  "confusable_with": [
+    "computer_vision_engineer",
+    "data_scientist",
+    "nlp_engineer"
+  ]
+}

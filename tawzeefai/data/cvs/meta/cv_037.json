@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_037",
+  "file": "cv_037.pdf",
+  "target_job": "backend_developer",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Ahmed Gaber",
+    "email": "ahmed.gaber31@example.com",
+    "phone": "01000002531",
+    "governorate": "Alexandria",
+    "dob": "10/10/2001",
+    "gender": "male",
+    "university": "Zagazig University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Teamwork",
+      "Caching",
+      "GitHub",
+      "password hashing",
+      "Relational Databases",
+      "Java",
+      "Express",
+      "CI/CD",
+      "containers",
+      "Communication"
+    ],
+    "evidence_skills": [
+      "Java",
+      "Express",
+      "Relational Databases",
+      "password hashing",
+      "GitHub",
+      "Caching",
+      "CI/CD",
+      "containers"
+    ],
+    "relevant_years": 4,
+    "education_field": "Information Systems",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Exempted"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_065",
+  "file": "cv_065.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Hagar Taha",
+    "email": "hagar.taha52@example.com",
+    "phone": "01000043652",
+    "governorate": "Sharqia",
+    "dob": "06/05/2000",
+    "gender": "female",
+    "university": "Cairo University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "CRM Tools",
+      "SEO Basics",
+      "Teamwork",
+      "Social Media Management",
+      "Mailchimp",
+      "Adobe Illustrator",
+      "Communication",
+      "Marketing Analytics",
+      "Google Ads",
+      "Arabic content"
+    ],
+    "evidence_skills": [
+      "Google Ads",
+      "Arabic content",
+      "Marketing Analytics",
+      "Social Media Management",
+      "SEO Basics",
+      "Adobe Illustrator",
+      "Mailchimp",
+      "CRM Tools"
+    ],
+    "relevant_years": 4,
+    "education_field": "Mass Communication",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

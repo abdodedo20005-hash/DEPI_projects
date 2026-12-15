@@ -1,0 +1,120 @@
+{
+  "job_id": "data_engineer",
+  "title": "Data Engineer",
+  "title_ar": "مهندس بيانات",
+  "department": "Data",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Statistics"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "SQL",
+      "aliases": [
+        "PostgreSQL",
+        "MySQL",
+        "T-SQL",
+        "query optimization"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Python",
+      "aliases": [
+        "PySpark",
+        "Pandas"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "ETL and ELT Pipelines",
+      "aliases": [
+        "Airflow",
+        "dbt",
+        "Talend",
+        "data pipelines",
+        "workflow orchestration"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Data Warehousing",
+      "aliases": [
+        "BigQuery",
+        "Snowflake",
+        "Redshift",
+        "star schema",
+        "dimensional modeling"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Big Data Processing",
+      "aliases": [
+        "Spark",
+        "Hadoop",
+        "Kafka",
+        "distributed processing"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Cloud Platforms",
+      "aliases": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Docker",
+      "aliases": [
+        "containers"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Data Quality Tools",
+      "aliases": [
+        "Great Expectations",
+        "data validation",
+        "data lineage"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Stream Processing",
+      "aliases": [
+        "Kafka Streams",
+        "Flink",
+        "real-time pipelines"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build reliable batch and streaming pipelines that load data into the warehouse",
+    "Model warehouse tables so analysts and data scientists can query them efficiently",
+    "Monitor pipelines, handle failures and enforce data quality checks",
+    "Optimize storage and query cost and performance"
+  ],
+  "description_text": "We are looking for a Data Engineer to build the platform that analysts and data scientists depend on. You will design and operate batch and streaming pipelines, model the data warehouse, enforce data quality, and tune performance and cost. You will work in SQL and Python with orchestration tools such as Airflow and processing engines such as Spark. This role builds and maintains data infrastructure; it does not focus on dashboards or on training machine learning models.",
+  "tier": "catalog",
+  "confusable_with": [
+    "data_analyst",
+    "ml_engineer",
+    "mlops_engineer"
+  ]
+}

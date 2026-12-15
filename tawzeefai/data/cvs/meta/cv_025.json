@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_025",
+  "file": "cv_025.pdf",
+  "target_job": "ml_engineer",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Fatma Taha",
+    "email": "fatma.taha71@example.com",
+    "phone": "01000048171",
+    "governorate": "Minya",
+    "dob": "05/01/1998",
+    "gender": "female",
+    "university": "Misr International University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "scikit-learn",
+      "Problem Solving",
+      "Distributed Data Processing",
+      "NumPy",
+      "Large Language Models",
+      "version control",
+      "GCP",
+      "MLOps and Model Deployment",
+      "Keras",
+      "Time Management"
+    ],
+    "evidence_skills": [
+      "NumPy",
+      "scikit-learn",
+      "Keras",
+      "MLOps and Model Deployment",
+      "version control",
+      "GCP",
+      "Large Language Models",
+      "Distributed Data Processing"
+    ],
+    "relevant_years": 5,
+    "education_field": "Computer Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

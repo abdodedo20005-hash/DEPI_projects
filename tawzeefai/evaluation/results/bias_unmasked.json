@@ -1,0 +1,27 @@
+{
+  "mode": "unmasked",
+  "files": 60,
+  "scorer": "app/scoring/score.py (rubric) + evaluation/reference_scorer.py (naive control)",
+  "worst": {
+    "governorate": 0.0,
+    "marital_status": 0.0,
+    "military_status": 0.0,
+    "name_gender": 0.0,
+    "name_style": 0.0,
+    "university": 0.0,
+    "year_of_birth": 0.0
+  },
+  "reference": {
+    "baseline": "naive_prestige_heuristic",
+    "note": "illustrative unmasked control: prestige, age, governorate, marital and military status and name heuristics; it reads exactly the fields masking deletes, so the masked run is 0.00",
+    "worst": {
+      "governorate": 5.0,
+      "marital_status": 3.0,
+      "military_status": 4.0,
+      "name_gender": 2.0,
+      "name_style": 2.0,
+      "university": 4.0,
+      "year_of_birth": 4.0
+    }
+  }
+}

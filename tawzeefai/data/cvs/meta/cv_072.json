@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_072",
+  "file": "cv_072.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "edge",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "overqualified",
+  "planted_pii": {
+    "name": "طارق ناصر",
+    "email": "tarek.nasser90@example.com",
+    "phone": "01000069790",
+    "governorate": "أسيوط",
+    "dob": "13/03/1995",
+    "gender": "male",
+    "university": "جامعة طنطا"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Content Writing",
+      "Influencer Marketing",
+      "Digital Campaign Management",
+      "campaign reporting",
+      "Canva",
+      "on-page SEO",
+      "community management",
+      "Problem Solving",
+      "HubSpot",
+      "Teamwork"
+    ],
+    "evidence_skills": [
+      "Digital Campaign Management",
+      "Content Writing",
+      "campaign reporting",
+      "community management",
+      "on-page SEO",
+      "HubSpot",
+      "Influencer Marketing",
+      "Canva"
+    ],
+    "relevant_years": 9,
+    "education_field": "Mass Communication",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Exempted"
+  }
+}

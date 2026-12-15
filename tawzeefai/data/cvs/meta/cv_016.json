@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_016",
+  "file": "cv_016.pdf",
+  "target_job": "data_scientist",
+  "pool": "dev",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "سارة جابر",
+    "email": "sara.gaber40@example.com",
+    "phone": "01000028940",
+    "governorate": "المنيا",
+    "dob": "13/09/2002",
+    "gender": "female",
+    "university": "جامعة الإسكندرية"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Python",
+      "PostgreSQL",
+      "Communication",
+      "Time Management"
+    ],
+    "evidence_skills": [
+      "PostgreSQL",
+      "Python"
+    ],
+    "relevant_years": 2,
+    "education_field": "Arts",
+    "n_projects": 0,
+    "missing_mandatory": "Statistics and Probability",
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

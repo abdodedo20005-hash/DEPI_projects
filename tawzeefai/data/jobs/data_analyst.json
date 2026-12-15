@@ -1,0 +1,101 @@
+{
+  "job_id": "data_analyst",
+  "title": "Data Analyst",
+  "title_ar": "محلل بيانات",
+  "department": "Data",
+  "seniority": "mid",
+  "min_years": 2,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Statistics",
+      "Mathematics",
+      "Business Information Systems",
+      "Commerce"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "SQL",
+      "aliases": [
+        "PostgreSQL",
+        "MySQL",
+        "T-SQL",
+        "SQL Server"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Data Visualization",
+      "aliases": [
+        "Power BI",
+        "Tableau",
+        "Looker",
+        "Data Studio"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Excel",
+      "aliases": [
+        "Microsoft Excel",
+        "Google Sheets",
+        "Power Query"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Descriptive Statistics",
+      "aliases": [
+        "hypothesis testing",
+        "statistics basics"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build and maintain business dashboards for management",
+    "Write SQL queries to extract and clean data from operational databases",
+    "Analyze trends and present insights to non-technical stakeholders",
+    "Prepare weekly and monthly performance reports"
+  ],
+  "confusable_with": [
+    "data_engineer",
+    "data_scientist",
+    "ml_engineer"
+  ],
+  "description_text": "We are looking for a Data Analyst to turn operational data into decisions. You will own our reporting layer: writing SQL against production replicas, cleaning and validating data, and building dashboards in Power BI or Tableau that managers use every day. You will work with finance, sales and operations teams, explain findings in plain language, and flag data quality issues early. This role focuses on descriptive and diagnostic analysis and business reporting, not on building predictive models or deploying machine learning systems.",
+  "nice_to_have": [
+    {
+      "skill": "Python",
+      "aliases": [
+        "Pandas"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "A/B Testing",
+      "aliases": [
+        "experimentation"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Google Analytics",
+      "aliases": [
+        "GA4"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "ETL",
+      "aliases": [
+        "data cleaning pipelines"
+      ],
+      "mandatory": false
+    }
+  ],
+  "tier": "core"
+}

@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_061",
+  "file": "cv_061.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Mahmoud Gaber",
+    "email": "mahmoud.gaber58@example.com",
+    "phone": "01000005358",
+    "governorate": "Cairo",
+    "dob": "25/01/1999",
+    "gender": "male",
+    "university": "Ain Shams University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "newsletters",
+      "Microsoft Office",
+      "Digital Campaign Management",
+      "creator partnerships",
+      "Time Management",
+      "HubSpot",
+      "Marketing Analytics",
+      "Social Media Management",
+      "on-page SEO",
+      "English content"
+    ],
+    "evidence_skills": [
+      "Digital Campaign Management",
+      "English content",
+      "Marketing Analytics",
+      "Social Media Management",
+      "on-page SEO",
+      "newsletters",
+      "HubSpot",
+      "creator partnerships"
+    ],
+    "relevant_years": 4,
+    "education_field": "Business Administration",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": "Postponed"
+  }
+}

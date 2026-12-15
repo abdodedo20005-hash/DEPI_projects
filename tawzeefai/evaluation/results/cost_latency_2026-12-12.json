@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "date": "2026-12-12",
+    "job_id": "data_analyst",
+    "estimate": "tokens from characters / 4; cost at the assumed rate above"
+  },
+  "summary": {
+    "cvs": 20,
+    "median_ms": 10630.2,
+    "p95_ms": 14995.7,
+    "max_ms": 15313.4,
+    "mean_est_tokens": 766.6,
+    "total_est_cost_usd": 0.001535,
+    "assumed_price_per_million_tokens_usd": 0.1,
+    "provider": "groq,gemini",
+    "parser": "real LLM"
+  },
+  "results": [
+    {
+      "cv": "cv_001.pdf",
+      "total_ms": 13892.3,
+      "est_tokens": 1088,
+      "est_cost_usd": 0.000109,
+      "score": 94.69,
+      "extract_ms": 216.0,
+      "parse_ms": 13618.0,
+      "mask_ms": 21.0,
+      "score_ms": 37.2
+    },
+    {
+      "cv": "cv_002.pdf",
+      "total_ms": 1236.0,
+      "est_tokens": 587,
+      "est_cost_usd": 5.9e-05,
+      "score": 62.5,
+      "extract_ms": 66.0,
+      "parse_ms": 1163.4,
+      "mask_ms": 5.1,
+      "score_ms": 1.5
+    },
+    {
+      "cv": "cv_003.pdf",
+      "total_ms": 1033.0,
+      "est_tokens": 583,
+      "est_cost_usd": 5.8e-05,
+      "score": 55.0,
+      "extract_ms": 43.2,
+      "parse_ms": 982.7,
+      "mask_ms": 3.6,
+      "score_ms": 3.6
+    },
+    {
+      "cv": "cv_004.docx",
+      "total_ms": 1230.7,
+      "est_tokens": 547,
+      "est_cost_usd": 5.5e-05,
+      "score": 22.5,
+      "extract_ms": 232.0,
+      "parse_ms": 991.7,
+      "mask_ms": 6.4,
+      "score_ms": 0.6
+    },
+    {
+      "cv": "cv_005.pdf",
+      "total_ms": 1063.4,
+      "est_tokens": 1150,
+      "est_cost_usd": 0.000115,
+      "score": 89.06,
+      "extract_ms": 74.5,
+      "parse_ms": 978.1,
+      "mask_ms": 9.1,
+      "score_ms": 1.7
+    },
+    {
+      "cv": "cv_006.pdf",
+      "total_ms": 13373.2,
+      "est_tokens": 646,
+      "est_cost_usd": 6.5e-05,
+      "score": 58.12,
+      "extract_ms": 55.3,
+      "parse_ms": 13312.3,
+      "mask_ms": 5.1,
+      "score_ms": 0.5
+    },
+    {
+      "cv": "cv_007.pdf",
+      "total_ms": 13615.0,
+      "est_tokens": 631,
+      "est_cost_usd": 6.3e-05,
+      "score": 42.19,
+      "extract_ms": 40.6,
+      "parse_ms": 13566.5,
+      "mask_ms": 7.0,
+      "score_ms": 0.9
+    },
+    {
+      "cv": "cv_008.pdf",
+      "total_ms": 10794.3,
+      "est_tokens": 658,
+      "est_cost_usd": 6.6e-05,
+      "score": 57.5,
+      "extract_ms": 40.9,
+      "parse_ms": 10748.4,
+      "mask_ms": 4.3,
+      "score_ms": 0.7
+    },
+    {
+      "cv": "cv_009.docx",
+      "total_ms": 11827.5,
+      "est_tokens": 507,
+      "est_cost_usd": 5.1e-05,
+      "score": 22.5,
+      "extract_ms": 15.6,
+      "parse_ms": 11807.1,
+      "mask_ms": 4.4,
+      "score_ms": 0.4
+    },
+    {
+      "cv": "cv_010.pdf",
+      "total_ms": 5346.4,
+      "est_tokens": 746,
+      "est_cost_usd": 7.5e-05,
+      "score": 53.13,
+      "extract_ms": 48.7,
+      "parse_ms": 5291.4,
+      "mask_ms": 5.8,
+      "score_ms": 0.6
+    },
+    {
+      "cv": "cv_011.pdf",
+      "total_ms": 4782.2,
+      "est_tokens": 820,
+      "est_cost_usd": 8.2e-05,
+      "score": 65.62,
+      "extract_ms": 53.9,
+      "parse_ms": 4718.5,
+      "mask_ms": 6.6,
+      "score_ms": 3.1
+    },
+    {
+      "cv": "cv_012.pdf",
+      "total_ms": 5724.0,
+      "est_tokens": 1166,
+      "est_cost_usd": 0.000117,
+      "score": 86.25,
+      "extract_ms": 91.2,
+      "parse_ms": 5622.0,
+      "mask_ms": 9.6,
+      "score_ms": 1.2
+    },
+    {
+      "cv": "cv_013.pdf",
+      "total_ms": 9741.3,
+      "est_tokens": 1141,
+      "est_cost_usd": 0.000114,
+      "score": 44.38,
+      "extract_ms": 108.2,
+      "parse_ms": 9622.1,
+      "mask_ms": 9.2,
+      "score_ms": 1.7
+    },
+    {
+      "cv": "cv_014.docx",
+      "total_ms": 14143.2,
+      "est_tokens": 628,
+      "est_cost_usd": 6.3e-05,
+      "score": 0.0,
+      "extract_ms": 15.6,
+      "parse_ms": 14121.6,
+      "mask_ms": 4.9,
+      "score_ms": 1.1
+    },
+    {
+      "cv": "cv_015.pdf",
+      "total_ms": 11633.9,
+      "est_tokens": 749,
+      "est_cost_usd": 7.5e-05,
+      "score": 27.5,
+      "extract_ms": 58.9,
+      "parse_ms": 11569.3,
+      "mask_ms": 4.7,
+      "score_ms": 1.0
+    },
+    {
+      "cv": "cv_016.pdf",
+      "total_ms": 10466.1,
+      "est_tokens": 541,
+      "est_cost_usd": 5.4e-05,
+      "score": 26.25,
+      "extract_ms": 60.2,
+      "parse_ms": 10401.2,
+      "mask_ms": 4.2,
+      "score_ms": 0.4
+    },
+    {
+      "cv": "cv_017.pdf",
+      "total_ms": 4708.2,
+      "est_tokens": 1114,
+      "est_cost_usd": 0.000111,
+      "score": 31.25,
+      "extract_ms": 62.1,
+      "parse_ms": 4635.4,
+      "mask_ms": 9.0,
+      "score_ms": 1.7
+    },
+    {
+      "cv": "cv_018.pdf",
+      "total_ms": 14995.7,
+      "est_tokens": 684,
+      "est_cost_usd": 6.8e-05,
+      "score": 0.0,
+      "extract_ms": 58.3,
+      "parse_ms": 14916.9,
+      "mask_ms": 17.9,
+      "score_ms": 2.6
+    },
+    {
+      "cv": "cv_019.docx",
+      "total_ms": 15313.4,
+      "est_tokens": 625,
+      "est_cost_usd": 6.3e-05,
+      "score": 26.25,
+      "extract_ms": 19.9,
+      "parse_ms": 15286.9,
+      "mask_ms": 6.0,
+      "score_ms": 0.5
+    },
+    {
+      "cv": "cv_020.pdf",
+      "total_ms": 11418.7,
+      "est_tokens": 722,
+      "est_cost_usd": 7.2e-05,
+      "score": 27.5,
+      "extract_ms": 43.6,
+      "parse_ms": 11367.6,
+      "mask_ms": 6.7,
+      "score_ms": 0.8
+    }
+  ]
+}

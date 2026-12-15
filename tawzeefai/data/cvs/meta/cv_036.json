@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_036",
+  "file": "cv_036.pdf",
+  "target_job": "ml_engineer",
+  "pool": "edge",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "overqualified",
+  "planted_pii": {
+    "name": "ندى غانم",
+    "email": "nada.ghanem28@example.com",
+    "phone": "01000013228",
+    "governorate": "الإسكندرية",
+    "dob": "07/06/1994",
+    "gender": "female",
+    "university": "جامعة مصر الدولية"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Teamwork",
+      "AWS",
+      "K8s",
+      "Large Language Models",
+      "TensorFlow",
+      "Machine Learning",
+      "GitLab",
+      "MLOps and Model Deployment",
+      "Communication",
+      "FastAPI"
+    ],
+    "evidence_skills": [
+      "FastAPI",
+      "Machine Learning",
+      "TensorFlow",
+      "MLOps and Model Deployment",
+      "GitLab",
+      "K8s",
+      "AWS",
+      "Large Language Models"
+    ],
+    "relevant_years": 10,
+    "education_field": "Computer Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_013",
+  "file": "cv_013.pdf",
+  "target_job": "data_scientist",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Salma Ramadan",
+    "email": "salma.ramadan78@example.com",
+    "phone": "01000065678",
+    "governorate": "Qalyubia",
+    "dob": "10/04/1998",
+    "gender": "female",
+    "university": "Mansoura University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Teamwork",
+      "Experiment Design",
+      "NLP",
+      "SQL",
+      "hypothesis testing",
+      "Cloud Platforms",
+      "Time Management",
+      "exploratory data analysis",
+      "feature engineering",
+      "Jupyter"
+    ],
+    "evidence_skills": [
+      "Jupyter",
+      "hypothesis testing",
+      "feature engineering",
+      "SQL",
+      "exploratory data analysis",
+      "NLP",
+      "Cloud Platforms",
+      "Experiment Design"
+    ],
+    "relevant_years": 5,
+    "education_field": "Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

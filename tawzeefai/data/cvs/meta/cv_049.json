@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_049",
+  "file": "cv_049.docx",
+  "target_job": "frontend_developer",
+  "pool": "dev",
+  "language": "en",
+  "format": "docx",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Nour Ramadan",
+    "email": "nour.ramadan19@example.com",
+    "phone": "01000042619",
+    "governorate": "Alexandria",
+    "dob": "18/10/1999",
+    "gender": "female",
+    "university": "German University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Cypress",
+      "Redux",
+      "TypeScript",
+      "HTML and CSS",
+      "Microsoft Office",
+      "Communication",
+      "Consuming REST APIs",
+      "GitLab",
+      "Adobe XD",
+      "Vue"
+    ],
+    "evidence_skills": [
+      "TypeScript",
+      "Vue",
+      "HTML and CSS",
+      "Consuming REST APIs",
+      "GitLab",
+      "Cypress",
+      "Redux",
+      "Adobe XD"
+    ],
+    "relevant_years": 4,
+    "education_field": "Computer Science",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

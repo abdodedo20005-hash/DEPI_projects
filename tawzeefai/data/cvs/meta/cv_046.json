@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_046",
+  "file": "cv_046.pdf",
+  "target_job": "backend_developer",
+  "pool": "edge",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "fresh_grad",
+  "planted_pii": {
+    "name": "Hagar Gaber",
+    "email": "hagar.gaber50@example.com",
+    "phone": "01000006250",
+    "governorate": "Alexandria",
+    "dob": "11/11/2005",
+    "gender": "female",
+    "university": "Helwan University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Spring Boot",
+      "GitHub",
+      "Teamwork",
+      "Communication",
+      "GitLab CI",
+      "Backend Programming Language"
+    ],
+    "evidence_skills": [
+      "Spring Boot",
+      "Backend Programming Language",
+      "GitHub",
+      "GitLab CI"
+    ],
+    "relevant_years": 2,
+    "education_field": "Computer Science",
+    "n_projects": 2,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

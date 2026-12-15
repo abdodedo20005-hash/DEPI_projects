@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_017",
+  "file": "cv_017.pdf",
+  "target_job": "data_scientist",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Youssef Shehata",
+    "email": "youssef.shehata89@example.com",
+    "phone": "01000016889",
+    "governorate": "Minya",
+    "dob": "27/06/1999",
+    "gender": "male",
+    "university": "Future University in Egypt"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Time Management",
+      "data cleaning",
+      "Jupyter",
+      "TensorFlow",
+      "Experiment Design",
+      "MySQL",
+      "Problem Solving",
+      "NLP",
+      "Statistics and Probability",
+      "XGBoost"
+    ],
+    "evidence_skills": [
+      "Jupyter",
+      "Statistics and Probability",
+      "XGBoost",
+      "MySQL",
+      "data cleaning",
+      "Experiment Design",
+      "TensorFlow",
+      "NLP"
+    ],
+    "relevant_years": 5,
+    "education_field": "Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Completed"
+  }
+}

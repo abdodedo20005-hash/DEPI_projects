@@ -1,0 +1,490 @@
+[
+  {
+    "id": "F01",
+    "section": "2. Working Hours and Attendance",
+    "fact": "Standard working hours are 9:00 to 17:00, Sunday to Thursday, including a one-hour break.",
+    "key_facts": [
+      "9:00 to 17:00",
+      "Sunday to Thursday"
+    ],
+    "q_en": "What are the standard working hours?",
+    "q_ar": "ايه مواعيد الشغل الرسمية؟"
+  },
+  {
+    "id": "F02",
+    "section": "2. Working Hours and Attendance",
+    "fact": "Employees may arrive up to 30 minutes after 9:00 without penalty, up to 4 times per month. A fifth late arrival in the same month leads to a verbal warning.",
+    "key_facts": [
+      "30 minutes",
+      "4 times per month",
+      "fifth late arrival"
+    ],
+    "q_en": "How many times a month can I arrive late without a penalty?",
+    "q_ar": "كام مرة في الشهر أقدر أتأخر من غير جزاء؟"
+  },
+  {
+    "id": "F03",
+    "section": "2. Working Hours and Attendance",
+    "fact": "An employee who cannot attend must notify the line manager before 10:00 on the day of absence.",
+    "key_facts": [
+      "before 10:00"
+    ],
+    "q_en": "By what time must I report an absence?",
+    "q_ar": "لازم أبلّغ المدير بغيابي قبل الساعة كام؟"
+  },
+  {
+    "id": "F04",
+    "section": "3. Remote Work",
+    "fact": "After completing probation, employees may work remotely up to 2 days per week with line manager approval.",
+    "key_facts": [
+      "2 days per week",
+      "completing probation"
+    ],
+    "q_en": "How many remote work days per week are allowed?",
+    "q_ar": "مسموح بكام يوم ريموت في الأسبوع؟"
+  },
+  {
+    "id": "F05",
+    "section": "3. Remote Work",
+    "fact": "On remote days employees must be reachable on the company chat between 10:00 and 16:00.",
+    "key_facts": [
+      "between 10:00 and 16:00"
+    ],
+    "q_en": "During which hours must I be reachable when working remotely?",
+    "q_ar": "لازم أكون متاح على الشات امتى وأنا شغال ريموت؟"
+  },
+  {
+    "id": "F06",
+    "section": "4.1 Annual Leave",
+    "fact": "Annual leave is 21 working days per year. It increases to 30 working days after 10 years of service or at the age of 50.",
+    "key_facts": [
+      "21 working days",
+      "30 working days",
+      "10 years of service"
+    ],
+    "q_en": "How many annual leave days do I get?",
+    "q_ar": "كام يوم إجازة سنوية بياخدها الموظف؟"
+  },
+  {
+    "id": "F07",
+    "section": "4.1 Annual Leave",
+    "fact": "Annual leave can be taken only after 6 months of continuous service.",
+    "key_facts": [
+      "6 months of continuous service"
+    ],
+    "q_en": "When can a new employee start taking annual leave?",
+    "q_ar": "الموظف الجديد يقدر ياخد إجازة سنوية بعد قد إيه؟"
+  },
+  {
+    "id": "F08",
+    "section": "4.1 Annual Leave",
+    "fact": "Leave requests longer than 3 days must be submitted at least 7 days in advance.",
+    "key_facts": [
+      "longer than 3 days",
+      "7 days in advance"
+    ],
+    "q_en": "How early must I request a leave longer than 3 days?",
+    "q_ar": "لو هاخد إجازة أكتر من 3 أيام لازم أقدّم قبلها بقد إيه؟"
+  },
+  {
+    "id": "F09",
+    "section": "4.1 Annual Leave",
+    "fact": "Up to 7 unused annual leave days may be carried over to the next year and expire on March 31.",
+    "key_facts": [
+      "Up to 7 unused",
+      "March 31"
+    ],
+    "q_en": "How many unused leave days can I carry over to next year?",
+    "q_ar": "كام يوم إجازة مش مستخدم أقدر أرحّله للسنة الجاية؟"
+  },
+  {
+    "id": "F10",
+    "section": "4.2 Casual Leave",
+    "fact": "Casual leave is 6 days per year, no more than 2 consecutive days at a time, and the manager must be informed on the same day.",
+    "key_facts": [
+      "6 days per year",
+      "2 consecutive days"
+    ],
+    "q_en": "How does casual leave work?",
+    "q_ar": "إزاي بتشتغل الإجازة العارضة؟"
+  },
+  {
+    "id": "F11",
+    "section": "4.3 Sick Leave",
+    "fact": "Sick leave is up to 15 days per year and requires a medical certificate from an approved clinic.",
+    "key_facts": [
+      "15 days per year",
+      "approved clinic"
+    ],
+    "q_en": "How many sick leave days are allowed per year?",
+    "q_ar": "كام يوم إجازة مرضية في السنة؟"
+  },
+  {
+    "id": "F12",
+    "section": "4.3 Sick Leave",
+    "fact": "During sick leave the first 5 days are paid in full and the remaining days are paid at 75%.",
+    "key_facts": [
+      "first 5 days",
+      "75%"
+    ],
+    "q_en": "How much of my salary do I get during sick leave?",
+    "q_ar": "باخد كام من مرتبي وأنا في إجازة مرضية؟"
+  },
+  {
+    "id": "F13",
+    "section": "4.3 Sick Leave",
+    "fact": "When the sick leave balance is exhausted, further absence is deducted from the annual leave balance.",
+    "key_facts": [
+      "annual leave balance"
+    ],
+    "q_en": "What happens if I run out of sick leave days?",
+    "q_ar": "لو خلّصت أيام الإجازة المرضية يحصل إيه؟"
+  },
+  {
+    "id": "F14",
+    "section": "4.4 Maternity and Paternity Leave",
+    "fact": "Maternity leave is 4 months fully paid and may be taken up to three times during employment.",
+    "key_facts": [
+      "4 months",
+      "three times"
+    ],
+    "q_en": "How long is maternity leave?",
+    "q_ar": "مدة إجازة الوضع قد إيه؟"
+  },
+  {
+    "id": "F15",
+    "section": "4.4 Maternity and Paternity Leave",
+    "fact": "Paternity leave is 3 working days, fully paid, and must be taken within 30 days of the birth.",
+    "key_facts": [
+      "3 working days",
+      "within 30 days"
+    ],
+    "q_en": "How many days of paternity leave do fathers get?",
+    "q_ar": "الأب بياخد كام يوم إجازة مولود؟"
+  },
+  {
+    "id": "F16",
+    "section": "4.5 Other Leave",
+    "fact": "Marriage leave is 3 paid days and can be taken once during employment.",
+    "key_facts": [
+      "3 paid days",
+      "once during employment"
+    ],
+    "q_en": "Is there leave for getting married?",
+    "q_ar": "فيه إجازة للجواز؟ وكام يوم؟"
+  },
+  {
+    "id": "F17",
+    "section": "4.5 Other Leave",
+    "fact": "Bereavement leave is 3 days for the death of parents, spouse, children, siblings.",
+    "key_facts": [
+      "3 days",
+      "parents, spouse, children, siblings"
+    ],
+    "q_en": "How many days of bereavement leave do I get?",
+    "q_ar": "كام يوم إجازة وفاة وأنا بقدّم عزا لمين؟"
+  },
+  {
+    "id": "F18",
+    "section": "4.5 Other Leave",
+    "fact": "Hajj leave is 30 calendar days, paid, and is granted once after 5 years of service.",
+    "key_facts": [
+      "30 calendar days",
+      "after 5 years of service"
+    ],
+    "q_en": "Can I get paid leave for Hajj?",
+    "q_ar": "فيه إجازة حج مدفوعة؟ وبعد كام سنة؟"
+  },
+  {
+    "id": "F19",
+    "section": "5. Compensation and Bonuses",
+    "fact": "The annual performance bonus ranges from 0 to 3 months of basic salary depending on the review rating and is paid in January.",
+    "key_facts": [
+      "0 to 3 months",
+      "paid in January"
+    ],
+    "q_en": "How much is the annual performance bonus and when is it paid?",
+    "q_ar": "بونص الأداء السنوي كام وبيتصرف امتى؟"
+  },
+  {
+    "id": "F20",
+    "section": "5. Compensation and Bonuses",
+    "fact": "To be eligible for the annual bonus, an employee must have completed at least 6 months of service by December 31.",
+    "key_facts": [
+      "at least 6 months of service",
+      "December 31"
+    ],
+    "q_en": "Who is eligible for the annual bonus?",
+    "q_ar": "مين اللي يستحق البونص السنوي؟"
+  },
+  {
+    "id": "F21",
+    "section": "5. Compensation and Bonuses",
+    "fact": "The referral bonus is EGP 5,000, paid after the referred hire completes probation.",
+    "key_facts": [
+      "EGP 5,000",
+      "completes probation"
+    ],
+    "q_en": "How much is the referral bonus?",
+    "q_ar": "مكافأة ترشيح موظف جديد كام؟"
+  },
+  {
+    "id": "F22",
+    "section": "5. Compensation and Bonuses",
+    "fact": "An Eid bonus of half a month of basic salary is paid before Eid al-Fitr and Eid al-Adha to employees with at least 3 months of service.",
+    "key_facts": [
+      "half a month",
+      "Eid al-Fitr and Eid al-Adha"
+    ],
+    "q_en": "Is there an Eid bonus?",
+    "q_ar": "فيه عيدية؟ وقدها إيه؟"
+  },
+  {
+    "id": "F23",
+    "section": "5. Compensation and Bonuses",
+    "fact": "Salaries are paid on the 25th of each month by bank transfer, or on the previous working day if the 25th is a holiday.",
+    "key_facts": [
+      "25th of each month",
+      "bank transfer"
+    ],
+    "q_en": "When is salary paid?",
+    "q_ar": "المرتب بينزل يوم كام؟"
+  },
+  {
+    "id": "F24",
+    "section": "6. Overtime",
+    "fact": "Overtime must be approved in advance by the line manager and cannot exceed 10 overtime hours per week.",
+    "key_facts": [
+      "approved in advance",
+      "10 overtime hours per week"
+    ],
+    "q_en": "Do I need approval for overtime and is there a limit?",
+    "q_ar": "الأوفر تايم محتاج موافقة؟ وفيه حد أقصى؟"
+  },
+  {
+    "id": "F25",
+    "section": "6. Overtime",
+    "fact": "Overtime is paid at 1.5 times the hourly rate on working days and 2 times on Fridays, Saturdays and official holidays.",
+    "key_facts": [
+      "1.5 times",
+      "2 times"
+    ],
+    "q_en": "How is overtime paid?",
+    "q_ar": "الأوفر تايم بيتحسب بكام؟"
+  },
+  {
+    "id": "F26",
+    "section": "7. Insurance and Benefits",
+    "fact": "Social insurance enrollment starts on the first day of employment as required by law.",
+    "key_facts": [
+      "first day of employment"
+    ],
+    "q_en": "When does social insurance start?",
+    "q_ar": "التأمينات الاجتماعية بتبدأ امتى؟"
+  },
+  {
+    "id": "F27",
+    "section": "7. Insurance and Benefits",
+    "fact": "Private medical insurance starts after probation and covers the employee at no cost.",
+    "key_facts": [
+      "starts after probation",
+      "no cost"
+    ],
+    "q_en": "When does private medical insurance start?",
+    "q_ar": "التأمين الطبي الخاص بيبدأ امتى؟"
+  },
+  {
+    "id": "F28",
+    "section": "7. Insurance and Benefits",
+    "fact": "Spouse and children up to age 25 can be added to the medical insurance, with the employee paying 50% of the cost.",
+    "key_facts": [
+      "up to age 25",
+      "50% of the cost"
+    ],
+    "q_en": "Can I add my family to the medical insurance?",
+    "q_ar": "أقدر أضيف أسرتي على التأمين الطبي؟ وبكام؟"
+  },
+  {
+    "id": "F29",
+    "section": "7. Insurance and Benefits",
+    "fact": "Life insurance coverage equals 24 times the monthly basic salary.",
+    "key_facts": [
+      "24 times"
+    ],
+    "q_en": "How much is the life insurance coverage?",
+    "q_ar": "قيمة التأمين على الحياة كام؟"
+  },
+  {
+    "id": "F30",
+    "section": "8. Probation and Performance",
+    "fact": "The probation period is 3 months, and either side may end the contract with 7 days written notice during probation.",
+    "key_facts": [
+      "3 months",
+      "7 days written notice"
+    ],
+    "q_en": "How long is the probation period and what is the notice during it?",
+    "q_ar": "فترة الاختبار كام شهر؟ والإخطار خلالها كام يوم؟"
+  },
+  {
+    "id": "F31",
+    "section": "8. Probation and Performance",
+    "fact": "Performance reviews take place twice a year, in June and December, using a rating scale from 1 to 5.",
+    "key_facts": [
+      "June and December",
+      "1 to 5"
+    ],
+    "q_en": "How often are performance reviews held?",
+    "q_ar": "التقييم السنوي بيتعمل كام مرة وامتى؟"
+  },
+  {
+    "id": "F32",
+    "section": "9. Training and Development",
+    "fact": "Each employee has an annual learning budget of EGP 10,000, and the course must be approved by the line manager before enrollment.",
+    "key_facts": [
+      "EGP 10,000",
+      "approved by the line manager before enrollment"
+    ],
+    "q_en": "How much is the annual learning budget?",
+    "q_ar": "ميزانية التدريب السنوية للموظف كام؟"
+  },
+  {
+    "id": "F33",
+    "section": "9. Training and Development",
+    "fact": "An employee who resigns within 12 months of a reimbursed course must repay the course fee.",
+    "key_facts": [
+      "within 12 months",
+      "repay the course fee"
+    ],
+    "q_en": "Do I have to repay training costs if I resign?",
+    "q_ar": "لو استقلت بعد كورس الشركة دافعاه أرجّع الفلوس؟"
+  },
+  {
+    "id": "F34",
+    "section": "10. Expenses and Travel",
+    "fact": "Expense claims must be submitted within 30 days with receipts, and claims above EGP 1,000 require line manager approval.",
+    "key_facts": [
+      "within 30 days",
+      "above EGP 1,000"
+    ],
+    "q_en": "What is the deadline for submitting expense claims?",
+    "q_ar": "آخر ميعاد لتقديم المصروفات امتى؟"
+  },
+  {
+    "id": "F35",
+    "section": "10. Expenses and Travel",
+    "fact": "For business travel, hotel cost is reimbursed up to EGP 3,000 per night and the meals allowance is EGP 600 per day.",
+    "key_facts": [
+      "EGP 3,000 per night",
+      "EGP 600 per day"
+    ],
+    "q_en": "What are the hotel and meal limits for business travel?",
+    "q_ar": "حدود الفندق والأكل في السفر للشغل كام؟"
+  },
+  {
+    "id": "F36",
+    "section": "11. Code of Conduct",
+    "fact": "Gifts worth more than EGP 500 received from clients or suppliers must be declared to HR.",
+    "key_facts": [
+      "more than EGP 500",
+      "declared to HR"
+    ],
+    "q_en": "What should I do if a client gives me an expensive gift?",
+    "q_ar": "لو عميل ادّاني هدية غالية أعمل إيه؟"
+  },
+  {
+    "id": "F37",
+    "section": "11. Code of Conduct",
+    "fact": "A potential conflict of interest must be disclosed to HR within 7 days of becoming aware of it.",
+    "key_facts": [
+      "within 7 days"
+    ],
+    "q_en": "How fast must I disclose a conflict of interest?",
+    "q_ar": "لو عندي تضارب مصالح أبلّغ امتى؟"
+  },
+  {
+    "id": "F38",
+    "section": "12. Information Security",
+    "fact": "Passwords must be changed every 90 days and company laptops must use disk encryption.",
+    "key_facts": [
+      "every 90 days",
+      "disk encryption"
+    ],
+    "q_en": "How often must I change my password?",
+    "q_ar": "بغيّر الباسورد كل قد إيه؟"
+  },
+  {
+    "id": "F39",
+    "section": "13. Grievances and Disciplinary Action",
+    "fact": "An employee with a grievance should raise it with the line manager first, then with HR within 5 working days; HR responds within 10 working days.",
+    "key_facts": [
+      "5 working days",
+      "10 working days"
+    ],
+    "q_en": "How do I file a complaint?",
+    "q_ar": "إزاي أقدّم شكوى؟ وبترد عليها امتى؟"
+  },
+  {
+    "id": "F40",
+    "section": "13. Grievances and Disciplinary Action",
+    "fact": "Disciplinary action follows four steps: verbal warning, written warning, final written warning, then termination.",
+    "key_facts": [
+      "verbal warning",
+      "final written warning"
+    ],
+    "q_en": "What are the disciplinary steps?",
+    "q_ar": "مراحل الجزاءات التأديبية إيه؟"
+  },
+  {
+    "id": "F41",
+    "section": "13. Grievances and Disciplinary Action",
+    "fact": "Three consecutive days of unexplained absence trigger a formal investigation.",
+    "key_facts": [
+      "Three consecutive days"
+    ],
+    "q_en": "What happens if I am absent without explanation?",
+    "q_ar": "لو غبت من غير سبب يحصل إيه؟"
+  },
+  {
+    "id": "F42",
+    "section": "14. Resignation and Termination",
+    "fact": "After probation the resignation notice period is 30 days, and 60 days for managers.",
+    "key_facts": [
+      "30 days",
+      "60 days for managers"
+    ],
+    "q_en": "What is the resignation notice period?",
+    "q_ar": "فترة الإخطار قبل الاستقالة كام يوم؟"
+  },
+  {
+    "id": "F43",
+    "section": "14. Resignation and Termination",
+    "fact": "The final settlement is paid within 14 days of the last working day, after equipment is returned.",
+    "key_facts": [
+      "within 14 days",
+      "equipment is returned"
+    ],
+    "q_en": "When do I get my final settlement after leaving?",
+    "q_ar": "مستحقاتي بعد ما أسيب الشغل بتتصرف امتى؟"
+  },
+  {
+    "id": "F44",
+    "section": "14. Resignation and Termination",
+    "fact": "An exit interview with HR is held during the last week of employment.",
+    "key_facts": [
+      "last week of employment"
+    ],
+    "q_en": "Is there an exit interview?",
+    "q_ar": "فيه مقابلة خروج؟ وامتى؟"
+  },
+  {
+    "id": "F45",
+    "section": "2. Working Hours and Attendance",
+    "fact": "Business casual is the standard dress code, and casual clothes are allowed on Thursdays.",
+    "key_facts": [
+      "Business casual",
+      "Thursdays"
+    ],
+    "q_en": "What is the dress code?",
+    "q_ar": "الزي المطلوب في الشغل إيه؟"
+  }
+]

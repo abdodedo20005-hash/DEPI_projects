@@ -1,0 +1,46 @@
+{
+  "cv_id": "cv_044",
+  "file": "cv_044.docx",
+  "target_job": "backend_developer",
+  "pool": "test",
+  "language": "en",
+  "format": "docx",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Yasmin Gaber",
+    "email": "yasmin.gaber14@example.com",
+    "phone": "01000005614",
+    "governorate": "Giza",
+    "dob": "08/02/2002",
+    "gender": "female",
+    "university": "Helwan University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Python",
+      "Docker",
+      "PostgreSQL",
+      "Digital Transformation",
+      "Message Queues",
+      "Redis",
+      "Authentication and Security",
+      "RESTful APIs",
+      "Django REST",
+      "Relational Databases",
+      "Backend Programming Language",
+      "Blockchain",
+      "JWT",
+      "Artificial Intelligence",
+      "GitLab CI",
+      "Cloud Computing",
+      "GitHub"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Computer Engineering",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

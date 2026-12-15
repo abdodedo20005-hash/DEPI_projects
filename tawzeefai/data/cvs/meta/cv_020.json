@@ -1,0 +1,47 @@
+{
+  "cv_id": "cv_020",
+  "file": "cv_020.pdf",
+  "target_job": "data_scientist",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Aya ElSayed",
+    "email": "aya.elsayed39@example.com",
+    "phone": "01000024339",
+    "governorate": "Cairo",
+    "dob": "20/02/2001",
+    "gender": "female",
+    "university": "German University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "MySQL",
+      "data cleaning",
+      "Data Wrangling",
+      "Statistics and Probability",
+      "AWS",
+      "Agile",
+      "Experiment Design",
+      "Cloud Computing",
+      "scikit-learn",
+      "NLP",
+      "Blockchain",
+      "Machine Learning",
+      "Python",
+      "PostgreSQL",
+      "Deep Learning",
+      "hypothesis testing",
+      "Pandas",
+      "Big Data"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 4,
+    "education_field": "Mathematics",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

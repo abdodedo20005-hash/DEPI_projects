@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_071",
+  "file": "cv_071.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "edge",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "career_changer",
+  "planted_pii": {
+    "name": "سارة طه",
+    "email": "sara.taha98@example.com",
+    "phone": "01000019498",
+    "governorate": "الدقهلية",
+    "dob": "08/08/1997",
+    "gender": "female",
+    "university": "جامعة الإسكندرية"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Microsoft Office",
+      "Adobe Illustrator",
+      "Problem Solving",
+      "SEO Basics",
+      "Arabic content",
+      "Digital Campaign Management"
+    ],
+    "evidence_skills": [
+      "SEO Basics",
+      "Arabic content",
+      "Digital Campaign Management",
+      "Adobe Illustrator"
+    ],
+    "relevant_years": 3,
+    "education_field": "Arts",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

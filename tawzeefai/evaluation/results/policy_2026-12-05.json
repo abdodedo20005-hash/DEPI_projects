@@ -1,0 +1,1374 @@
+{
+  "meta": {
+    "date": "2026-12-05",
+    "questions": 97
+  },
+  "results": {
+    "vector": {
+      "mode": "vector",
+      "answer_accuracy": 0.553,
+      "citation_accuracy": 0.553,
+      "answered_rate": 0.847,
+      "refusal_accuracy": 0.917,
+      "areas": {
+        "benefits": {
+          "questions": 8,
+          "answer_accuracy": 0.75,
+          "citation_accuracy": 0.625
+        },
+        "conduct": {
+          "questions": 6,
+          "answer_accuracy": 0.333,
+          "citation_accuracy": 0.333
+        },
+        "expenses": {
+          "questions": 8,
+          "answer_accuracy": 0.375,
+          "citation_accuracy": 0.5
+        },
+        "grievance": {
+          "questions": 7,
+          "answer_accuracy": 0.429,
+          "citation_accuracy": 0.571
+        },
+        "handbook": {
+          "questions": 6,
+          "answer_accuracy": 0.5,
+          "citation_accuracy": 0.5
+        },
+        "it": {
+          "questions": 7,
+          "answer_accuracy": 0.571,
+          "citation_accuracy": 0.571
+        },
+        "leave": {
+          "questions": 9,
+          "answer_accuracy": 0.333,
+          "citation_accuracy": 0.333
+        },
+        "performance": {
+          "questions": 7,
+          "answer_accuracy": 0.857,
+          "citation_accuracy": 0.857
+        },
+        "privacy": {
+          "questions": 6,
+          "answer_accuracy": 0.667,
+          "citation_accuracy": 0.667
+        },
+        "remote": {
+          "questions": 8,
+          "answer_accuracy": 0.625,
+          "citation_accuracy": 0.625
+        },
+        "resignation": {
+          "questions": 7,
+          "answer_accuracy": 0.571,
+          "citation_accuracy": 0.429
+        },
+        "safety": {
+          "questions": 6,
+          "answer_accuracy": 0.667,
+          "citation_accuracy": 0.667
+        },
+        "unanswerable": {
+          "questions": 12,
+          "answer_accuracy": 0.0,
+          "citation_accuracy": 0.0
+        }
+      },
+      "misses": [
+        {
+          "id": "hb-02",
+          "question": "How long is the probation period?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The probation period is 3 months, and either side may end the contract with 7 days written notice during probation.",
+          "source": "hr_handbook.pdf :: 8. Probation and Performance"
+        },
+        {
+          "id": "hb-03",
+          "question": "When is payday?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Payment Amount When Salary monthly 25th of each month Annual performance bonus 0 to 3 months of basic salary January Eid bonus half a month of basic salary before each Eid Referral",
+          "source": "hr_handbook.pdf :: 5. Compensation and Bonuses"
+        },
+        {
+          "id": "hb-04",
+          "question": "Can probation be extended and by how much?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The probation period is 3 months, and either side may end the contract with 7 days written notice during probation.",
+          "source": "hr_handbook.pdf :: 8. Probation and Performance"
+        },
+        {
+          "id": "leave-01",
+          "question": "How many annual leave days do I get after three years of service?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "It increases to 30 working days after 10 years of service or at the age of 50. Annual leave can be taken only after 6 months of continuous service.",
+          "source": "hr_handbook.pdf :: 4.1 Annual Leave"
+        },
+        {
+          "id": "leave-02",
+          "question": "How many annual leave days with more than five years of service?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "It increases to 30 working days after 10 years of service or at the age of 50. Annual leave can be taken only after 6 months of continuous service.",
+          "source": "hr_handbook.pdf :: 4.1 Annual Leave"
+        },
+        {
+          "id": "leave-03",
+          "question": "Can I carry over unused annual leave to next year?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Up to 7 unused annual leave days may be carried over to the next year and expire on March 31.",
+          "source": "hr_handbook.pdf :: 4.1 Annual Leave"
+        },
+        {
+          "id": "leave-05",
+          "question": "How many days of paternity leave do I get?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Paternity leave is 3 working days, fully paid, and must be taken within 30 days of the birth.",
+          "source": "hr_handbook.pdf :: 4.4 Maternity and Paternity Leave"
+        },
+        {
+          "id": "leave-07",
+          "question": "How much notice do I give for annual leave?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "See Section 4.1 for how the annual leave balance is calculated. The company may ask an employee to stay away from work during notice on full pay, for up to the length of the notice",
+          "source": "hr_handbook.pdf :: 4.3 Sick Leave"
+        },
+        {
+          "id": "leave-08",
+          "question": "How many days of marriage leave are paid?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "On leaving, unused accrued days are paid at the basic daily rate, calculated as monthly basic salary divided by 30.",
+          "source": "02-leave-and-attendance.md :: Leave and Attendance Policy > 2. Annual leave > 2.3 Payment instead of leave"
+        },
+        {
+          "id": "remote-03",
+          "question": "How much is the monthly home internet allowance?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "remote-06",
+          "question": "Is on-call work paid?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "remote-07",
+          "question": "Can my manager require full office attendance temporarily?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-01",
+          "question": "What is the hotel limit per night in Cairo?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "A night above the limit is reimbursed when the only available hotel within 3 km of the meeting venue is above it, with a screenshot as evidence.",
+          "source": "04-expenses-and-travel.md :: Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits"
+        },
+        {
+          "id": "exp-04",
+          "question": "When can I fly business class?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-05",
+          "question": "What is the mileage rate for using my own car?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-06",
+          "question": "How much training budget can my manager approve?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Each employee has an annual learning budget of EGP 10,000, and the course must be approved by the line manager before enrollment.",
+          "source": "hr_handbook.pdf :: 9. Training and Development"
+        },
+        {
+          "id": "exp-07",
+          "question": "How much notice does international travel need?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "cond-01",
+          "question": "What is the gift limit I must declare?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "cond-03",
+          "question": "How long does confidentiality last after leaving?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The final settlement is paid within 14 days of the last working day, after equipment is returned.",
+          "source": "hr_handbook.pdf :: 14. Resignation and Termination"
+        },
+        {
+          "id": "cond-05",
+          "question": "Do I have to declare a relationship with someone I manage?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Declare any outside work, a financial interest in a supplier or customer, or a family relationship with a candidate or supplier.",
+          "source": "05-code-of-conduct.md :: Code of Conduct > 3. Conflicts of interest > 3.1 What to declare"
+        },
+        {
+          "id": "cond-06",
+          "question": "When must I declare a conflict of interest?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Gifts worth more than EGP 500 received from clients or suppliers must be declared to HR. A potential conflict of interest must be disclosed to HR within 7 days of becoming aware of",
+          "source": "hr_handbook.pdf :: 11. Code of Conduct"
+        },
+        {
+          "id": "ben-04",
+          "question": "How much is the referral bonus?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "To be eligible for the annual bonus, an employee must have completed at least 6 months of service by December 31. The referral bonus is EGP 5,000, paid after the referred hire comp",
+          "source": "hr_handbook.pdf :: 5. Compensation and Bonuses"
+        },
+        {
+          "id": "ben-05",
+          "question": "How much is the annual learning budget?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Each employee has an annual learning budget of EGP 10,000, and the course must be approved by the line manager before enrollment.",
+          "source": "hr_handbook.pdf :: 9. Training and Development"
+        },
+        {
+          "id": "ben-08",
+          "question": "When does medical insurance start for a new employee?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "1,500 USD for a successful referral, paid after the new employee completes probation. Medical insurance starts on the first day of employment.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 5. Other benefits > 5.4 Referral bonus"
+        },
+        {
+          "id": "perf-02",
+          "question": "How many goals should I have?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Exceeds: Meaning: Consistently above the goal, with impact beyond the team; Guide: up to 15 percent of a team. Meets: Meaning: Goals met, work is reliable; Guide: most employees. P",
+          "source": "07-performance-and-promotion.md :: Performance and Promotion Policy > 1. The performance cycle > 1.3 Ratings"
+        },
+        {
+          "id": "griev-02",
+          "question": "How long does a grievance investigation take?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Suspension on full pay may be used during an investigation, for up to ten working days at a time, when there is a risk to people, data or the investigation. Submit a written grieva",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.5 Suspension"
+        },
+        {
+          "id": "griev-03",
+          "question": "How long does an appeal against a grievance outcome take?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "An appeal against a disciplinary sanction is made in writing within five working days to a manager who was not involved. A concern about pay, treatment, safety or a possible breach",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.6 Appeal"
+        },
+        {
+          "id": "griev-05",
+          "question": "Can I bring a colleague to a disciplinary meeting?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "You may bring a colleague as a companion. It is acknowledged within two working days and a meeting is held within ten working days.",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage"
+        },
+        {
+          "id": "griev-07",
+          "question": "What counts as gross misconduct?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "Gross misconduct includes violence, harassment, theft, bribery, deliberate disclosure of confidential or candidate data, working under the influence of drugs or alcohol, and falsif",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct"
+        },
+        {
+          "id": "res-01",
+          "question": "What is the notice period after probation?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "After probation the resignation notice period is 30 days, and 60 days for managers.",
+          "source": "hr_handbook.pdf :: 14. Resignation and Termination"
+        },
+        {
+          "id": "res-02",
+          "question": "What is the notice period during probation?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "New employees start with a probation period, and every employee is reviewed regularly.",
+          "source": "hr_handbook.pdf :: 8. Probation and Performance"
+        },
+        {
+          "id": "res-03",
+          "question": "When is final pay paid after leaving?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The final settlement is paid within 14 days of the last working day, after equipment is returned.",
+          "source": "hr_handbook.pdf :: 14. Resignation and Termination"
+        },
+        {
+          "id": "res-06",
+          "question": "How long can garden leave last?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "priv-05",
+          "question": "How long do I have to answer a data access request?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "priv-06",
+          "question": "Does the automated screening reject candidates?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "hs-04",
+          "question": "Within how many hours must an accident be reported?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "hs-06",
+          "question": "When do I need a security escort in the office?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "it-01",
+          "question": "How long must my password be?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Passwords must be changed every 90 days and company laptops must use disk encryption.",
+          "source": "hr_handbook.pdf :: 12. Information Security"
+        },
+        {
+          "id": "it-04",
+          "question": "How quickly must I report a lost laptop?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Reporting quickly is always the right choice; you will not be blamed for a mistake reported honestly. The company provides a laptop, one monitor and a headset.",
+          "source": "12-it-and-acceptable-use.md :: IT and Acceptable Use Policy > 5. Incidents > 5.1 Reporting"
+        },
+        {
+          "id": "it-06",
+          "question": "Can I paste a CV into a public AI tool?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "no-10",
+          "question": "What is the company's policy on cryptocurrency payments?",
+          "facts_ok": null,
+          "cite_ok": null,
+          "found": true,
+          "answer": "The final payslip includes salary up to the last working day, payment for unused accrued annual leave at the basic daily rate, and any approved expenses.",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 2. Final pay > 2.1 What is paid"
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "answer_accuracy": 0.647,
+      "citation_accuracy": 0.647,
+      "answered_rate": 0.941,
+      "refusal_accuracy": 0.917,
+      "areas": {
+        "benefits": {
+          "questions": 8,
+          "answer_accuracy": 0.5,
+          "citation_accuracy": 0.5
+        },
+        "conduct": {
+          "questions": 6,
+          "answer_accuracy": 0.5,
+          "citation_accuracy": 0.5
+        },
+        "expenses": {
+          "questions": 8,
+          "answer_accuracy": 0.5,
+          "citation_accuracy": 0.625
+        },
+        "grievance": {
+          "questions": 7,
+          "answer_accuracy": 0.429,
+          "citation_accuracy": 0.571
+        },
+        "handbook": {
+          "questions": 6,
+          "answer_accuracy": 0.667,
+          "citation_accuracy": 0.667
+        },
+        "it": {
+          "questions": 7,
+          "answer_accuracy": 0.714,
+          "citation_accuracy": 0.714
+        },
+        "leave": {
+          "questions": 9,
+          "answer_accuracy": 0.333,
+          "citation_accuracy": 0.333
+        },
+        "performance": {
+          "questions": 7,
+          "answer_accuracy": 0.857,
+          "citation_accuracy": 0.857
+        },
+        "privacy": {
+          "questions": 6,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 1.0
+        },
+        "remote": {
+          "questions": 8,
+          "answer_accuracy": 0.875,
+          "citation_accuracy": 0.75
+        },
+        "resignation": {
+          "questions": 7,
+          "answer_accuracy": 0.571,
+          "citation_accuracy": 0.429
+        },
+        "safety": {
+          "questions": 6,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 1.0
+        },
+        "unanswerable": {
+          "questions": 12,
+          "answer_accuracy": 0.0,
+          "citation_accuracy": 0.0
+        }
+      },
+      "misses": [
+        {
+          "id": "hb-02",
+          "question": "How long is the probation period?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The probation period is 3 months, and either side may end the contract with 7 days written notice during probation.",
+          "source": "hr_handbook.pdf :: 8. Probation and Performance"
+        },
+        {
+          "id": "hb-03",
+          "question": "When is payday?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Payment Amount When Salary monthly 25th of each month Annual performance bonus 0 to 3 months of basic salary January Eid bonus half a month of basic salary before each Eid Referral",
+          "source": "hr_handbook.pdf :: 5. Compensation and Bonuses"
+        },
+        {
+          "id": "leave-01",
+          "question": "How many annual leave days do I get after three years of service?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "It increases to 30 working days after 10 years of service or at the age of 50. Annual leave can be taken only after 6 months of continuous service.",
+          "source": "hr_handbook.pdf :: 4.1 Annual Leave"
+        },
+        {
+          "id": "leave-02",
+          "question": "How many annual leave days with more than five years of service?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "It increases to 30 working days after 10 years of service or at the age of 50. Annual leave can be taken only after 6 months of continuous service.",
+          "source": "hr_handbook.pdf :: 4.1 Annual Leave"
+        },
+        {
+          "id": "leave-03",
+          "question": "Can I carry over unused annual leave to next year?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Up to 7 unused annual leave days may be carried over to the next year and expire on March 31.",
+          "source": "hr_handbook.pdf :: 4.1 Annual Leave"
+        },
+        {
+          "id": "leave-05",
+          "question": "How many days of paternity leave do I get?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Paternity leave is 3 working days, fully paid, and must be taken within 30 days of the birth.",
+          "source": "hr_handbook.pdf :: 4.4 Maternity and Paternity Leave"
+        },
+        {
+          "id": "leave-07",
+          "question": "How much notice do I give for annual leave?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "See Section 4.1 for how the annual leave balance is calculated. The company may ask an employee to stay away from work during notice on full pay, for up to the length of the notice",
+          "source": "hr_handbook.pdf :: 4.3 Sick Leave"
+        },
+        {
+          "id": "leave-08",
+          "question": "How many days of marriage leave are paid?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Marriage leave is 3 paid days and can be taken once during employment.",
+          "source": "hr_handbook.pdf :: 4.5 Other Leave"
+        },
+        {
+          "id": "remote-01",
+          "question": "How many days per week can I work remotely on a hybrid contract?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Most roles are hybrid: up to two days per week remote and at least three days in the office (see the Remote and Hybrid Work policy). Messages outside your working hours are not exp",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.3 Place of work"
+        },
+        {
+          "id": "remote-07",
+          "question": "Can my manager require full office attendance temporarily?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-01",
+          "question": "What is the hotel limit per night in Cairo?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "A night above the limit is reimbursed when the only available hotel within 3 km of the meeting venue is above it, with a screenshot as evidence.",
+          "source": "04-expenses-and-travel.md :: Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits"
+        },
+        {
+          "id": "exp-04",
+          "question": "When can I fly business class?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-05",
+          "question": "What is the mileage rate for using my own car?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-06",
+          "question": "How much training budget can my manager approve?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Each employee has an annual learning budget of EGP 10,000, and the course must be approved by the line manager before enrollment.",
+          "source": "hr_handbook.pdf :: 9. Training and Development"
+        },
+        {
+          "id": "cond-01",
+          "question": "What is the gift limit I must declare?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "cond-03",
+          "question": "How long does confidentiality last after leaving?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The final settlement is paid within 14 days of the last working day, after equipment is returned.",
+          "source": "hr_handbook.pdf :: 14. Resignation and Termination"
+        },
+        {
+          "id": "cond-06",
+          "question": "When must I declare a conflict of interest?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Gifts worth more than EGP 500 received from clients or suppliers must be declared to HR. A potential conflict of interest must be disclosed to HR within 7 days of becoming aware of",
+          "source": "hr_handbook.pdf :: 11. Code of Conduct"
+        },
+        {
+          "id": "ben-03",
+          "question": "What is the company retirement contribution?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Life insurance and the retirement contribution start after the three-month probation period.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 1. Eligibility > 1.2 Start dates"
+        },
+        {
+          "id": "ben-04",
+          "question": "How much is the referral bonus?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Payment Amount When Salary monthly 25th of each month Annual performance bonus 0 to 3 months of basic salary January Eid bonus half a month of basic salary before each Eid Referral",
+          "source": "hr_handbook.pdf :: 5. Compensation and Bonuses"
+        },
+        {
+          "id": "ben-05",
+          "question": "How much is the annual learning budget?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Each employee has an annual learning budget of EGP 10,000, and the course must be approved by the line manager before enrollment.",
+          "source": "hr_handbook.pdf :: 9. Training and Development"
+        },
+        {
+          "id": "ben-08",
+          "question": "When does medical insurance start for a new employee?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Private medical insurance starts after probation and covers the employee at no cost. 1,500 USD for a successful referral, paid after the new employee completes probation.",
+          "source": "hr_handbook.pdf :: 7. Insurance and Benefits"
+        },
+        {
+          "id": "perf-02",
+          "question": "How many goals should I have?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Exceeds: Meaning: Consistently above the goal, with impact beyond the team; Guide: up to 15 percent of a team. Meets: Meaning: Goals met, work is reliable; Guide: most employees. P",
+          "source": "07-performance-and-promotion.md :: Performance and Promotion Policy > 1. The performance cycle > 1.3 Ratings"
+        },
+        {
+          "id": "griev-02",
+          "question": "How long does a grievance investigation take?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Suspension on full pay may be used during an investigation, for up to ten working days at a time, when there is a risk to people, data or the investigation. Submit a written grieva",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.5 Suspension"
+        },
+        {
+          "id": "griev-03",
+          "question": "How long does an appeal against a grievance outcome take?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "An appeal against a disciplinary sanction is made in writing within five working days to a manager who was not involved. The outcome is one of: upheld, partly upheld, not upheld, o",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.6 Appeal"
+        },
+        {
+          "id": "griev-05",
+          "question": "Can I bring a colleague to a disciplinary meeting?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "You may bring a colleague as a companion. It is acknowledged within two working days and a meeting is held within ten working days.",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage"
+        },
+        {
+          "id": "griev-07",
+          "question": "What counts as gross misconduct?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "Gross misconduct includes violence, harassment, theft, bribery, deliberate disclosure of confidential or candidate data, working under the influence of drugs or alcohol, and falsif",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct"
+        },
+        {
+          "id": "res-01",
+          "question": "What is the notice period after probation?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "After probation the resignation notice period is 30 days, and 60 days for managers.",
+          "source": "hr_handbook.pdf :: 14. Resignation and Termination"
+        },
+        {
+          "id": "res-02",
+          "question": "What is the notice period during probation?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "New employees start with a probation period, and every employee is reviewed regularly.",
+          "source": "hr_handbook.pdf :: 8. Probation and Performance"
+        },
+        {
+          "id": "res-03",
+          "question": "When is final pay paid after leaving?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The final settlement is paid within 14 days of the last working day, after equipment is returned. The final payslip includes salary up to the last working day, payment for unused a",
+          "source": "hr_handbook.pdf :: 14. Resignation and Termination"
+        },
+        {
+          "id": "res-06",
+          "question": "How long can garden leave last?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "it-01",
+          "question": "How long must my password be?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Passwords must be changed every 90 days and company laptops must use disk encryption.",
+          "source": "hr_handbook.pdf :: 12. Information Security"
+        },
+        {
+          "id": "it-04",
+          "question": "How quickly must I report a lost laptop?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Reporting quickly is always the right choice; you will not be blamed for a mistake reported honestly. The company provides a laptop, one monitor and a headset.",
+          "source": "12-it-and-acceptable-use.md :: IT and Acceptable Use Policy > 5. Incidents > 5.1 Reporting"
+        },
+        {
+          "id": "no-10",
+          "question": "What is the company's policy on cryptocurrency payments?",
+          "facts_ok": null,
+          "cite_ok": null,
+          "found": true,
+          "answer": "The final payslip includes salary up to the last working day, payment for unused accrued annual leave at the basic daily rate, and any approved expenses.",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 2. Final pay > 2.1 What is paid"
+        }
+      ]
+    },
+    "hybrid_filter": {
+      "mode": "hybrid_filter",
+      "answer_accuracy": 0.741,
+      "citation_accuracy": 0.788,
+      "answered_rate": 0.941,
+      "refusal_accuracy": 0.917,
+      "areas": {
+        "benefits": {
+          "questions": 8,
+          "answer_accuracy": 0.625,
+          "citation_accuracy": 0.625
+        },
+        "conduct": {
+          "questions": 6,
+          "answer_accuracy": 0.667,
+          "citation_accuracy": 0.833
+        },
+        "expenses": {
+          "questions": 8,
+          "answer_accuracy": 0.5,
+          "citation_accuracy": 0.625
+        },
+        "grievance": {
+          "questions": 7,
+          "answer_accuracy": 0.429,
+          "citation_accuracy": 0.571
+        },
+        "handbook": {
+          "questions": 6,
+          "answer_accuracy": 0.667,
+          "citation_accuracy": 0.833
+        },
+        "it": {
+          "questions": 7,
+          "answer_accuracy": 0.857,
+          "citation_accuracy": 0.857
+        },
+        "leave": {
+          "questions": 9,
+          "answer_accuracy": 0.778,
+          "citation_accuracy": 0.778
+        },
+        "performance": {
+          "questions": 7,
+          "answer_accuracy": 0.857,
+          "citation_accuracy": 0.857
+        },
+        "privacy": {
+          "questions": 6,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 1.0
+        },
+        "remote": {
+          "questions": 8,
+          "answer_accuracy": 0.875,
+          "citation_accuracy": 0.75
+        },
+        "resignation": {
+          "questions": 7,
+          "answer_accuracy": 0.714,
+          "citation_accuracy": 0.857
+        },
+        "safety": {
+          "questions": 6,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 1.0
+        },
+        "unanswerable": {
+          "questions": 12,
+          "answer_accuracy": 0.0,
+          "citation_accuracy": 0.0
+        }
+      },
+      "misses": [
+        {
+          "id": "hb-02",
+          "question": "How long is the probation period?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "During probation the notice period is thirty days on either side (see 9.2).",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 2. Your first weeks > 2.2 Probation"
+        },
+        {
+          "id": "hb-03",
+          "question": "When is payday?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Salaries are reviewed once a year, in January, and any change takes effect from 1 February.",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 4. Pay and payroll > 4.3 Salary review"
+        },
+        {
+          "id": "leave-07",
+          "question": "How much notice do I give for annual leave?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The company may ask an employee to stay away from work during notice on full pay, for up to the length of the notice period, when access to clients or data creates a risk. Annual l",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 1. Resigning > 1.3 Garden leave"
+        },
+        {
+          "id": "leave-08",
+          "question": "How many days of marriage leave are paid?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "On leaving, unused accrued days are paid at the basic daily rate, calculated as monthly basic salary divided by 30.",
+          "source": "02-leave-and-attendance.md :: Leave and Attendance Policy > 2. Annual leave > 2.3 Payment instead of leave"
+        },
+        {
+          "id": "remote-01",
+          "question": "How many days per week can I work remotely on a hybrid contract?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Most roles are hybrid: up to two days per week remote and at least three days in the office (see the Remote and Hybrid Work policy). Messages outside your working hours are not exp",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.3 Place of work"
+        },
+        {
+          "id": "remote-07",
+          "question": "Can my manager require full office attendance temporarily?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-01",
+          "question": "What is the hotel limit per night in Cairo?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "A night above the limit is reimbursed when the only available hotel within 3 km of the meeting venue is above it, with a screenshot as evidence.",
+          "source": "04-expenses-and-travel.md :: Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits"
+        },
+        {
+          "id": "exp-04",
+          "question": "When can I fly business class?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-05",
+          "question": "What is the mileage rate for using my own car?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-06",
+          "question": "How much training budget can my manager approve?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "1,000 USD per year per employee for courses, books, conferences and certifications, approved by the manager. Unused budget does not carry over.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 5. Other benefits > 5.1 Learning budget"
+        },
+        {
+          "id": "cond-01",
+          "question": "What is the gift limit I must declare?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "cond-06",
+          "question": "When must I declare a conflict of interest?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "Declare any outside work, a financial interest in a supplier or customer, or a family relationship with a candidate or supplier.",
+          "source": "05-code-of-conduct.md :: Code of Conduct > 3. Conflicts of interest > 3.1 What to declare"
+        },
+        {
+          "id": "ben-03",
+          "question": "What is the company retirement contribution?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Life insurance and the retirement contribution start after the three-month probation period.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 1. Eligibility > 1.2 Start dates"
+        },
+        {
+          "id": "ben-05",
+          "question": "How much is the annual learning budget?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "ben-06",
+          "question": "What is the life insurance cover?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Part-time employees receive benefits in proportion to contracted hours, except the life insurance cover, which is a fixed amount.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 1. Eligibility > 1.1 Who is covered"
+        },
+        {
+          "id": "perf-02",
+          "question": "How many goals should I have?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Exceeds: Meaning: Consistently above the goal, with impact beyond the team; Guide: up to 15 percent of a team. Meets: Meaning: Goals met, work is reliable; Guide: most employees. P",
+          "source": "07-performance-and-promotion.md :: Performance and Promotion Policy > 1. The performance cycle > 1.3 Ratings"
+        },
+        {
+          "id": "griev-02",
+          "question": "How long does a grievance investigation take?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Suspension on full pay may be used during an investigation, for up to ten working days at a time, when there is a risk to people, data or the investigation. Submit a written grieva",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.5 Suspension"
+        },
+        {
+          "id": "griev-03",
+          "question": "How long does an appeal against a grievance outcome take?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "An appeal against a disciplinary sanction is made in writing within five working days to a manager who was not involved. The outcome is one of: upheld, partly upheld, not upheld, o",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.6 Appeal"
+        },
+        {
+          "id": "griev-05",
+          "question": "Can I bring a colleague to a disciplinary meeting?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "You may bring a colleague as a companion. It is acknowledged within two working days and a meeting is held within ten working days.",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage"
+        },
+        {
+          "id": "griev-07",
+          "question": "What counts as gross misconduct?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "Gross misconduct includes violence, harassment, theft, bribery, deliberate disclosure of confidential or candidate data, working under the influence of drugs or alcohol, and falsif",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct"
+        },
+        {
+          "id": "res-02",
+          "question": "What is the notice period during probation?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Every new employee has a probation period of three months.",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 2. Your first weeks > 2.2 Probation"
+        },
+        {
+          "id": "res-06",
+          "question": "How long can garden leave last?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "The contract continues during garden leave.",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 1. Resigning > 1.3 Garden leave"
+        },
+        {
+          "id": "it-04",
+          "question": "How quickly must I report a lost laptop?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Reporting quickly is always the right choice; you will not be blamed for a mistake reported honestly. The company provides a laptop, one monitor and a headset.",
+          "source": "12-it-and-acceptable-use.md :: IT and Acceptable Use Policy > 5. Incidents > 5.1 Reporting"
+        },
+        {
+          "id": "no-10",
+          "question": "What is the company's policy on cryptocurrency payments?",
+          "facts_ok": null,
+          "cite_ok": null,
+          "found": true,
+          "answer": "The final payslip includes salary up to the last working day, payment for unused accrued annual leave at the basic daily rate, and any approved expenses.",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 2. Final pay > 2.1 What is paid"
+        }
+      ]
+    },
+    "hybrid_filter_rerank": {
+      "mode": "hybrid_filter_rerank",
+      "answer_accuracy": 0.8,
+      "citation_accuracy": 0.824,
+      "answered_rate": 0.965,
+      "refusal_accuracy": 0.917,
+      "areas": {
+        "benefits": {
+          "questions": 8,
+          "answer_accuracy": 0.875,
+          "citation_accuracy": 0.875
+        },
+        "conduct": {
+          "questions": 6,
+          "answer_accuracy": 0.833,
+          "citation_accuracy": 1.0
+        },
+        "expenses": {
+          "questions": 8,
+          "answer_accuracy": 0.5,
+          "citation_accuracy": 0.5
+        },
+        "grievance": {
+          "questions": 7,
+          "answer_accuracy": 0.857,
+          "citation_accuracy": 1.0
+        },
+        "handbook": {
+          "questions": 6,
+          "answer_accuracy": 0.667,
+          "citation_accuracy": 0.833
+        },
+        "it": {
+          "questions": 7,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 0.857
+        },
+        "leave": {
+          "questions": 9,
+          "answer_accuracy": 0.778,
+          "citation_accuracy": 0.778
+        },
+        "performance": {
+          "questions": 7,
+          "answer_accuracy": 0.714,
+          "citation_accuracy": 0.714
+        },
+        "privacy": {
+          "questions": 6,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 1.0
+        },
+        "remote": {
+          "questions": 8,
+          "answer_accuracy": 0.875,
+          "citation_accuracy": 0.75
+        },
+        "resignation": {
+          "questions": 7,
+          "answer_accuracy": 0.571,
+          "citation_accuracy": 0.714
+        },
+        "safety": {
+          "questions": 6,
+          "answer_accuracy": 1.0,
+          "citation_accuracy": 1.0
+        },
+        "unanswerable": {
+          "questions": 12,
+          "answer_accuracy": 0.0,
+          "citation_accuracy": 0.0
+        }
+      },
+      "misses": [
+        {
+          "id": "hb-02",
+          "question": "How long is the probation period?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "During probation the notice period is thirty days on either side (see 9.2).",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 2. Your first weeks > 2.2 Probation"
+        },
+        {
+          "id": "hb-03",
+          "question": "When is payday?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Salaries are reviewed once a year, in January, and any change takes effect from 1 February.",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 4. Pay and payroll > 4.3 Salary review"
+        },
+        {
+          "id": "leave-07",
+          "question": "How much notice do I give for annual leave?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The annual bonus is discretionary and is not paid pro rata unless the employee worked at least nine months of the performance year and left with notice properly given. Annual leave",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 2. Final pay > 2.3 Bonus on leaving"
+        },
+        {
+          "id": "leave-08",
+          "question": "How many days of marriage leave are paid?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "On leaving, unused accrued days are paid at the basic daily rate, calculated as monthly basic salary divided by 30.",
+          "source": "02-leave-and-attendance.md :: Leave and Attendance Policy > 2. Annual leave > 2.3 Payment instead of leave"
+        },
+        {
+          "id": "remote-01",
+          "question": "How many days per week can I work remotely on a hybrid contract?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Messages outside your working hours are not expected to be answered until the next working day, unless your contract names an on-call rota. Hybrid employees work up to two days per",
+          "source": "03-remote-and-hybrid-work.md :: Remote and Hybrid Work Policy > 4. Working remotely well > 4.3 Right to disconnect"
+        },
+        {
+          "id": "remote-07",
+          "question": "Can my manager require full office attendance temporarily?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-04",
+          "question": "When can I fly business class?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-05",
+          "question": "What is the mileage rate for using my own car?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": false,
+          "answer": "I could not find this in the HR handbook. Please contact HR.",
+          "source": null
+        },
+        {
+          "id": "exp-06",
+          "question": "How much training budget can my manager approve?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "1,000 USD per year per employee for courses, books, conferences and certifications, approved by the manager. Unused budget does not carry over.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 5. Other benefits > 5.1 Learning budget"
+        },
+        {
+          "id": "exp-07",
+          "question": "How much notice does international travel need?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "International travel: 45 USD per day. Notice may be shortened only by written agreement between the employee and the company.",
+          "source": "04-expenses-and-travel.md :: Expenses and Travel Policy > 2. Travel > 2.5 Meals and incidentals"
+        },
+        {
+          "id": "cond-06",
+          "question": "When must I declare a conflict of interest?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "Declare any outside work, a financial interest in a supplier or customer, or a family relationship with a candidate or supplier.",
+          "source": "05-code-of-conduct.md :: Code of Conduct > 3. Conflicts of interest > 3.1 What to declare"
+        },
+        {
+          "id": "ben-06",
+          "question": "What is the life insurance cover?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Part-time employees receive benefits in proportion to contracted hours, except the life insurance cover, which is a fixed amount.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 1. Eligibility > 1.1 Who is covered"
+        },
+        {
+          "id": "perf-02",
+          "question": "How many goals should I have?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Exceeds: Meaning: Consistently above the goal, with impact beyond the team; Guide: up to 15 percent of a team. Meets: Meaning: Goals met, work is reliable; Guide: most employees. P",
+          "source": "07-performance-and-promotion.md :: Performance and Promotion Policy > 1. The performance cycle > 1.3 Ratings"
+        },
+        {
+          "id": "perf-03",
+          "question": "What is the maximum annual bonus?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "The annual increase pool is decided by the company in January.",
+          "source": "07-performance-and-promotion.md :: Performance and Promotion Policy > 2. Pay and bonus > 2.1 Annual increase"
+        },
+        {
+          "id": "griev-07",
+          "question": "What counts as gross misconduct?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "Gross misconduct includes violence, harassment, theft, bribery, deliberate disclosure of confidential or candidate data, working under the influence of drugs or alcohol, and falsif",
+          "source": "08-grievance-and-discipline.md :: Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct"
+        },
+        {
+          "id": "res-01",
+          "question": "What is the notice period after probation?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Life insurance and the retirement contribution start after the three-month probation period.",
+          "source": "06-benefits-and-insurance.md :: Benefits and Insurance Policy > 1. Eligibility > 1.2 Start dates"
+        },
+        {
+          "id": "res-02",
+          "question": "What is the notice period during probation?",
+          "facts_ok": false,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Every new employee has a probation period of three months.",
+          "source": "01-employee-handbook.md :: Nile Bloom Technologies: Employee Handbook > 2. Your first weeks > 2.2 Probation"
+        },
+        {
+          "id": "res-06",
+          "question": "How long can garden leave last?",
+          "facts_ok": false,
+          "cite_ok": true,
+          "found": true,
+          "answer": "The contract continues during garden leave. The final payslip includes salary up to the last working day, payment for unused accrued annual leave at the basic daily rate, and any a",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 1. Resigning > 1.3 Garden leave"
+        },
+        {
+          "id": "it-04",
+          "question": "How quickly must I report a lost laptop?",
+          "facts_ok": true,
+          "cite_ok": false,
+          "found": true,
+          "answer": "Reporting quickly is always the right choice; you will not be blamed for a mistake reported honestly. Report a lost or stolen device to it-support@nilebloom.example immediately, at",
+          "source": "12-it-and-acceptable-use.md :: IT and Acceptable Use Policy > 5. Incidents > 5.1 Reporting"
+        },
+        {
+          "id": "no-10",
+          "question": "What is the company's policy on cryptocurrency payments?",
+          "facts_ok": null,
+          "cite_ok": null,
+          "found": true,
+          "answer": "The final payslip includes salary up to the last working day, payment for unused accrued annual leave at the basic daily rate, and any approved expenses.",
+          "source": "09-resignation-and-offboarding.md :: Resignation and Offboarding Policy > 2. Final pay > 2.1 What is paid"
+        }
+      ]
+    }
+  }
+}

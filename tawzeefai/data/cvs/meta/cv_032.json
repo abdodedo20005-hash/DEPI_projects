@@ -1,0 +1,45 @@
+{
+  "cv_id": "cv_032",
+  "file": "cv_032.pdf",
+  "target_job": "ml_engineer",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf_complex",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Karim Zaki",
+    "email": "karim.zaki25@example.com",
+    "phone": "01000007025",
+    "governorate": "Assiut",
+    "dob": "10/03/2000",
+    "gender": "male",
+    "university": "German University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Airflow",
+      "GitLab",
+      "Docker",
+      "Cloud Computing",
+      "NumPy",
+      "Machine Learning",
+      "scikit-learn",
+      "Blockchain",
+      "Cloud Platforms",
+      "Digital Transformation",
+      "FastAPI",
+      "K8s",
+      "GitHub",
+      "Artificial Intelligence",
+      "PyTorch",
+      "Large Language Models"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 4,
+    "education_field": "Computer Engineering",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Completed"
+  }
+}

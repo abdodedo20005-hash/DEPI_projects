@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_022",
+  "file": "cv_022.pdf",
+  "target_job": "data_scientist",
+  "pool": "edge",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "fresh_grad",
+  "planted_pii": {
+    "name": "Heba Badawi",
+    "email": "heba.badawi56@example.com",
+    "phone": "01000028156",
+    "governorate": "Sohag",
+    "dob": "16/01/2005",
+    "gender": "female",
+    "university": "Tanta University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Microsoft Office",
+      "regression analysis",
+      "NLP",
+      "Communication",
+      "Pandas",
+      "MySQL"
+    ],
+    "evidence_skills": [
+      "Pandas",
+      "MySQL",
+      "regression analysis",
+      "NLP"
+    ],
+    "relevant_years": 3,
+    "education_field": "Statistics",
+    "n_projects": 2,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

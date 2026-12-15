@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_070",
+  "file": "cv_070.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "edge",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "fresh_grad",
+  "planted_pii": {
+    "name": "Hassan Badawi",
+    "email": "hassan.badawi25@example.com",
+    "phone": "01000006925",
+    "governorate": "Assiut",
+    "dob": "25/11/2005",
+    "gender": "male",
+    "university": "German University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "marketing automation",
+      "GA4",
+      "Time Management",
+      "Google Ads",
+      "Microsoft Office",
+      "copywriting"
+    ],
+    "evidence_skills": [
+      "copywriting",
+      "GA4",
+      "Google Ads",
+      "marketing automation"
+    ],
+    "relevant_years": 2,
+    "education_field": "Business Administration",
+    "n_projects": 2,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Postponed"
+  }
+}

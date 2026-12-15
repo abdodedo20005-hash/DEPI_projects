@@ -1,0 +1,42 @@
+{
+  "cv_id": "cv_050",
+  "file": "cv_050.pdf",
+  "target_job": "frontend_developer",
+  "pool": "dev",
+  "language": "ar",
+  "format": "pdf_complex",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "طارق شحاتة",
+    "email": "tarek.shehata09@example.com",
+    "phone": "01000093909",
+    "governorate": "الغربية",
+    "dob": "07/10/2001",
+    "gender": "male",
+    "university": "الجامعة الألمانية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "JavaScript",
+      "State Management",
+      "Microsoft Office",
+      "Modern Frontend Framework",
+      "Axios",
+      "Sass",
+      "Teamwork"
+    ],
+    "evidence_skills": [
+      "JavaScript",
+      "Modern Frontend Framework",
+      "Sass",
+      "Axios",
+      "State Management"
+    ],
+    "relevant_years": 2,
+    "education_field": "Software Engineering",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Postponed"
+  }
+}

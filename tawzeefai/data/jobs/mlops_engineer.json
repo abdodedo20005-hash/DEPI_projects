@@ -1,0 +1,123 @@
+{
+  "job_id": "mlops_engineer",
+  "title": "MLOps Engineer",
+  "title_ar": "مهندس MLOps",
+  "department": "AI Engineering",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Containers and Orchestration",
+      "aliases": [
+        "Docker",
+        "Kubernetes",
+        "Helm"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "CI/CD",
+      "aliases": [
+        "GitHub Actions",
+        "Jenkins",
+        "GitLab CI",
+        "ArgoCD"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "ML Pipeline Orchestration",
+      "aliases": [
+        "Kubeflow",
+        "Airflow",
+        "MLflow",
+        "DVC",
+        "pipelines"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Cloud ML Platforms",
+      "aliases": [
+        "AWS SageMaker",
+        "Vertex AI",
+        "Azure ML",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Monitoring and Drift Detection",
+      "aliases": [
+        "Prometheus",
+        "Grafana",
+        "Evidently",
+        "model monitoring"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Infrastructure as Code",
+      "aliases": [
+        "Terraform",
+        "Ansible"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Model Serving",
+      "aliases": [
+        "KServe",
+        "Seldon",
+        "BentoML",
+        "Triton"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Feature Stores",
+      "aliases": [
+        "Feast",
+        "Tecton"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "GPU Infrastructure",
+      "aliases": [
+        "CUDA",
+        "GPU scheduling",
+        "multi-GPU"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Build and maintain platforms for training, registry and deployment of models",
+    "Automate testing and release of models with CI/CD",
+    "Monitor production models for latency, errors and data drift",
+    "Manage GPU and cloud resources and control their cost"
+  ],
+  "description_text": "We are hiring an MLOps Engineer to run the platform that trains, ships and monitors machine learning models. You will manage Kubernetes clusters, build CI/CD and pipeline orchestration, operate a model registry and serving layer, and set up monitoring for drift and performance. You will support many teams of data scientists and ML engineers. Unlike the ML Engineer role, you are not expected to design or train models yourself; the emphasis is on infrastructure, automation and reliability.",
+  "tier": "catalog",
+  "confusable_with": [
+    "cloud_engineer",
+    "data_engineer",
+    "devops_engineer",
+    "ml_engineer"
+  ]
+}

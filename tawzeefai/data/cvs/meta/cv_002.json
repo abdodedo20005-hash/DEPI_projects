@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_002",
+  "file": "cv_002.pdf",
+  "target_job": "data_analyst",
+  "pool": "dev",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "ياسمين حبيب",
+    "email": "yasmin.habib02@example.com",
+    "phone": "01000032202",
+    "governorate": "المنيا",
+    "dob": "14/06/2001",
+    "gender": "female",
+    "university": "جامعة طنطا"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "hypothesis testing",
+      "Communication",
+      "SQL",
+      "Python",
+      "Microsoft Office",
+      "Power BI"
+    ],
+    "evidence_skills": [
+      "SQL",
+      "Power BI",
+      "hypothesis testing",
+      "Python"
+    ],
+    "relevant_years": 2,
+    "education_field": "Mathematics",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

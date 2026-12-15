@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_060",
+  "file": "cv_060.pdf",
+  "target_job": "frontend_developer",
+  "pool": "edge",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "overqualified",
+  "planted_pii": {
+    "name": "يوسف سالم",
+    "email": "youssef.salem98@example.com",
+    "phone": "01000081898",
+    "governorate": "الغربية",
+    "dob": "19/05/1995",
+    "gender": "male",
+    "university": "جامعة عين شمس"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Modern Frontend Framework",
+      "fetch",
+      "State Management",
+      "Cypress",
+      "Git",
+      "JavaScript or TypeScript",
+      "Problem Solving",
+      "Flexbox",
+      "Time Management",
+      "Design Tools"
+    ],
+    "evidence_skills": [
+      "JavaScript or TypeScript",
+      "Modern Frontend Framework",
+      "Flexbox",
+      "fetch",
+      "Git",
+      "Design Tools",
+      "Cypress",
+      "State Management"
+    ],
+    "relevant_years": 9,
+    "education_field": "Computer Science",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": "Completed"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_006",
+  "file": "cv_006.pdf",
+  "target_job": "data_analyst",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "دينا غانم",
+    "email": "dina.ghanem64@example.com",
+    "phone": "01000051064",
+    "governorate": "الإسكندرية",
+    "dob": "22/08/2001",
+    "gender": "female",
+    "university": "الجامعة الأمريكية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Google Sheets",
+      "Teamwork",
+      "Python",
+      "Data Visualization",
+      "Problem Solving",
+      "SQL Server"
+    ],
+    "evidence_skills": [
+      "SQL Server",
+      "Data Visualization",
+      "Google Sheets",
+      "Python"
+    ],
+    "relevant_years": 2,
+    "education_field": "Business Information Systems",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

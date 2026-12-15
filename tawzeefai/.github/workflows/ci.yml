@@ -1,0 +1,74 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          {
+            POSTGRES_USER: tawzeef,
+            POSTGRES_PASSWORD: ci_pass,
+            POSTGRES_DB: tawzeefai_test,
+          }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U tawzeef" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgresql+psycopg://tawzeef:ci_pass@localhost:5432/tawzeefai_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements-dev.txt
+      - run: python scripts/validate_data.py
+      - run: python scripts/secrets_scan.py
+      - run: pytest -q
+
+  docker-smoke:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create .env for CI
+        run: |
+          cat > .env <<EOF
+          DB_PASSWORD=ci_pass_123
+          JWT_SECRET=ci-secret-ci-secret-ci-secret-ci-secret
+          SEED_PASSWORD=CiPass12345
+          LLM_PROVIDER=fake
+          FAKE_EMBEDDINGS=true
+          EOF
+      - name: Build and start db + api
+        run: docker compose up -d --build
+      - name: Wait for the API
+        run: |
+          for i in $(seq 1 40); do
+            curl -sf http://localhost:8000/health && exit 0
+            sleep 3
+          done
+          docker compose logs
+          exit 1
+      - name: Seed, login, and check access control
+        run: |
+          docker compose exec -T api python -m app.seed
+          curl -sf -X POST localhost:8000/auth/login -d "username=hr@tawzeef.example.com&password=CiPass12345" | grep -q access_token
+          TOKEN=$(curl -sf -X POST localhost:8000/auth/login -d "username=candidate1@tawzeef.example.com&password=CiPass12345" | jq -r .access_token)
+          CODE=$(curl -s -o /dev/null -w "%{http_code}" localhost:8000/hr/ping -H "Authorization: Bearer $TOKEN")
+          echo "candidate on /hr/ping -> $CODE"
+          test "$CODE" = "403"
+      - name: Check the web UI is served
+        run: |
+          curl -sf localhost:8000/ | grep -q "TawzeefAI"
+          curl -sf localhost:8000/assets/app.js > /dev/null
+          curl -sf localhost:8000/assets/styles.css > /dev/null
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs
+      - name: Stop
+        if: always()
+        run: docker compose down -v

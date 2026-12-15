@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "split": "dev",
+    "date": "2026-12-02",
+    "embeddings": "fake (hashed bag-of-words)",
+    "arabic_support": "lexicon + optional LLM rewrite",
+    "thresholds": {
+      "MISSING_MAX": 0.34,
+      "COVERAGE_MIN": 0.5
+    },
+    "llm_answers": "no (extractive, deterministic)",
+    "n_questions": 10
+  },
+  "results": {
+    "vector": {
+      "hit_at_3": 0.875,
+      "citation_correct": 0.75,
+      "key_facts": 0.625,
+      "answered": 0.75,
+      "not_found_accuracy": 1.0,
+      "job_top1": null,
+      "job_top3": null
+    },
+    "hybrid": {
+      "hit_at_3": 1.0,
+      "citation_correct": 0.875,
+      "key_facts": 0.875,
+      "answered": 0.875,
+      "not_found_accuracy": 1.0,
+      "job_top1": null,
+      "job_top3": null
+    },
+    "hybrid_filter": {
+      "hit_at_3": 1.0,
+      "citation_correct": 0.875,
+      "key_facts": 0.875,
+      "answered": 0.875,
+      "not_found_accuracy": 1.0,
+      "job_top1": null,
+      "job_top3": null
+    },
+    "hybrid_filter_rerank": {
+      "hit_at_3": 1.0,
+      "citation_correct": 0.875,
+      "key_facts": 0.875,
+      "answered": 0.875,
+      "not_found_accuracy": 1.0,
+      "job_top1": null,
+      "job_top3": null
+    },
+    "_counts": {
+      "answerable": 8,
+      "unanswerable": 2,
+      "job": 0,
+      "chunks": {
+        "handbook": 64,
+        "job_description": 141,
+        "hire_pattern": 12
+      }
+    }
+  }
+}

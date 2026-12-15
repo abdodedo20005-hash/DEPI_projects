@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_035",
+  "file": "cv_035.pdf",
+  "target_job": "ml_engineer",
+  "pool": "edge",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "career_changer",
+  "planted_pii": {
+    "name": "كريم طه",
+    "email": "karim.taha09@example.com",
+    "phone": "01000053909",
+    "governorate": "الإسكندرية",
+    "dob": "17/03/1995",
+    "gender": "male",
+    "university": "جامعة الزقازيق"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Airflow",
+      "Communication",
+      "TensorFlow",
+      "Microsoft Office",
+      "model serving",
+      "FastAPI"
+    ],
+    "evidence_skills": [
+      "model serving",
+      "TensorFlow",
+      "FastAPI",
+      "Airflow"
+    ],
+    "relevant_years": 4,
+    "education_field": "Agriculture",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": "Postponed"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "job_id": "devops_engineer",
+  "title": "DevOps Engineer",
+  "title_ar": "مهندس DevOps",
+  "department": "Infrastructure",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Networks Engineering"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Linux Administration",
+      "aliases": [
+        "Linux",
+        "Bash",
+        "shell scripting",
+        "systemd"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "CI/CD Pipelines",
+      "aliases": [
+        "GitHub Actions",
+        "Jenkins",
+        "GitLab CI"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Containerization",
+      "aliases": [
+        "Docker",
+        "Docker Compose",
+        "container registries"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Infrastructure as Code",
+      "aliases": [
+        "Terraform",
+        "Ansible",
+        "CloudFormation"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Platforms",
+      "aliases": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Kubernetes",
+      "aliases": [
+        "K8s",
+        "Helm"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Observability",
+      "aliases": [
+        "Prometheus",
+        "Grafana",
+        "ELK",
+        "Loki"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "DevSecOps",
+      "aliases": [
+        "Vault",
+        "secrets management",
+        "image scanning"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Scripting Languages",
+      "aliases": [
+        "Python",
+        "Go"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Automate build, test and release pipelines for all services",
+    "Manage servers and containers and keep environments consistent",
+    "Provision infrastructure as code",
+    "Monitor systems, respond to incidents and improve reliability"
+  ],
+  "description_text": "We are looking for a DevOps Engineer to make software delivery fast and reliable. You will build CI/CD pipelines, manage Linux servers and containers, provision infrastructure with Terraform or Ansible, and set up monitoring and alerting. You will work with developers to shorten release cycles and with the team on incident response. Compared with the Cloud Engineer role, the emphasis is on delivery automation and operations rather than on designing cloud architecture.",
+  "tier": "catalog",
+  "confusable_with": [
+    "cloud_engineer",
+    "cybersecurity_engineer",
+    "mlops_engineer"
+  ]
+}

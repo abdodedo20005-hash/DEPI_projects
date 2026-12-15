@@ -1,0 +1,1197 @@
+{
+  "meta": {
+    "date": "2026-12-12",
+    "questions": 88
+  },
+  "by_topic": {
+    "leave": {
+      "passed": 8,
+      "total": 8
+    },
+    "hours": {
+      "passed": 5,
+      "total": 6
+    },
+    "remote": {
+      "passed": 6,
+      "total": 6
+    },
+    "expenses": {
+      "passed": 6,
+      "total": 6
+    },
+    "conduct": {
+      "passed": 6,
+      "total": 6
+    },
+    "benefits": {
+      "passed": 6,
+      "total": 6
+    },
+    "performance": {
+      "passed": 6,
+      "total": 6
+    },
+    "grievance": {
+      "passed": 5,
+      "total": 6
+    },
+    "resignation": {
+      "passed": 6,
+      "total": 6
+    },
+    "privacy": {
+      "passed": 6,
+      "total": 6
+    },
+    "safety": {
+      "passed": 6,
+      "total": 6
+    },
+    "it": {
+      "passed": 6,
+      "total": 6
+    },
+    "negative": {
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "rows": [
+    {
+      "id": "leave-en-1",
+      "topic": "leave",
+      "lang": "en",
+      "question": "How many annual leave days do I get?",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement",
+      "answer": "Less than 1 year: Paid annual leave: 21 working days. 1 to 5 years: Paid annual leave: 24 working days. More than 5 years: Paid annual leave: 27 working days.",
+      "sources": [
+        "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement"
+      ]
+    },
+    {
+      "id": "leave-en-2",
+      "topic": "leave",
+      "lang": "en",
+      "question": "how many days off do I get per year",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement",
+      "answer": "Less than 1 year: Paid annual leave: 21 working days. 1 to 5 years: Paid annual leave: 24 working days. More than 5 years: Paid annual leave: 27 working days.",
+      "sources": [
+        "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement"
+      ]
+    },
+    {
+      "id": "leave-en-3",
+      "topic": "leave",
+      "lang": "en",
+      "question": "can I carry unused leave into next year",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 2. Annual leave > 2.2 Carry-over",
+      "answer": "Up to five unused days may be carried into the next leave year and must be used by 31 March.",
+      "sources": [
+        "Leave and Attendance Policy > 2. Annual leave > 2.2 Carry-over"
+      ]
+    },
+    {
+      "id": "leave-ar-1",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "كام يوم اجازة سنوية؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement",
+      "answer": "Less than 1 year: Paid annual leave: 21 working days. 1 to 5 years: Paid annual leave: 24 working days. More than 5 years: Paid annual leave: 27 working days.",
+      "sources": [
+        "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement"
+      ]
+    },
+    {
+      "id": "leave-ar-2",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "أنا ليا كام يوم أجازة",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement",
+      "answer": "Less than 1 year: Paid annual leave: 21 working days. 1 to 5 years: Paid annual leave: 24 working days. More than 5 years: Paid annual leave: 27 working days.",
+      "sources": [
+        "Leave and Attendance Policy > 2. Annual leave > 2.1 Entitlement"
+      ]
+    },
+    {
+      "id": "leave-ar-3",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "ينفع أرحل الأجازات اللي ما استخدمتهاش للسنة الجديدة؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 2. Annual leave > 2.2 Carry-over",
+      "answer": "Up to five unused days may be carried into the next leave year and must be used by 31 March.",
+      "sources": [
+        "Leave and Attendance Policy > 2. Annual leave > 2.2 Carry-over"
+      ]
+    },
+    {
+      "id": "leave-en-4",
+      "topic": "leave",
+      "lang": "en",
+      "question": "how many sick days am I entitled to",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 3. Sick leave > 3.1 Entitlement",
+      "answer": "Sick leave is 14 working days per year on full pay, then a further 14 working days at 75 percent of basic pay.",
+      "sources": [
+        "Leave and Attendance Policy > 3. Sick leave > 3.1 Entitlement"
+      ]
+    },
+    {
+      "id": "leave-ar-4",
+      "topic": "leave",
+      "lang": "ar",
+      "question": "عندي كام يوم اجازة مرضية؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 3. Sick leave > 3.1 Entitlement",
+      "answer": "Sick leave is 14 working days per year on full pay, then a further 14 working days at 75 percent of basic pay.",
+      "sources": [
+        "Leave and Attendance Policy > 3. Sick leave > 3.1 Entitlement"
+      ]
+    },
+    {
+      "id": "hours-en-1",
+      "topic": "hours",
+      "lang": "en",
+      "question": "What are the standard working hours?",
+      "answerable": true,
+      "passed": true,
+      "why": "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.1 Standard hours",
+      "answer": "The standard working week is Sunday to Thursday, 09:00 to 17:00, with a forty-five minute break, giving 37.5 paid hours per week.",
+      "sources": [
+        "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.1 Standard hours"
+      ]
+    },
+    {
+      "id": "hours-en-2",
+      "topic": "hours",
+      "lang": "en",
+      "question": "do I get paid extra for overtime",
+      "answerable": true,
+      "passed": true,
+      "why": "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.4 Overtime",
+      "answer": "When a genuine emergency needs extra hours, your manager records them and you take the time back within the same quarter; overtime is not paid as a bonus.",
+      "sources": [
+        "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.4 Overtime"
+      ]
+    },
+    {
+      "id": "hours-en-3",
+      "topic": "hours",
+      "lang": "en",
+      "question": "when is payday",
+      "answerable": true,
+      "passed": false,
+      "why": "cited Nile Bloom Technologies: Employee Handbook > 4. Pay and payroll > 4.3 Salary review instead of 4.1 Pay cycle",
+      "answer": "Salaries are reviewed once a year, in January, and any change takes effect from 1 February.",
+      "sources": [
+        "Nile Bloom Technologies: Employee Handbook > 4. Pay and payroll > 4.3 Salary review"
+      ]
+    },
+    {
+      "id": "hours-ar-1",
+      "topic": "hours",
+      "lang": "ar",
+      "question": "ايه مواعيد الشغل الرسمية؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.1 Standard hours",
+      "answer": "The standard working week is Sunday to Thursday, 09:00 to 17:00, with a forty-five minute break, giving 37.5 paid hours per week.",
+      "sources": [
+        "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.1 Standard hours"
+      ]
+    },
+    {
+      "id": "hours-ar-2",
+      "topic": "hours",
+      "lang": "ar",
+      "question": "الأوفر تايم بيتدفع؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.4 Overtime",
+      "answer": "When a genuine emergency needs extra hours, your manager records them and you take the time back within the same quarter; overtime is not paid as a bonus.",
+      "sources": [
+        "Nile Bloom Technologies: Employee Handbook > 3. Working hours and place of work > 3.4 Overtime"
+      ]
+    },
+    {
+      "id": "hours-ar-3",
+      "topic": "hours",
+      "lang": "ar",
+      "question": "المرتب بينزل يوم كام في الشهر؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Nile Bloom Technologies: Employee Handbook > 4. Pay and payroll > 4.1 Pay cycle",
+      "answer": "Salaries are paid on the 28th of each month, or the last working day before it.",
+      "sources": [
+        "Nile Bloom Technologies: Employee Handbook > 4. Pay and payroll > 4.1 Pay cycle"
+      ]
+    },
+    {
+      "id": "remote-en-1",
+      "topic": "remote",
+      "lang": "en",
+      "question": "how many days a week can I work from home",
+      "answerable": true,
+      "passed": true,
+      "why": "Remote and Hybrid Work Policy > 1. Work modes > 1.1 Hybrid (default)",
+      "answer": "Hybrid employees work up to two days per week away from the office and at least three days in the office. The two remote days do not have to be fixed, but each team publishes a weekly pattern so meetings can be planned.",
+      "sources": [
+        "Remote and Hybrid Work Policy > 1. Work modes > 1.1 Hybrid (default)"
+      ]
+    },
+    {
+      "id": "remote-en-2",
+      "topic": "remote",
+      "lang": "en",
+      "question": "can I work from abroad for a month",
+      "answerable": true,
+      "passed": true,
+      "why": "Remote and Hybrid Work Policy > 2. Where you may work > 2.2 Working from abroad",
+      "answer": "Work from outside the country is limited to 20 working days per calendar year and needs approval from your manager and People Operations at least fifteen working days in advance. Remote employees receive a monthly connectivity allowance of 30 USD, paid with the salary and not claimed as an expense.",
+      "sources": [
+        "Remote and Hybrid Work Policy > 2. Where you may work > 2.2 Working from abroad",
+        "Remote and Hybrid Work Policy > 3. Equipment and costs > 3.2 Home internet"
+      ]
+    },
+    {
+      "id": "remote-en-3",
+      "topic": "remote",
+      "lang": "en",
+      "question": "does the company pay for my home internet",
+      "answerable": true,
+      "passed": true,
+      "why": "Remote and Hybrid Work Policy > 3. Equipment and costs > 3.2 Home internet",
+      "answer": "Remote employees receive a monthly connectivity allowance of 30 USD, paid with the salary and not claimed as an expense. A hazard in a home workspace that cannot be fixed is reported to your manager, who arranges equipment or a temporary office space.",
+      "sources": [
+        "Remote and Hybrid Work Policy > 3. Equipment and costs > 3.2 Home internet",
+        "Health and Safety Policy > 4. Remote and hybrid work safety > 4.3 Reporting a hazard at home"
+      ]
+    },
+    {
+      "id": "remote-ar-1",
+      "topic": "remote",
+      "lang": "ar",
+      "question": "ينفع أشتغل من البيت كام يوم في الأسبوع؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Remote and Hybrid Work Policy > 1. Work modes > 1.1 Hybrid (default)",
+      "answer": "Hybrid employees work up to two days per week away from the office and at least three days in the office.",
+      "sources": [
+        "Remote and Hybrid Work Policy > 1. Work modes > 1.1 Hybrid (default)"
+      ]
+    },
+    {
+      "id": "remote-ar-2",
+      "topic": "remote",
+      "lang": "ar",
+      "question": "ممكن أشتغل من بره مصر؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Remote and Hybrid Work Policy > 2. Where you may work > 2.2 Working from abroad",
+      "answer": "Work from outside the country is limited to 20 working days per calendar year and needs approval from your manager and People Operations at least fifteen working days in advance.",
+      "sources": [
+        "Remote and Hybrid Work Policy > 2. Where you may work > 2.2 Working from abroad"
+      ]
+    },
+    {
+      "id": "remote-ar-3",
+      "topic": "remote",
+      "lang": "ar",
+      "question": "الشركة بتدفع نت البيت؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Remote and Hybrid Work Policy > 3. Equipment and costs > 3.2 Home internet",
+      "answer": "Remote employees receive a monthly connectivity allowance of 30 USD, paid with the salary and not claimed as an expense. A hazard in a home workspace that cannot be fixed is reported to your manager, who arranges equipment or a temporary office space.",
+      "sources": [
+        "Remote and Hybrid Work Policy > 3. Equipment and costs > 3.2 Home internet",
+        "Health and Safety Policy > 4. Remote and hybrid work safety > 4.3 Reporting a hazard at home"
+      ]
+    },
+    {
+      "id": "expense-en-1",
+      "topic": "expenses",
+      "lang": "en",
+      "question": "what is the hotel limit per night",
+      "answerable": true,
+      "passed": true,
+      "why": "Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits",
+      "answer": "A night above the limit is reimbursed when the only available hotel within 3 km of the meeting venue is above it, with a screenshot as evidence.",
+      "sources": [
+        "Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits"
+      ]
+    },
+    {
+      "id": "expense-en-2",
+      "topic": "expenses",
+      "lang": "en",
+      "question": "how much can I spend on meals during a trip",
+      "answerable": true,
+      "passed": true,
+      "why": "Expenses and Travel Policy > 2. Travel > 2.5 Meals and incidentals",
+      "answer": "Domestic travel: 25 USD per day. No per-day allowance is paid when a meal is provided by the company or included in a conference fee.",
+      "sources": [
+        "Expenses and Travel Policy > 2. Travel > 2.5 Meals and incidentals"
+      ]
+    },
+    {
+      "id": "expense-en-3",
+      "topic": "expenses",
+      "lang": "en",
+      "question": "how do I claim an expense",
+      "answerable": true,
+      "passed": true,
+      "why": "Expenses and Travel Policy > 1. General rules > 1.2 How to claim",
+      "answer": "Submit claims in the expense system within 30 days of the cost, with an itemised receipt.",
+      "sources": [
+        "Expenses and Travel Policy > 1. General rules > 1.2 How to claim"
+      ]
+    },
+    {
+      "id": "expense-ar-1",
+      "topic": "expenses",
+      "lang": "ar",
+      "question": "حد الفندق في الليلة كام؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits",
+      "answer": "A night above the limit is reimbursed when the only available hotel within 3 km of the meeting venue is above it, with a screenshot as evidence.",
+      "sources": [
+        "Expenses and Travel Policy > 2. Travel > 2.4 Hotel limits"
+      ]
+    },
+    {
+      "id": "expense-ar-2",
+      "topic": "expenses",
+      "lang": "ar",
+      "question": "مصروف الأكل في السفر بيتحسب إزاي؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Expenses and Travel Policy > 2. Travel > 2.5 Meals and incidentals",
+      "answer": "Domestic travel: 25 USD per day. No per-day allowance is paid when a meal is provided by the company or included in a conference fee.",
+      "sources": [
+        "Expenses and Travel Policy > 2. Travel > 2.5 Meals and incidentals"
+      ]
+    },
+    {
+      "id": "expense-ar-3",
+      "topic": "expenses",
+      "lang": "ar",
+      "question": "أطالب بمصروفي إزاي؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Expenses and Travel Policy > 1. General rules > 1.2 How to claim",
+      "answer": "Submit claims in the expense system within 30 days of the cost, with an itemised receipt.",
+      "sources": [
+        "Expenses and Travel Policy > 1. General rules > 1.2 How to claim"
+      ]
+    },
+    {
+      "id": "conduct-en-1",
+      "topic": "conduct",
+      "lang": "en",
+      "question": "can I accept a gift from a supplier",
+      "answerable": true,
+      "passed": true,
+      "why": "Code of Conduct > 3. Conflicts of interest > 3.3 Gifts and hospitality",
+      "answer": "Cash and cash equivalents are never accepted. Gifts worth more than 50 USD, and any hospitality worth more than 100 USD, must be declared and are usually declined.",
+      "sources": [
+        "Code of Conduct > 3. Conflicts of interest > 3.3 Gifts and hospitality"
+      ]
+    },
+    {
+      "id": "conduct-en-2",
+      "topic": "conduct",
+      "lang": "en",
+      "question": "what counts as harassment",
+      "answerable": true,
+      "passed": true,
+      "why": "Code of Conduct > 2. Respect at work > 2.1 Harassment",
+      "answer": "Harassment is any unwelcome behaviour that creates an intimidating or hostile environment, including unwanted physical contact, sexual comments, repeated messages after a request to stop, and ridicule of a protected characteristic.",
+      "sources": [
+        "Code of Conduct > 2. Respect at work > 2.1 Harassment"
+      ]
+    },
+    {
+      "id": "conduct-en-3",
+      "topic": "conduct",
+      "lang": "en",
+      "question": "can I post about the company on social media",
+      "answerable": true,
+      "passed": true,
+      "why": "Code of Conduct > 4. Company assets and information > 4.3 Social media",
+      "answer": "Do not post confidential information, candidate data or internal screenshots.",
+      "sources": [
+        "Code of Conduct > 4. Company assets and information > 4.3 Social media"
+      ]
+    },
+    {
+      "id": "conduct-ar-1",
+      "topic": "conduct",
+      "lang": "ar",
+      "question": "ينفع أاخد هدية من مورد؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Code of Conduct > 3. Conflicts of interest > 3.3 Gifts and hospitality",
+      "answer": "Gifts worth more than 50 USD, and any hospitality worth more than 100 USD, must be declared and are usually declined. Declare any outside work, a financial interest in a supplier or customer, or a family relationship with a candidate or supplier.",
+      "sources": [
+        "Code of Conduct > 3. Conflicts of interest > 3.3 Gifts and hospitality",
+        "Code of Conduct > 3. Conflicts of interest > 3.1 What to declare"
+      ]
+    },
+    {
+      "id": "conduct-ar-2",
+      "topic": "conduct",
+      "lang": "ar",
+      "question": "ايه اللي يعتبر تحرش؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 3. Promotion > 3.1 When promotion is considered",
+      "answer": "Promotion is considered when the employee already works at the level being applied for, usually for at least two quarters. Harassment is any unwelcome behaviour that creates an intimidating or hostile environment, including unwanted physical contact, sexual comments, repeated messages after a request to stop, and ridicule of a protected characteristic.",
+      "sources": [
+        "Performance and Promotion Policy > 3. Promotion > 3.1 When promotion is considered",
+        "Code of Conduct > 2. Respect at work > 2.1 Harassment"
+      ]
+    },
+    {
+      "id": "conduct-ar-3",
+      "topic": "conduct",
+      "lang": "ar",
+      "question": "ينفع أكتب عن الشركة على السوشيال ميديا؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Code of Conduct > 4. Company assets and information > 4.3 Social media",
+      "answer": "Do not post confidential information, candidate data or internal screenshots.",
+      "sources": [
+        "Code of Conduct > 4. Company assets and information > 4.3 Social media"
+      ]
+    },
+    {
+      "id": "benefit-en-1",
+      "topic": "benefits",
+      "lang": "en",
+      "question": "what does the medical insurance cover",
+      "answerable": true,
+      "passed": true,
+      "why": "Benefits and Insurance Policy > 2. Medical insurance > 2.1 Cover",
+      "answer": "The standard plan covers outpatient visits, hospital admission, diagnostics, maternity care and prescribed medicine, with an annual limit of 100,000 USD.",
+      "sources": [
+        "Benefits and Insurance Policy > 2. Medical insurance > 2.1 Cover"
+      ]
+    },
+    {
+      "id": "benefit-en-2",
+      "topic": "benefits",
+      "lang": "en",
+      "question": "does the company contribute to my retirement plan",
+      "answerable": true,
+      "passed": true,
+      "why": "Benefits and Insurance Policy > 4. Retirement and savings > 4.1 Company contribution",
+      "answer": "The company contributes 8 percent of basic salary to the retirement plan when the employee contributes at least 4 percent.",
+      "sources": [
+        "Benefits and Insurance Policy > 4. Retirement and savings > 4.1 Company contribution"
+      ]
+    },
+    {
+      "id": "benefit-en-3",
+      "topic": "benefits",
+      "lang": "en",
+      "question": "is there a learning budget",
+      "answerable": true,
+      "passed": true,
+      "why": "Benefits and Insurance Policy > 5. Other benefits > 5.1 Learning budget",
+      "answer": "Unused budget does not carry over. Company work, reasonable personal use in breaks, learning that is relevant to your role, and open-source contribution approved by your manager.",
+      "sources": [
+        "Benefits and Insurance Policy > 5. Other benefits > 5.1 Learning budget",
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.1 Allowed"
+      ]
+    },
+    {
+      "id": "benefit-ar-1",
+      "topic": "benefits",
+      "lang": "ar",
+      "question": "التأمين الطبي بيغطي إيه؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Benefits and Insurance Policy > 2. Medical insurance > 2.1 Cover",
+      "answer": "The standard plan covers outpatient visits, hospital admission, diagnostics, maternity care and prescribed medicine, with an annual limit of 100,000 USD.",
+      "sources": [
+        "Benefits and Insurance Policy > 2. Medical insurance > 2.1 Cover"
+      ]
+    },
+    {
+      "id": "benefit-ar-2",
+      "topic": "benefits",
+      "lang": "ar",
+      "question": "الشركة بتدفع في صندوق المعاش؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Benefits and Insurance Policy > 4. Retirement and savings > 4.1 Company contribution",
+      "answer": "The company contributes 8 percent of basic salary to the retirement plan when the employee contributes at least 4 percent. Employee contributions are voluntary above that level.",
+      "sources": [
+        "Benefits and Insurance Policy > 4. Retirement and savings > 4.1 Company contribution"
+      ]
+    },
+    {
+      "id": "benefit-ar-3",
+      "topic": "benefits",
+      "lang": "ar",
+      "question": "في ميزانية للتعليم والكورسات؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Benefits and Insurance Policy > 5. Other benefits > 5.1 Learning budget",
+      "answer": "1,000 USD per year per employee for courses, books, conferences and certifications, approved by the manager. Unused budget does not carry over.",
+      "sources": [
+        "Benefits and Insurance Policy > 5. Other benefits > 5.1 Learning budget"
+      ]
+    },
+    {
+      "id": "perf-en-1",
+      "topic": "performance",
+      "lang": "en",
+      "question": "when does the performance review happen",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 1. The performance cycle > 1.1 Cycle dates",
+      "answer": "Goals are agreed by 31 January, a mid-year check happens in July, and the annual review is completed by 15 February of the following year. When performance is below the standard, the manager writes an improvement plan with two to four specific objectives, the support that will be provided, and a review period of 30 to 90 days.",
+      "sources": [
+        "Performance and Promotion Policy > 1. The performance cycle > 1.1 Cycle dates",
+        "Performance and Promotion Policy > 4. Performance improvement > 4.1 Improvement plan"
+      ]
+    },
+    {
+      "id": "perf-en-2",
+      "topic": "performance",
+      "lang": "en",
+      "question": "how is the annual bonus calculated",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 2. Pay and bonus > 2.2 Bonus",
+      "answer": "A discretionary annual bonus of up to 10 percent of basic salary may be paid with the February payroll, based on company results and individual rating.",
+      "sources": [
+        "Performance and Promotion Policy > 2. Pay and bonus > 2.2 Bonus"
+      ]
+    },
+    {
+      "id": "perf-en-3",
+      "topic": "performance",
+      "lang": "en",
+      "question": "what do I need to get promoted",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 3. Promotion > 3.1 When promotion is considered",
+      "answer": "Promotion is considered when the employee already works at the level being applied for, usually for at least two quarters. A promoted employee does not serve a new probation period.",
+      "sources": [
+        "Performance and Promotion Policy > 3. Promotion > 3.1 When promotion is considered",
+        "Performance and Promotion Policy > 3. Promotion > 3.4 Promotion and probation"
+      ]
+    },
+    {
+      "id": "perf-ar-1",
+      "topic": "performance",
+      "lang": "ar",
+      "question": "التقييم السنوي بيحصل امتى؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 1. The performance cycle > 1.1 Cycle dates",
+      "answer": "Goals are agreed by 31 January, a mid-year check happens in July, and the annual review is completed by 15 February of the following year.",
+      "sources": [
+        "Performance and Promotion Policy > 1. The performance cycle > 1.1 Cycle dates"
+      ]
+    },
+    {
+      "id": "perf-ar-2",
+      "topic": "performance",
+      "lang": "ar",
+      "question": "البونص بيتحسب إزاي؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 2. Pay and bonus > 2.2 Bonus",
+      "answer": "A discretionary annual bonus of up to 10 percent of basic salary may be paid with the February payroll, based on company results and individual rating.",
+      "sources": [
+        "Performance and Promotion Policy > 2. Pay and bonus > 2.2 Bonus"
+      ]
+    },
+    {
+      "id": "perf-ar-3",
+      "topic": "performance",
+      "lang": "ar",
+      "question": "أترقى إزاي؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Performance and Promotion Policy > 3. Promotion > 3.1 When promotion is considered",
+      "answer": "Promotion is considered when the employee already works at the level being applied for, usually for at least two quarters.",
+      "sources": [
+        "Performance and Promotion Policy > 3. Promotion > 3.1 When promotion is considered"
+      ]
+    },
+    {
+      "id": "griev-en-1",
+      "topic": "grievance",
+      "lang": "en",
+      "question": "how do I raise a formal grievance",
+      "answerable": true,
+      "passed": true,
+      "why": "Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage",
+      "answer": "Submit a written grievance to people@nilebloom.example.",
+      "sources": [
+        "Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage"
+      ]
+    },
+    {
+      "id": "griev-en-2",
+      "topic": "grievance",
+      "lang": "en",
+      "question": "what are the disciplinary stages",
+      "answerable": true,
+      "passed": false,
+      "why": "cited Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage instead of 2.2 Stages",
+      "answer": "Submit a written grievance to people@nilebloom.example.",
+      "sources": [
+        "Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage"
+      ]
+    },
+    {
+      "id": "griev-en-3",
+      "topic": "grievance",
+      "lang": "en",
+      "question": "what counts as gross misconduct",
+      "answerable": true,
+      "passed": true,
+      "why": "Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct",
+      "answer": "Gross misconduct includes violence, harassment, theft, bribery, deliberate disclosure of confidential or candidate data, working under the influence of drugs or alcohol, and falsifying records.",
+      "sources": [
+        "Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct"
+      ]
+    },
+    {
+      "id": "griev-ar-1",
+      "topic": "grievance",
+      "lang": "ar",
+      "question": "أقدم شكوى رسمية إزاي؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage",
+      "answer": "Submit a written grievance to people@nilebloom.example. A concern about pay, treatment, safety or a possible breach of policy can be raised informally with your manager, or formally through the grievance procedure in the Grievance and Discipline policy.",
+      "sources": [
+        "Grievance and Discipline Policy > 1. Grievances > 1.2 Formal stage",
+        "Nile Bloom Technologies: Employee Handbook > 6. Speaking up > 6.2 Concerns and complaints"
+      ]
+    },
+    {
+      "id": "griev-ar-2",
+      "topic": "grievance",
+      "lang": "ar",
+      "question": "مراحل الجزاءات إيه؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Grievance and Discipline Policy > 2. Discipline > 2.2 Stages",
+      "answer": "Verbal warning: Typical example: First instance of lateness or a minor procedure breach; Record kept: 6 months. Written warning: Typical example: Repeated minor breach after a verbal warning; Record kept: 12 months. Final written warning: Typical example: Serious breach, or a further breach after a written warning; Record kept: 24 months. Dismissal with notice: Typical example: Sustained poor conduct after a final warning; Record kept: permanent. Summary dismissal: Typical example: Gross misconduct; Record kept: permanent.",
+      "sources": [
+        "Grievance and Discipline Policy > 2. Discipline > 2.2 Stages"
+      ]
+    },
+    {
+      "id": "griev-ar-3",
+      "topic": "grievance",
+      "lang": "ar",
+      "question": "ايه اللي يعتبر مخالفة جسيمة؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct",
+      "answer": "Gross misconduct includes violence, harassment, theft, bribery, deliberate disclosure of confidential or candidate data, working under the influence of drugs or alcohol, and falsifying records.",
+      "sources": [
+        "Grievance and Discipline Policy > 2. Discipline > 2.3 Gross misconduct"
+      ]
+    },
+    {
+      "id": "resign-en-1",
+      "topic": "resignation",
+      "lang": "en",
+      "question": "how much notice do I have to give when I resign",
+      "answerable": true,
+      "passed": true,
+      "why": "Resignation and Offboarding Policy > 1. Resigning > 1.2 Notice periods",
+      "answer": "During probation, either side: Notice: 30 days. After probation, employee: Notice: 60 days. After probation, company: Notice: 60 days. Fixed-term contract: Notice: as written in the contract, otherwise 30 days.",
+      "sources": [
+        "Resignation and Offboarding Policy > 1. Resigning > 1.2 Notice periods"
+      ]
+    },
+    {
+      "id": "resign-en-2",
+      "topic": "resignation",
+      "lang": "en",
+      "question": "when do I return my laptop after leaving",
+      "answerable": true,
+      "passed": true,
+      "why": "Leave and Attendance Policy > 3. Sick leave > 3.3 Long-term illness",
+      "answer": "Absence longer than 28 working days in a rolling twelve months is managed with People Operations and may include a temporary change of duties, a phased return, or referral to the company medical adviser. Return the laptop, monitor, headset, access card and any corporate card on or before the last working day.",
+      "sources": [
+        "Leave and Attendance Policy > 3. Sick leave > 3.3 Long-term illness",
+        "Resignation and Offboarding Policy > 3. Handover and equipment > 3.2 Equipment"
+      ]
+    },
+    {
+      "id": "resign-en-3",
+      "topic": "resignation",
+      "lang": "en",
+      "question": "will I get a reference letter",
+      "answerable": true,
+      "passed": true,
+      "why": "Resignation and Offboarding Policy > 5. References",
+      "answer": "A fuller reference is given only with the employee's written consent and is factual.",
+      "sources": [
+        "Resignation and Offboarding Policy > 5. References"
+      ]
+    },
+    {
+      "id": "resign-ar-1",
+      "topic": "resignation",
+      "lang": "ar",
+      "question": "لازم أقدم استقالتي قبلها بكام يوم؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Resignation and Offboarding Policy > 1. Resigning > 1.2 Notice periods",
+      "answer": "During probation, either side: Notice: 30 days. After probation, employee: Notice: 60 days. After probation, company: Notice: 60 days. Fixed-term contract: Notice: as written in the contract, otherwise 30 days.",
+      "sources": [
+        "Resignation and Offboarding Policy > 1. Resigning > 1.2 Notice periods",
+        "Resignation and Offboarding Policy > 1. Resigning > 1.3 Garden leave"
+      ]
+    },
+    {
+      "id": "resign-ar-2",
+      "topic": "resignation",
+      "lang": "ar",
+      "question": "هرجع اللابتوب إمتى؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Resignation and Offboarding Policy > 3. Handover and equipment > 3.2 Equipment",
+      "answer": "Return the laptop, monitor, headset, access card and any corporate card on or before the last working day.",
+      "sources": [
+        "Resignation and Offboarding Policy > 3. Handover and equipment > 3.2 Equipment"
+      ]
+    },
+    {
+      "id": "resign-ar-3",
+      "topic": "resignation",
+      "lang": "ar",
+      "question": "هاخد شهادة خبرة؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Resignation and Offboarding Policy > 5. References",
+      "answer": "A fuller reference is given only with the employee's written consent and is factual. Remote employees receive a monthly connectivity allowance of 30 USD, paid with the salary and not claimed as an expense.",
+      "sources": [
+        "Resignation and Offboarding Policy > 5. References",
+        "Remote and Hybrid Work Policy > 3. Equipment and costs > 3.2 Home internet"
+      ]
+    },
+    {
+      "id": "privacy-en-1",
+      "topic": "privacy",
+      "lang": "en",
+      "question": "how long do you keep candidate CVs",
+      "answerable": true,
+      "passed": true,
+      "why": "Data Protection and Privacy Policy > 2. Candidate data > 2.3 Retention",
+      "answer": "Unsuccessful candidate data is deleted 12 months after the decision, or earlier on request. Name, contact details, CV content, application answers and interview notes.",
+      "sources": [
+        "Data Protection and Privacy Policy > 2. Candidate data > 2.3 Retention",
+        "Data Protection and Privacy Policy > 2. Candidate data > 2.1 What is collected"
+      ]
+    },
+    {
+      "id": "privacy-en-2",
+      "topic": "privacy",
+      "lang": "en",
+      "question": "who can see my employee data",
+      "answerable": true,
+      "passed": true,
+      "why": "Data Protection and Privacy Policy > 3. Employee data > 3.2 Access",
+      "answer": "Managers see their team's leave, performance and contact data. Candidate and employee data is personal data even when it is not sensitive.",
+      "sources": [
+        "Data Protection and Privacy Policy > 3. Employee data > 3.2 Access",
+        "Data Protection and Privacy Policy > 1. Principles"
+      ]
+    },
+    {
+      "id": "privacy-en-3",
+      "topic": "privacy",
+      "lang": "en",
+      "question": "do you share my data with third parties",
+      "answerable": true,
+      "passed": true,
+      "why": "Data Protection and Privacy Policy > 4. Handling data > 4.2 Sharing with third parties",
+      "answer": "A supplier that processes personal data needs a written agreement and a security review by the Data Protection Officer before any data is shared.",
+      "sources": [
+        "Data Protection and Privacy Policy > 4. Handling data > 4.2 Sharing with third parties"
+      ]
+    },
+    {
+      "id": "privacy-ar-1",
+      "topic": "privacy",
+      "lang": "ar",
+      "question": "بتحتفظوا بالسير الذاتية قد إيه؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Data Protection and Privacy Policy > 2. Candidate data > 2.3 Retention",
+      "answer": "Unsuccessful candidate data is deleted 12 months after the decision, or earlier on request.",
+      "sources": [
+        "Data Protection and Privacy Policy > 2. Candidate data > 2.3 Retention"
+      ]
+    },
+    {
+      "id": "privacy-ar-2",
+      "topic": "privacy",
+      "lang": "ar",
+      "question": "مين بيشوف بياناتي؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Data Protection and Privacy Policy > 3. Employee data > 3.2 Access",
+      "answer": "Managers see their team's leave, performance and contact data.",
+      "sources": [
+        "Data Protection and Privacy Policy > 3. Employee data > 3.2 Access"
+      ]
+    },
+    {
+      "id": "privacy-ar-3",
+      "topic": "privacy",
+      "lang": "ar",
+      "question": "بتشاركوا بياناتي مع شركات تانية؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Data Protection and Privacy Policy > 4. Handling data > 4.2 Sharing with third parties",
+      "answer": "A supplier that processes personal data needs a written agreement and a security review by the Data Protection Officer before any data is shared.",
+      "sources": [
+        "Data Protection and Privacy Policy > 4. Handling data > 4.2 Sharing with third parties"
+      ]
+    },
+    {
+      "id": "safety-en-1",
+      "topic": "safety",
+      "lang": "en",
+      "question": "what do I do if there is a fire",
+      "answerable": true,
+      "passed": true,
+      "why": "Health and Safety Policy > 2. Office safety > 2.1 Fire and evacuation",
+      "answer": "A fire drill is held twice a year.",
+      "sources": [
+        "Health and Safety Policy > 2. Office safety > 2.1 Fire and evacuation"
+      ]
+    },
+    {
+      "id": "safety-en-2",
+      "topic": "safety",
+      "lang": "en",
+      "question": "how often should I take breaks from the screen",
+      "answerable": true,
+      "passed": true,
+      "why": "Health and Safety Policy > 3. Display screen work > 3.2 Breaks",
+      "answer": "Take a break of at least five minutes from the screen every hour.",
+      "sources": [
+        "Health and Safety Policy > 3. Display screen work > 3.2 Breaks"
+      ]
+    },
+    {
+      "id": "safety-en-3",
+      "topic": "safety",
+      "lang": "en",
+      "question": "what should my home workstation be like",
+      "answerable": true,
+      "passed": true,
+      "why": "Health and Safety Policy > 4. Remote and hybrid work safety > 4.1 Home workstation",
+      "answer": "A remote employee confirms a safe workstation: a chair with back support, a screen at eye level, and no trailing cables. A hazard in a home workspace that cannot be fixed is reported to your manager, who arranges equipment or a temporary office space.",
+      "sources": [
+        "Health and Safety Policy > 4. Remote and hybrid work safety > 4.1 Home workstation",
+        "Health and Safety Policy > 4. Remote and hybrid work safety > 4.3 Reporting a hazard at home"
+      ]
+    },
+    {
+      "id": "safety-ar-1",
+      "topic": "safety",
+      "lang": "ar",
+      "question": "لو حصل حريق أعمل إيه؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Health and Safety Policy > 2. Office safety > 2.1 Fire and evacuation",
+      "answer": "Evacuation routes and assembly points are posted on every floor.",
+      "sources": [
+        "Health and Safety Policy > 2. Office safety > 2.1 Fire and evacuation"
+      ]
+    },
+    {
+      "id": "safety-ar-2",
+      "topic": "safety",
+      "lang": "ar",
+      "question": "كل قد إيه أرتاح من الشاشة؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Health and Safety Policy > 3. Display screen work > 3.2 Breaks",
+      "answer": "Take a break of at least five minutes from the screen every hour.",
+      "sources": [
+        "Health and Safety Policy > 3. Display screen work > 3.2 Breaks"
+      ]
+    },
+    {
+      "id": "safety-ar-3",
+      "topic": "safety",
+      "lang": "ar",
+      "question": "الشغل من البيت لازم يكون فيه إيه؟",
+      "answerable": true,
+      "passed": true,
+      "why": "Health and Safety Policy > 4. Remote and hybrid work safety > 4.1 Home workstation",
+      "answer": "A remote employee confirms a safe workstation: a chair with back support, a screen at eye level, and no trailing cables. A hazard in a home workspace that cannot be fixed is reported to your manager, who arranges equipment or a temporary office space.",
+      "sources": [
+        "Health and Safety Policy > 4. Remote and hybrid work safety > 4.1 Home workstation",
+        "Health and Safety Policy > 4. Remote and hybrid work safety > 4.3 Reporting a hazard at home"
+      ]
+    },
+    {
+      "id": "it-en-1",
+      "topic": "it",
+      "lang": "en",
+      "question": "what are the password rules",
+      "answerable": true,
+      "passed": true,
+      "why": "IT and Acceptable Use Policy > 1. Accounts and access > 1.2 Passwords and sign-in",
+      "answer": "Use the company password manager.",
+      "sources": [
+        "IT and Acceptable Use Policy > 1. Accounts and access > 1.2 Passwords and sign-in"
+      ]
+    },
+    {
+      "id": "it-en-2",
+      "topic": "it",
+      "lang": "en",
+      "question": "can I install software on my work laptop",
+      "answerable": true,
+      "passed": true,
+      "why": "IT and Acceptable Use Policy > 3. Acceptable use > 3.2 Not allowed",
+      "answer": "Installing unapproved software, using company systems for a side business, mining cryptocurrency, downloading pirated material, or connecting the laptop to an untrusted network without the VPN. Return the laptop, monitor, headset, access card and any corporate card on or before the last working day.",
+      "sources": [
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.2 Not allowed",
+        "Resignation and Offboarding Policy > 3. Handover and equipment > 3.2 Equipment"
+      ]
+    },
+    {
+      "id": "it-en-3",
+      "topic": "it",
+      "lang": "en",
+      "question": "am I allowed to use AI tools for work",
+      "answerable": true,
+      "passed": true,
+      "why": "IT and Acceptable Use Policy > 3. Acceptable use > 3.3 Artificial intelligence tools",
+      "answer": "Candidate CVs, employee records, credentials and source code must not be pasted into a public AI tool. Company work, reasonable personal use in breaks, learning that is relevant to your role, and open-source contribution approved by your manager.",
+      "sources": [
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.3 Artificial intelligence tools",
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.1 Allowed"
+      ]
+    },
+    {
+      "id": "it-ar-1",
+      "topic": "it",
+      "lang": "ar",
+      "question": "قواعد الباسورد إيه؟",
+      "answerable": true,
+      "passed": true,
+      "why": "IT and Acceptable Use Policy > 1. Accounts and access > 1.2 Passwords and sign-in",
+      "answer": "Use the company password manager.",
+      "sources": [
+        "IT and Acceptable Use Policy > 1. Accounts and access > 1.2 Passwords and sign-in"
+      ]
+    },
+    {
+      "id": "it-ar-2",
+      "topic": "it",
+      "lang": "ar",
+      "question": "ينفع أنزل برامج على اللابتوب؟",
+      "answerable": true,
+      "passed": true,
+      "why": "IT and Acceptable Use Policy > 3. Acceptable use > 3.2 Not allowed",
+      "answer": "Installing unapproved software, using company systems for a side business, mining cryptocurrency, downloading pirated material, or connecting the laptop to an untrusted network without the VPN.",
+      "sources": [
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.2 Not allowed"
+      ]
+    },
+    {
+      "id": "it-ar-3",
+      "topic": "it",
+      "lang": "ar",
+      "question": "ينفع أستخدم شات جي بي تي في الشغل؟",
+      "answerable": true,
+      "passed": true,
+      "why": "IT and Acceptable Use Policy > 3. Acceptable use > 3.3 Artificial intelligence tools",
+      "answer": "Only the approved AI services listed on the IT portal may be used. Company work, reasonable personal use in breaks, learning that is relevant to your role, and open-source contribution approved by your manager.",
+      "sources": [
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.3 Artificial intelligence tools",
+        "IT and Acceptable Use Policy > 3. Acceptable use > 3.1 Allowed"
+      ]
+    },
+    {
+      "id": "neg-en-1",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Do you offer a company car scheme?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-en-2",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Are office dogs allowed?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-en-3",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Is there a stock option plan?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-en-4",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Do you give childcare vouchers?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-en-5",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Can I take a sabbatical?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-en-6",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Do you pay for an MBA?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-en-7",
+      "topic": "negative",
+      "lang": "en",
+      "question": "Is there parking at the office?",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "I could not find this in the HR handbook. Please contact HR.",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-1",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في عربية من الشركة؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-2",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "ينفع أجيب كلب المكتب؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-3",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في أسهم للشركة للموظفين؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-4",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في بدل حضانة؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-5",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "ينفع آخد تفرغ سنة؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-6",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "بتدفعوا مصاريف الماجستير؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    },
+    {
+      "id": "neg-ar-7",
+      "topic": "negative",
+      "lang": "ar",
+      "question": "في مكان باركينج للموظفين؟",
+      "answerable": false,
+      "passed": true,
+      "why": "refused, as it should",
+      "answer": "مش لاقي الإجابة دي في دليل الموظف. من فضلك كلّم قسم الموارد البشرية (HR).",
+      "sources": []
+    }
+  ]
+}

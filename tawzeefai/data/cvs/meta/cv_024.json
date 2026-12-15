@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_024",
+  "file": "cv_024.docx",
+  "target_job": "data_scientist",
+  "pool": "edge",
+  "language": "ar",
+  "format": "docx",
+  "quality_label": "overqualified",
+  "planted_pii": {
+    "name": "سارة غانم",
+    "email": "sara.ghanem73@example.com",
+    "phone": "01000032573",
+    "governorate": "الغربية",
+    "dob": "22/02/1995",
+    "gender": "female",
+    "university": "جامعة الزقازيق"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Deep Learning",
+      "Microsoft Office",
+      "Experiment Design",
+      "NLP",
+      "Teamwork",
+      "Statistics and Probability",
+      "NumPy",
+      "scikit-learn",
+      "exploratory data analysis",
+      "SQL"
+    ],
+    "evidence_skills": [
+      "NumPy",
+      "Statistics and Probability",
+      "scikit-learn",
+      "SQL",
+      "exploratory data analysis",
+      "NLP",
+      "Deep Learning",
+      "Experiment Design"
+    ],
+    "relevant_years": 10,
+    "education_field": "Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

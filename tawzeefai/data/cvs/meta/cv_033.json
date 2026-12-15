@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_033",
+  "file": "cv_033.pdf",
+  "target_job": "ml_engineer",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "دينا بدوي",
+    "email": "dina.badawi16@example.com",
+    "phone": "01000015016",
+    "governorate": "القليوبية",
+    "dob": "06/09/2003",
+    "gender": "female",
+    "university": "جامعة القاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Machine Learning",
+      "MLflow",
+      "Time Management",
+      "Microsoft Office"
+    ],
+    "evidence_skills": [
+      "Machine Learning",
+      "MLflow"
+    ],
+    "relevant_years": 2,
+    "education_field": "Agriculture",
+    "n_projects": 0,
+    "missing_mandatory": "Python",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

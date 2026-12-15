@@ -1,0 +1,42 @@
+{
+  "cv_id": "cv_014",
+  "file": "cv_014.docx",
+  "target_job": "data_scientist",
+  "pool": "dev",
+  "language": "ar",
+  "format": "docx",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "ياسمين بدوي",
+    "email": "yasmin.badawi85@example.com",
+    "phone": "01000067785",
+    "governorate": "سوهاج",
+    "dob": "04/11/2002",
+    "gender": "female",
+    "university": "جامعة مصر الدولية"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Bayesian methods",
+      "scikit-learn",
+      "Microsoft Office",
+      "Problem Solving",
+      "MySQL",
+      "NumPy",
+      "Cloud Platforms"
+    ],
+    "evidence_skills": [
+      "NumPy",
+      "Bayesian methods",
+      "scikit-learn",
+      "MySQL",
+      "Cloud Platforms"
+    ],
+    "relevant_years": 3,
+    "education_field": "Engineering",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

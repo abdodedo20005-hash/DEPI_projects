@@ -1,0 +1,42 @@
+{
+  "cv_id": "cv_042",
+  "file": "cv_042.pdf",
+  "target_job": "backend_developer",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "يوسف رمضان",
+    "email": "youssef.ramadan80@example.com",
+    "phone": "01000029480",
+    "governorate": "أسيوط",
+    "dob": "27/01/2002",
+    "gender": "male",
+    "university": "جامعة المستقبل في مصر"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Relational Databases",
+      "Spring Boot",
+      "Teamwork",
+      "Go",
+      "Authentication and Security",
+      "Microsoft Office",
+      "Celery"
+    ],
+    "evidence_skills": [
+      "Go",
+      "Spring Boot",
+      "Relational Databases",
+      "Authentication and Security",
+      "Celery"
+    ],
+    "relevant_years": 2,
+    "education_field": "Information Systems",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": "Postponed"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_023",
+  "file": "cv_023.pdf",
+  "target_job": "data_scientist",
+  "pool": "edge",
+  "language": "mixed",
+  "format": "pdf_complex",
+  "quality_label": "career_changer",
+  "planted_pii": {
+    "name": "سلمى شحاتة",
+    "email": "salma.shehata32@example.com",
+    "phone": "01000063632",
+    "governorate": "الجيزة",
+    "dob": "18/09/1995",
+    "gender": "female",
+    "university": "جامعة الزقازيق"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "data cleaning",
+      "natural language processing",
+      "Teamwork",
+      "MySQL",
+      "Time Management",
+      "Machine Learning"
+    ],
+    "evidence_skills": [
+      "data cleaning",
+      "MySQL",
+      "Machine Learning",
+      "natural language processing"
+    ],
+    "relevant_years": 4,
+    "education_field": "Tourism",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

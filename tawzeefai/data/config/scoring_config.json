@@ -1,0 +1,26 @@
+{
+  "version": 5,
+  "weights": {
+    "must_have": 45,
+    "experience": 25,
+    "nice_to_have": 10,
+    "projects": 15,
+    "education": 5
+  },
+  "shortlist_threshold": 60,
+  "semantic_match_threshold": 0.75,
+  "rules": {
+    "must_have": "score = average over must_have skills of skill_credit; skill_credit = 1.0 if the skill (alias match or embedding similarity >= semantic_match_threshold) appears in experience or project text (evidence), 0.5 if it appears only in the skills list, 0 if absent. A missing mandatory skill adds flag 'missing_must_have:<skill>', never removes the candidate, deducts missing_mandatory_penalty and caps the total at missing_must_have_cap (55), so the candidate cannot clear the shortlist and keeps its place among the non-qualified",
+    "nice_to_have": "score = average over nice_to_have skills of the same skill_credit",
+    "experience": "score = min(1, relevant_years / job.min_years); relevant_years counted only from roles whose title or bullets match the posting. With title_word_matching on, a role whose title shares a word with the role template or the posting title (minus seniority words) counts as relevant.",
+    "projects": "score = 0 for no relevant project, 0.5 for one, 1.0 for two or more; a project is relevant if it uses at least one must_have or nice_to_have skill. A skill demonstrated in a project earns project_credit (0.75) of the credit it earns in a job, so coursework never counts as work.",
+    "education": "score = 0.5 * level_match + 0.5 * field_match (field compared to job.education.fields); a small tiebreaker, not a main signal",
+    "semantic_matching": "when semantic_matching is true, a skill that no name or alias matches is credited as listed (0.5) if a CV line's embedding scores >= semantic_match_threshold against the skill name; off by default because it did not improve the dev ranking (see notes)"
+  },
+  "notes": "v5 = v4's weights (45/25/10/15/5, project_credit 0.75, title_word_matching on) plus the missing-must-have ceiling: a CV missing a mandatory skill is capped at missing_must_have_cap = 55, which closes the hole v4's own note recorded (a CV missing one mandatory skill still cleared the 60 bar for 10 of the 12 postings). Rejected: a hard reject deletes a good candidate whose skill is written in a form the aliases miss; a bar of 75 cuts candidates who hold every must-have but no nice-to-have. The 15-point deduction stays, so a CV missing several mandatory skills still falls to 0 rather than sitting just under the ceiling; on the 120 annotation scores the ceiling therefore binds only for a candidate whose other components are strong (reachability_test.py shows it binding at exactly 55). Also in v5: data_scientist and ml_engineer carry the requirements their real postings state (statistics, Git, LLMs, prompt engineering, GenAI platforms for data_scientist; MLOps, Git, cloud, containers for ml_engineer), and score.py's _contains docstring is a raw string so importing the module no longer raises SyntaxWarning for the literal \\w. Still a hypothesis: twelve postings, ten written CVs and ten ranking cases cannot validate a reweighting, and the human labels have not been collected.",
+  "semantic_matching": false,
+  "project_credit": 0.75,
+  "title_word_matching": true,
+  "missing_must_have_cap": 55.0,
+  "missing_mandatory_penalty": 15.0
+}

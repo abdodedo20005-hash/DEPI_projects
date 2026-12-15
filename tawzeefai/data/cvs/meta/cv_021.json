@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_021",
+  "file": "cv_021.pdf",
+  "target_job": "data_scientist",
+  "pool": "test",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "ندى شحاتة",
+    "email": "nada.shehata13@example.com",
+    "phone": "01000014513",
+    "governorate": "القليوبية",
+    "dob": "10/04/2002",
+    "gender": "female",
+    "university": "الجامعة الألمانية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Communication",
+      "Bayesian methods",
+      "Data Wrangling",
+      "Problem Solving"
+    ],
+    "evidence_skills": [
+      "Bayesian methods",
+      "Data Wrangling"
+    ],
+    "relevant_years": 2,
+    "education_field": "Agriculture",
+    "n_projects": 0,
+    "missing_mandatory": "Python",
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

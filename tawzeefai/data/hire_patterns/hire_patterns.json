@@ -1,0 +1,194 @@
+[
+  {
+    "pattern_id": "hp_01",
+    "job_id": "data_analyst",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Statistics",
+    "key_skills": [
+      "SQL Server",
+      "Data Visualization",
+      "Excel",
+      "hypothesis testing",
+      "Python",
+      "ETL"
+    ],
+    "summary": "Past successful hire for Data Analyst: 4 years of relevant experience, education in Statistics, hands-on evidence of SQL Server, Data Visualization, Excel, hypothesis testing, Python, ETL."
+  },
+  {
+    "pattern_id": "hp_02",
+    "job_id": "data_analyst",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Statistics",
+    "key_skills": [
+      "PostgreSQL",
+      "Data Visualization",
+      "Google Sheets",
+      "Descriptive Statistics",
+      "experimentation",
+      "Google Analytics"
+    ],
+    "summary": "Past successful hire for Data Analyst: 4 years of relevant experience, education in Statistics, hands-on evidence of PostgreSQL, Data Visualization, Google Sheets, Descriptive Statistics, experimentation, Google Analytics."
+  },
+  {
+    "pattern_id": "hp_03",
+    "job_id": "data_scientist",
+    "synthetic": true,
+    "years_experience": 5,
+    "education_field": "Engineering",
+    "key_skills": [
+      "Jupyter",
+      "hypothesis testing",
+      "feature engineering",
+      "SQL",
+      "exploratory data analysis",
+      "NLP"
+    ],
+    "summary": "Past successful hire for Data Scientist: 5 years of relevant experience, education in Engineering, hands-on evidence of Jupyter, hypothesis testing, feature engineering, SQL, exploratory data analysis, NLP."
+  },
+  {
+    "pattern_id": "hp_04",
+    "job_id": "data_scientist",
+    "synthetic": true,
+    "years_experience": 5,
+    "education_field": "Engineering",
+    "key_skills": [
+      "Jupyter",
+      "Statistics and Probability",
+      "XGBoost",
+      "MySQL",
+      "data cleaning",
+      "Experiment Design"
+    ],
+    "summary": "Past successful hire for Data Scientist: 5 years of relevant experience, education in Engineering, hands-on evidence of Jupyter, Statistics and Probability, XGBoost, MySQL, data cleaning, Experiment Design."
+  },
+  {
+    "pattern_id": "hp_05",
+    "job_id": "ml_engineer",
+    "synthetic": true,
+    "years_experience": 5,
+    "education_field": "Computer Engineering",
+    "key_skills": [
+      "NumPy",
+      "scikit-learn",
+      "Keras",
+      "MLOps and Model Deployment",
+      "version control",
+      "GCP"
+    ],
+    "summary": "Past successful hire for Machine Learning Engineer: 5 years of relevant experience, education in Computer Engineering, hands-on evidence of NumPy, scikit-learn, Keras, MLOps and Model Deployment, version control, GCP."
+  },
+  {
+    "pattern_id": "hp_06",
+    "job_id": "ml_engineer",
+    "synthetic": true,
+    "years_experience": 5,
+    "education_field": "Software Engineering",
+    "key_skills": [
+      "Pandas",
+      "scikit-learn",
+      "TensorFlow",
+      "CI/CD for ML",
+      "GitHub",
+      "Airflow"
+    ],
+    "summary": "Past successful hire for Machine Learning Engineer: 5 years of relevant experience, education in Software Engineering, hands-on evidence of Pandas, scikit-learn, TensorFlow, CI/CD for ML, GitHub, Airflow."
+  },
+  {
+    "pattern_id": "hp_07",
+    "job_id": "backend_developer",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Information Systems",
+    "key_skills": [
+      "Java",
+      "Express",
+      "Relational Databases",
+      "password hashing",
+      "GitHub",
+      "Caching"
+    ],
+    "summary": "Past successful hire for Backend Developer: 4 years of relevant experience, education in Information Systems, hands-on evidence of Java, Express, Relational Databases, password hashing, GitHub, Caching."
+  },
+  {
+    "pattern_id": "hp_08",
+    "job_id": "backend_developer",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Computer Science",
+    "key_skills": [
+      "Backend Programming Language",
+      "REST API Design",
+      "Relational Databases",
+      "password hashing",
+      "version control",
+      "Docker Compose"
+    ],
+    "summary": "Past successful hire for Backend Developer: 4 years of relevant experience, education in Computer Science, hands-on evidence of Backend Programming Language, REST API Design, Relational Databases, password hashing, version control, Docker Compose."
+  },
+  {
+    "pattern_id": "hp_09",
+    "job_id": "frontend_developer",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Computer Science",
+    "key_skills": [
+      "TypeScript",
+      "Vue",
+      "HTML and CSS",
+      "Consuming REST APIs",
+      "GitLab",
+      "Cypress"
+    ],
+    "summary": "Past successful hire for Frontend Developer: 4 years of relevant experience, education in Computer Science, hands-on evidence of TypeScript, Vue, HTML and CSS, Consuming REST APIs, GitLab, Cypress."
+  },
+  {
+    "pattern_id": "hp_10",
+    "job_id": "frontend_developer",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Software Engineering",
+    "key_skills": [
+      "ES6",
+      "React",
+      "HTML and CSS",
+      "Consuming REST APIs",
+      "Git",
+      "a11y"
+    ],
+    "summary": "Past successful hire for Frontend Developer: 4 years of relevant experience, education in Software Engineering, hands-on evidence of ES6, React, HTML and CSS, Consuming REST APIs, Git, a11y."
+  },
+  {
+    "pattern_id": "hp_11",
+    "job_id": "marketing_specialist",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Business Administration",
+    "key_skills": [
+      "Digital Campaign Management",
+      "English content",
+      "Marketing Analytics",
+      "Social Media Management",
+      "on-page SEO",
+      "newsletters"
+    ],
+    "summary": "Past successful hire for Digital Marketing Specialist: 4 years of relevant experience, education in Business Administration, hands-on evidence of Digital Campaign Management, English content, Marketing Analytics, Social Media Management, on-page SEO, newsletters."
+  },
+  {
+    "pattern_id": "hp_12",
+    "job_id": "marketing_specialist",
+    "synthetic": true,
+    "years_experience": 4,
+    "education_field": "Mass Communication",
+    "key_skills": [
+      "Google Ads",
+      "Arabic content",
+      "Marketing Analytics",
+      "Social Media Management",
+      "SEO Basics",
+      "Adobe Illustrator"
+    ],
+    "summary": "Past successful hire for Digital Marketing Specialist: 4 years of relevant experience, education in Mass Communication, hands-on evidence of Google Ads, Arabic content, Marketing Analytics, Social Media Management, SEO Basics, Adobe Illustrator."
+  }
+]

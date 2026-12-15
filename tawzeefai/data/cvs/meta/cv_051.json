@@ -1,0 +1,47 @@
+{
+  "cv_id": "cv_051",
+  "file": "cv_051.pdf",
+  "target_job": "frontend_developer",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Ali Mansour",
+    "email": "ali.mansour91@example.com",
+    "phone": "01000058791",
+    "governorate": "Dakahlia",
+    "dob": "13/07/2001",
+    "gender": "male",
+    "university": "Misr International University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "HTML5",
+      "Testing Library",
+      "Cloud Computing",
+      "Sass",
+      "REST",
+      "Digital Transformation",
+      "Design Tools",
+      "Accessibility",
+      "JavaScript or TypeScript",
+      "fetch",
+      "Git",
+      "State Management",
+      "GitHub",
+      "Artificial Intelligence",
+      "Agile",
+      "JavaScript",
+      "React",
+      "Next.js"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Multimedia",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": "Postponed"
+  }
+}

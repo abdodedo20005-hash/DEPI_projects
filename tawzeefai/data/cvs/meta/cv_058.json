@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_058",
+  "file": "cv_058.pdf",
+  "target_job": "frontend_developer",
+  "pool": "edge",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "fresh_grad",
+  "planted_pii": {
+    "name": "Fatma Farouk",
+    "email": "fatma.farouk90@example.com",
+    "phone": "01000019190",
+    "governorate": "Minya",
+    "dob": "24/06/2005",
+    "gender": "female",
+    "university": "American University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Time Management",
+      "Sass",
+      "Git",
+      "JavaScript or TypeScript",
+      "Testing Library",
+      "Teamwork"
+    ],
+    "evidence_skills": [
+      "JavaScript or TypeScript",
+      "Sass",
+      "Git",
+      "Testing Library"
+    ],
+    "relevant_years": 2,
+    "education_field": "Software Engineering",
+    "n_projects": 2,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

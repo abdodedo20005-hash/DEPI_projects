@@ -1,0 +1,302 @@
+[
+  {
+    "case_id": "rank_01",
+    "split": "dev",
+    "job_id": "data_analyst",
+    "candidates": [
+      "cv_002",
+      "cv_003",
+      "cv_001",
+      "cv_004"
+    ],
+    "expected_order": [
+      "cv_001",
+      "cv_002",
+      "cv_003",
+      "cv_004"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_02",
+    "split": "dev",
+    "job_id": "data_scientist",
+    "candidates": [
+      "cv_014",
+      "cv_015",
+      "cv_013",
+      "cv_016"
+    ],
+    "expected_order": [
+      "cv_013",
+      "cv_014",
+      "cv_015",
+      "cv_016"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_03",
+    "split": "dev",
+    "job_id": "ml_engineer",
+    "candidates": [
+      "cv_026",
+      "cv_027",
+      "cv_025",
+      "cv_028"
+    ],
+    "expected_order": [
+      "cv_025",
+      "cv_026",
+      "cv_027",
+      "cv_028"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_04",
+    "split": "dev",
+    "job_id": "backend_developer",
+    "candidates": [
+      "cv_038",
+      "cv_039",
+      "cv_037",
+      "cv_040"
+    ],
+    "expected_order": [
+      "cv_037",
+      "cv_038",
+      "cv_039",
+      "cv_040"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_05",
+    "split": "dev",
+    "job_id": "frontend_developer",
+    "candidates": [
+      "cv_050",
+      "cv_051",
+      "cv_049",
+      "cv_052"
+    ],
+    "expected_order": [
+      "cv_049",
+      "cv_050",
+      "cv_051",
+      "cv_052"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_06",
+    "split": "dev",
+    "job_id": "marketing_specialist",
+    "candidates": [
+      "cv_062",
+      "cv_063",
+      "cv_061",
+      "cv_064"
+    ],
+    "expected_order": [
+      "cv_061",
+      "cv_062",
+      "cv_063",
+      "cv_064"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_07",
+    "split": "test",
+    "job_id": "data_analyst",
+    "candidates": [
+      "cv_006",
+      "cv_008",
+      "cv_007",
+      "cv_005",
+      "cv_009"
+    ],
+    "expected_order": [
+      "cv_005",
+      "cv_006",
+      "cv_007",
+      "cv_008",
+      "cv_009"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_08",
+    "split": "test",
+    "job_id": "data_scientist",
+    "candidates": [
+      "cv_018",
+      "cv_020",
+      "cv_019",
+      "cv_017",
+      "cv_021"
+    ],
+    "expected_order": [
+      "cv_017",
+      "cv_018",
+      "cv_019",
+      "cv_020",
+      "cv_021"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_09",
+    "split": "test",
+    "job_id": "ml_engineer",
+    "candidates": [
+      "cv_030",
+      "cv_032",
+      "cv_031",
+      "cv_029",
+      "cv_033"
+    ],
+    "expected_order": [
+      "cv_029",
+      "cv_030",
+      "cv_031",
+      "cv_032",
+      "cv_033"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_10",
+    "split": "test",
+    "job_id": "backend_developer",
+    "candidates": [
+      "cv_042",
+      "cv_044",
+      "cv_043",
+      "cv_041",
+      "cv_045"
+    ],
+    "expected_order": [
+      "cv_041",
+      "cv_042",
+      "cv_043",
+      "cv_044",
+      "cv_045"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_11",
+    "split": "test",
+    "job_id": "frontend_developer",
+    "candidates": [
+      "cv_054",
+      "cv_056",
+      "cv_055",
+      "cv_053",
+      "cv_057"
+    ],
+    "expected_order": [
+      "cv_053",
+      "cv_054",
+      "cv_055",
+      "cv_056",
+      "cv_057"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_12",
+    "split": "test",
+    "job_id": "marketing_specialist",
+    "candidates": [
+      "cv_066",
+      "cv_068",
+      "cv_067",
+      "cv_065",
+      "cv_069"
+    ],
+    "expected_order": [
+      "cv_065",
+      "cv_066",
+      "cv_067",
+      "cv_068",
+      "cv_069"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_13",
+    "split": "test",
+    "job_id": "data_analyst",
+    "candidates": [
+      "cv_006",
+      "cv_008",
+      "cv_007",
+      "cv_005"
+    ],
+    "expected_order": [
+      "cv_005",
+      "cv_006",
+      "cv_007",
+      "cv_008"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > keyword_stuffed). Needs human review before use."
+  },
+  {
+    "case_id": "rank_14",
+    "split": "test",
+    "job_id": "data_scientist",
+    "candidates": [
+      "cv_018",
+      "cv_020",
+      "cv_019",
+      "cv_021"
+    ],
+    "expected_order": [
+      "cv_018",
+      "cv_019",
+      "cv_020",
+      "cv_021"
+    ],
+    "rationale": "DRAFT by quality tier (average > missing_mandatory > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_15",
+    "split": "test",
+    "job_id": "ml_engineer",
+    "candidates": [
+      "cv_030",
+      "cv_032",
+      "cv_029",
+      "cv_033"
+    ],
+    "expected_order": [
+      "cv_029",
+      "cv_030",
+      "cv_032",
+      "cv_033"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > keyword_stuffed > weak). Needs human review before use."
+  },
+  {
+    "case_id": "rank_16",
+    "split": "test",
+    "job_id": "backend_developer",
+    "candidates": [
+      "cv_042",
+      "cv_043",
+      "cv_041",
+      "cv_045"
+    ],
+    "expected_order": [
+      "cv_041",
+      "cv_042",
+      "cv_043",
+      "cv_045"
+    ],
+    "rationale": "DRAFT by quality tier (strong > average > missing_mandatory > weak). Needs human review before use."
+  }
+]

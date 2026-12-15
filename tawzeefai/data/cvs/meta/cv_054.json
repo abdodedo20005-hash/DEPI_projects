@@ -1,0 +1,42 @@
+{
+  "cv_id": "cv_054",
+  "file": "cv_054.docx",
+  "target_job": "frontend_developer",
+  "pool": "test",
+  "language": "ar",
+  "format": "docx",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "كريم شحاتة",
+    "email": "karim.shehata86@example.com",
+    "phone": "01000055686",
+    "governorate": "سوهاج",
+    "dob": "27/08/2001",
+    "gender": "male",
+    "university": "جامعة الزقازيق"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Time Management",
+      "Flexbox",
+      "Design Tools",
+      "Vue",
+      "fetch",
+      "JavaScript or TypeScript",
+      "Teamwork"
+    ],
+    "evidence_skills": [
+      "JavaScript or TypeScript",
+      "Vue",
+      "Flexbox",
+      "fetch",
+      "Design Tools"
+    ],
+    "relevant_years": 2,
+    "education_field": "Software Engineering",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Completed"
+  }
+}

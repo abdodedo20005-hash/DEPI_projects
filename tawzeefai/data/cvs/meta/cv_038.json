@@ -1,0 +1,42 @@
+{
+  "cv_id": "cv_038",
+  "file": "cv_038.pdf",
+  "target_job": "backend_developer",
+  "pool": "dev",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "ياسمين بدوي",
+    "email": "yasmin.badawi37@example.com",
+    "phone": "01000041437",
+    "governorate": "الجيزة",
+    "dob": "20/04/2001",
+    "gender": "female",
+    "university": "الجامعة الألمانية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Communication",
+      "REST API Design",
+      "Problem Solving",
+      "PostgreSQL",
+      "Message Queues",
+      "GitHub",
+      "Java"
+    ],
+    "evidence_skills": [
+      "Java",
+      "REST API Design",
+      "PostgreSQL",
+      "GitHub",
+      "Message Queues"
+    ],
+    "relevant_years": 2,
+    "education_field": "Software Engineering",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

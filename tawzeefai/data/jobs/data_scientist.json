@@ -1,0 +1,165 @@
+{
+  "job_id": "data_scientist",
+  "title": "Data Scientist",
+  "title_ar": "عالم بيانات",
+  "department": "Data",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Statistics",
+      "Mathematics",
+      "Data Science",
+      "Engineering"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Python",
+      "aliases": [
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Statistics and Probability",
+      "aliases": [
+        "hypothesis testing",
+        "Bayesian methods",
+        "regression analysis"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Machine Learning",
+      "aliases": [
+        "scikit-learn",
+        "XGBoost",
+        "model training",
+        "feature engineering"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "SQL",
+      "aliases": [
+        "PostgreSQL",
+        "MySQL"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Data Wrangling",
+      "aliases": [
+        "data cleaning",
+        "Pandas",
+        "exploratory data analysis"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Frame business problems as statistical or machine learning problems",
+    "Build and validate predictive models and report their uncertainty",
+    "Design experiments and interpret results with statistical rigor",
+    "Communicate findings and model limitations to product and business teams",
+    "Use large language models and prompt engineering where a statistical model is not the right tool"
+  ],
+  "confusable_with": [
+    "ai_engineer",
+    "ai_research_scientist",
+    "data_analyst",
+    "ml_engineer",
+    "nlp_engineer"
+  ],
+  "description_text": "We are hiring a Data Scientist to build predictive and statistical models that improve customer retention, demand forecasting and pricing. You will explore data in Python, engineer features, train and validate models with scikit-learn or similar libraries, and design experiments to measure real impact. Strong statistics is the core of this role: you are expected to choose appropriate methods, quantify uncertainty and explain trade-offs. Handing models over for production deployment is done together with the ML Engineering team, so deep infrastructure experience is not required. The team also builds with generative AI: the posting asks for a practical understanding of large language models, familiarity with prompt engineering and experience with modern generative AI platforms, alongside version control with Git. Deep generative-AI specialisation is not required, but embeddings, retrieval and RAG familiarity is a plus.",
+  "nice_to_have": [
+    {
+      "skill": "Deep Learning",
+      "aliases": [
+        "PyTorch",
+        "TensorFlow",
+        "Keras"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "NLP",
+      "aliases": [
+        "natural language processing",
+        "text classification"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Experiment Design",
+      "aliases": [
+        "A/B testing",
+        "causal inference"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Cloud Platforms",
+      "aliases": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Git",
+      "aliases": [
+        "GitHub",
+        "GitLab",
+        "version control"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Large Language Models",
+      "aliases": [
+        "LLMs",
+        "LLM APIs"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Prompt Engineering",
+      "aliases": [
+        "prompt design",
+        "prompting"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Generative AI Platforms",
+      "aliases": [
+        "GenAI",
+        "OpenAI",
+        "Azure OpenAI",
+        "Gemini",
+        "Claude"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Embeddings and RAG",
+      "aliases": [
+        "vector database",
+        "vector databases",
+        "retrieval augmented generation",
+        "LangChain",
+        "LlamaIndex"
+      ],
+      "mandatory": false
+    }
+  ],
+  "tier": "core"
+}

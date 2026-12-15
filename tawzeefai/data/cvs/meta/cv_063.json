@@ -1,0 +1,46 @@
+{
+  "cv_id": "cv_063",
+  "file": "cv_063.pdf",
+  "target_job": "marketing_specialist",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Fatma ElSayed",
+    "email": "fatma.elsayed87@example.com",
+    "phone": "01000005587",
+    "governorate": "Dakahlia",
+    "dob": "13/02/2001",
+    "gender": "female",
+    "university": "German University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Google Analytics",
+      "HubSpot",
+      "community management",
+      "copywriting",
+      "Artificial Intelligence",
+      "on-page SEO",
+      "Agile",
+      "Big Data",
+      "Influencer Marketing",
+      "Content Writing",
+      "Mailchimp",
+      "GA4",
+      "Canva",
+      "keyword research",
+      "Google Ads",
+      "Cloud Computing",
+      "Meta Ads"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Marketing",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

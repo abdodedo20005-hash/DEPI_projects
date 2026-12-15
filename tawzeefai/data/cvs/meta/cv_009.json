@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_009",
+  "file": "cv_009.docx",
+  "target_job": "data_analyst",
+  "pool": "test",
+  "language": "ar",
+  "format": "docx",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "دينا بدوي",
+    "email": "dina.badawi34@example.com",
+    "phone": "01000017734",
+    "governorate": "المنيا",
+    "dob": "07/11/2004",
+    "gender": "female",
+    "university": "جامعة عين شمس"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Problem Solving",
+      "Communication",
+      "PostgreSQL",
+      "Power Query"
+    ],
+    "evidence_skills": [
+      "Power Query",
+      "PostgreSQL"
+    ],
+    "relevant_years": 1,
+    "education_field": "Arts",
+    "n_projects": 0,
+    "missing_mandatory": "Data Visualization",
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

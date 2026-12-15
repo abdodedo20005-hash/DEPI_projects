@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_053",
+  "file": "cv_053.pdf",
+  "target_job": "frontend_developer",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Omar Fahmy",
+    "email": "omar.fahmy17@example.com",
+    "phone": "01000045717",
+    "governorate": "Sohag",
+    "dob": "17/06/2001",
+    "gender": "male",
+    "university": "Future University in Egypt"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Time Management",
+      "a11y",
+      "Git",
+      "Consuming REST APIs",
+      "Cypress",
+      "React",
+      "Adobe XD",
+      "HTML and CSS",
+      "Problem Solving",
+      "ES6"
+    ],
+    "evidence_skills": [
+      "ES6",
+      "React",
+      "HTML and CSS",
+      "Consuming REST APIs",
+      "Git",
+      "a11y",
+      "Cypress",
+      "Adobe XD"
+    ],
+    "relevant_years": 4,
+    "education_field": "Software Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Exempted"
+  }
+}

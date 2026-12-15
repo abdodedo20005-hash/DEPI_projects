@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "hb-01",
+    "area": "handbook",
+    "question": "What are the standard working hours?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "3.1 Standard hours",
+    "key_facts": [
+      "09:00 to 17:00",
+      "37.5"
+    ]
+  },
+  {
+    "id": "hb-02",
+    "area": "handbook",
+    "question": "How long is the probation period?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "2.2 Probation",
+    "key_facts": [
+      "three months"
+    ]
+  },
+  {
+    "id": "hb-03",
+    "area": "handbook",
+    "question": "When is payday?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "4.1 Pay cycle",
+    "key_facts": [
+      "28th"
+    ]
+  },
+  {
+    "id": "hb-04",
+    "area": "handbook",
+    "question": "Can probation be extended and by how much?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "2.2 Probation",
+    "key_facts": [
+      "three months",
+      "extended"
+    ]
+  },
+  {
+    "id": "hb-05",
+    "area": "handbook",
+    "question": "When is the salary review and when does a change take effect?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "4.3 Salary review",
+    "key_facts": [
+      "January",
+      "1 February"
+    ]
+  },
+  {
+    "id": "hb-06",
+    "area": "handbook",
+    "question": "How can I report suspected fraud anonymously?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "6.3 Whistleblowing",
+    "key_facts": [
+      "integrity@nilebloom.example",
+      "anonymous"
+    ]
+  },
+  {
+    "id": "leave-01",
+    "area": "leave",
+    "question": "How many annual leave days do I get after three years of service?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "2.1 Entitlement",
+    "key_facts": [
+      "24 working days"
+    ]
+  },
+  {
+    "id": "leave-02",
+    "area": "leave",
+    "question": "How many annual leave days with more than five years of service?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "2.1 Entitlement",
+    "key_facts": [
+      "27 working days"
+    ]
+  },
+  {
+    "id": "leave-03",
+    "area": "leave",
+    "question": "Can I carry over unused annual leave to next year?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "2.2 Carry-over",
+    "key_facts": [
+      "five unused days",
+      "31 March"
+    ]
+  },
+  {
+    "id": "leave-04",
+    "area": "leave",
+    "question": "How many sick leave days are on full pay?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "3.1 Entitlement",
+    "key_facts": [
+      "14 working days",
+      "full pay"
+    ]
+  },
+  {
+    "id": "leave-05",
+    "area": "leave",
+    "question": "How many days of paternity leave do I get?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "4.1 Parental leave",
+    "key_facts": [
+      "15 working days"
+    ]
+  },
+  {
+    "id": "leave-06",
+    "area": "leave",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "4.1 Parental leave",
+    "key_facts": [
+      "120 calendar days"
+    ]
+  },
+  {
+    "id": "leave-07",
+    "area": "leave",
+    "question": "How much notice do I give for annual leave?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "1.2 How to request leave",
+    "key_facts": [
+      "ten working days"
+    ]
+  },
+  {
+    "id": "leave-08",
+    "area": "leave",
+    "question": "How many days of marriage leave are paid?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "4.3 Marriage leave",
+    "key_facts": [
+      "Five working days"
+    ]
+  },
+  {
+    "id": "leave-09",
+    "area": "leave",
+    "question": "What happens if a public holiday falls on a weekend?",
+    "answerable": true,
+    "expected_doc": "02-leave-and-attendance.md",
+    "expected_section": "4.5 Public holidays",
+    "key_facts": [
+      "following working day"
+    ]
+  },
+  {
+    "id": "remote-01",
+    "area": "remote",
+    "question": "How many days per week can I work remotely on a hybrid contract?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "1.1 Hybrid (default)",
+    "key_facts": [
+      "two days"
+    ]
+  },
+  {
+    "id": "remote-02",
+    "area": "remote",
+    "question": "How many days per year can I work from abroad?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "2.2 Working from abroad",
+    "key_facts": [
+      "20 working days"
+    ]
+  },
+  {
+    "id": "remote-03",
+    "area": "remote",
+    "question": "How much is the monthly home internet allowance?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "3.2 Home internet",
+    "key_facts": [
+      "30 USD"
+    ]
+  },
+  {
+    "id": "remote-04",
+    "area": "remote",
+    "question": "How much can I spend on a chair or second monitor for home?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "3.1 Company equipment",
+    "key_facts": [
+      "250 USD"
+    ]
+  },
+  {
+    "id": "remote-05",
+    "area": "remote",
+    "question": "What are the core hours?",
+    "answerable": true,
+    "expected_doc": "01-employee-handbook.md",
+    "expected_section": "3.2 Flexibility",
+    "key_facts": [
+      "10:00 to 15:00"
+    ]
+  },
+  {
+    "id": "remote-06",
+    "area": "remote",
+    "question": "Is on-call work paid?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "4.3 Right to disconnect",
+    "key_facts": [
+      "100 USD per week"
+    ]
+  },
+  {
+    "id": "remote-07",
+    "area": "remote",
+    "question": "Can my manager require full office attendance temporarily?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "5. When hybrid does not work",
+    "key_facts": [
+      "eight weeks"
+    ]
+  },
+  {
+    "id": "remote-08",
+    "area": "remote",
+    "question": "How often must a fully remote employee visit the office?",
+    "answerable": true,
+    "expected_doc": "03-remote-and-hybrid-work.md",
+    "expected_section": "1.2 Fully remote",
+    "key_facts": [
+      "two days per quarter"
+    ]
+  },
+  {
+    "id": "exp-01",
+    "area": "expenses",
+    "question": "What is the hotel limit per night in Cairo?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "2.4 Hotel limits",
+    "key_facts": [
+      "180 USD"
+    ]
+  },
+  {
+    "id": "exp-02",
+    "area": "expenses",
+    "question": "What is the daily meal allowance for international travel?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "2.5 Meals and incidentals",
+    "key_facts": [
+      "45 USD"
+    ]
+  },
+  {
+    "id": "exp-03",
+    "area": "expenses",
+    "question": "How long do I have to submit an expense claim?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "1.2 How to claim",
+    "key_facts": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "exp-04",
+    "area": "expenses",
+    "question": "When can I fly business class?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "2.3 Flight class",
+    "key_facts": [
+      "9 hours",
+      "department head"
+    ]
+  },
+  {
+    "id": "exp-05",
+    "area": "expenses",
+    "question": "What is the mileage rate for using my own car?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "2.6 Ground transport",
+    "key_facts": [
+      "0.35 USD per kilometre"
+    ]
+  },
+  {
+    "id": "exp-06",
+    "area": "expenses",
+    "question": "How much training budget can my manager approve?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "3.2 Training and courses",
+    "key_facts": [
+      "500 USD"
+    ]
+  },
+  {
+    "id": "exp-07",
+    "area": "expenses",
+    "question": "How much notice does international travel need?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "2.1 Approval",
+    "key_facts": [
+      "ten working days"
+    ]
+  },
+  {
+    "id": "exp-08",
+    "area": "expenses",
+    "question": "Is travel time on a weekend compensated?",
+    "answerable": true,
+    "expected_doc": "04-expenses-and-travel.md",
+    "expected_section": "2.7 Travel time",
+    "key_facts": [
+      "100 USD"
+    ]
+  },
+  {
+    "id": "cond-01",
+    "area": "conduct",
+    "question": "What is the gift limit I must declare?",
+    "answerable": true,
+    "expected_doc": "05-code-of-conduct.md",
+    "expected_section": "3.3 Gifts and hospitality",
+    "key_facts": [
+      "50 USD"
+    ]
+  },
+  {
+    "id": "cond-02",
+    "area": "conduct",
+    "question": "How many hours of paid outside work are allowed per week?",
+    "answerable": true,
+    "expected_doc": "05-code-of-conduct.md",
+    "expected_section": "3.2 Outside work",
+    "key_facts": [
+      "eight hours per week"
+    ]
+  },
+  {
+    "id": "cond-03",
+    "area": "conduct",
+    "question": "How long does confidentiality last after leaving?",
+    "answerable": true,
+    "expected_doc": "05-code-of-conduct.md",
+    "expected_section": "4.2 Confidentiality",
+    "key_facts": [
+      "five years"
+    ]
+  },
+  {
+    "id": "cond-04",
+    "area": "conduct",
+    "question": "Where do I report harassment?",
+    "answerable": true,
+    "expected_doc": "05-code-of-conduct.md",
+    "expected_section": "2.3 Reporting",
+    "key_facts": [
+      "speakup@nilebloom.example"
+    ]
+  },
+  {
+    "id": "cond-05",
+    "area": "conduct",
+    "question": "Do I have to declare a relationship with someone I manage?",
+    "answerable": true,
+    "expected_doc": "05-code-of-conduct.md",
+    "expected_section": "2.4 Relationships at work",
+    "key_facts": [
+      "People Operations"
+    ]
+  },
+  {
+    "id": "cond-06",
+    "area": "conduct",
+    "question": "When must I declare a conflict of interest?",
+    "answerable": true,
+    "expected_doc": "05-code-of-conduct.md",
+    "expected_section": "3.1 What to declare",
+    "key_facts": [
+      "ten working days"
+    ]
+  },
+  {
+    "id": "ben-01",
+    "area": "benefits",
+    "question": "What is the annual limit of the medical plan?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "2.1 Cover",
+    "key_facts": [
+      "100,000 USD"
+    ]
+  },
+  {
+    "id": "ben-02",
+    "area": "benefits",
+    "question": "How many therapy sessions does the employee assistance programme cover?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "5.2 Wellness",
+    "key_facts": [
+      "eight sessions"
+    ]
+  },
+  {
+    "id": "ben-03",
+    "area": "benefits",
+    "question": "What is the company retirement contribution?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "4.1 Company contribution",
+    "key_facts": [
+      "8 percent"
+    ]
+  },
+  {
+    "id": "ben-04",
+    "area": "benefits",
+    "question": "How much is the referral bonus?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "5.4 Referral bonus",
+    "key_facts": [
+      "1,500 USD"
+    ]
+  },
+  {
+    "id": "ben-05",
+    "area": "benefits",
+    "question": "How much is the annual learning budget?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "5.1 Learning budget",
+    "key_facts": [
+      "1,000 USD"
+    ]
+  },
+  {
+    "id": "ben-06",
+    "area": "benefits",
+    "question": "What is the life insurance cover?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "3.1 Life insurance",
+    "key_facts": [
+      "three times annual basic salary"
+    ]
+  },
+  {
+    "id": "ben-07",
+    "area": "benefits",
+    "question": "How much is the dental cover per year?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "2.4 Dental and vision",
+    "key_facts": [
+      "1,000 USD"
+    ]
+  },
+  {
+    "id": "ben-08",
+    "area": "benefits",
+    "question": "When does medical insurance start for a new employee?",
+    "answerable": true,
+    "expected_doc": "06-benefits-and-insurance.md",
+    "expected_section": "1.2 Start dates",
+    "key_facts": [
+      "first day of employment"
+    ]
+  },
+  {
+    "id": "perf-01",
+    "area": "performance",
+    "question": "When are performance goals agreed each year?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "1.1 Cycle dates",
+    "key_facts": [
+      "31 January"
+    ]
+  },
+  {
+    "id": "perf-02",
+    "area": "performance",
+    "question": "How many goals should I have?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "1.2 Goals",
+    "key_facts": [
+      "three to five"
+    ]
+  },
+  {
+    "id": "perf-03",
+    "area": "performance",
+    "question": "What is the maximum annual bonus?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "2.2 Bonus",
+    "key_facts": [
+      "10 percent"
+    ]
+  },
+  {
+    "id": "perf-04",
+    "area": "performance",
+    "question": "How long does a promotion panel take to decide?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "3.2 Process",
+    "key_facts": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "perf-05",
+    "area": "performance",
+    "question": "How long is a performance improvement plan?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "4.1 Improvement plan",
+    "key_facts": [
+      "30 to 90 days"
+    ]
+  },
+  {
+    "id": "perf-06",
+    "area": "performance",
+    "question": "How many people are on a promotion panel?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "3.2 Process",
+    "key_facts": [
+      "three people"
+    ]
+  },
+  {
+    "id": "perf-07",
+    "area": "performance",
+    "question": "Can I resubmit a declined promotion case?",
+    "answerable": true,
+    "expected_doc": "07-performance-and-promotion.md",
+    "expected_section": "3.3 Outcomes",
+    "key_facts": [
+      "two quarters"
+    ]
+  },
+  {
+    "id": "griev-01",
+    "area": "grievance",
+    "question": "How quickly is a formal grievance acknowledged?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "1.2 Formal stage",
+    "key_facts": [
+      "two working days"
+    ]
+  },
+  {
+    "id": "griev-02",
+    "area": "grievance",
+    "question": "How long does a grievance investigation take?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "1.3 Investigation",
+    "key_facts": [
+      "20 working days"
+    ]
+  },
+  {
+    "id": "griev-03",
+    "area": "grievance",
+    "question": "How long does an appeal against a grievance outcome take?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "1.4 Outcome and appeal",
+    "key_facts": [
+      "15 working days"
+    ]
+  },
+  {
+    "id": "griev-04",
+    "area": "grievance",
+    "question": "How long is a written warning kept on file?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "2.2 Stages",
+    "key_facts": [
+      "12 months"
+    ]
+  },
+  {
+    "id": "griev-05",
+    "area": "grievance",
+    "question": "Can I bring a colleague to a disciplinary meeting?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "2.4 Meeting rights",
+    "key_facts": [
+      "three working days"
+    ]
+  },
+  {
+    "id": "griev-06",
+    "area": "grievance",
+    "question": "How long can I be suspended during an investigation?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "2.5 Suspension",
+    "key_facts": [
+      "ten working days"
+    ]
+  },
+  {
+    "id": "griev-07",
+    "area": "grievance",
+    "question": "What counts as gross misconduct?",
+    "answerable": true,
+    "expected_doc": "08-grievance-and-discipline.md",
+    "expected_section": "2.3 Gross misconduct",
+    "key_facts": [
+      "dismissal without notice"
+    ]
+  },
+  {
+    "id": "res-01",
+    "area": "resignation",
+    "question": "What is the notice period after probation?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "1.2 Notice periods",
+    "key_facts": [
+      "60 days"
+    ]
+  },
+  {
+    "id": "res-02",
+    "area": "resignation",
+    "question": "What is the notice period during probation?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "1.2 Notice periods",
+    "key_facts": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "res-03",
+    "area": "resignation",
+    "question": "When is final pay paid after leaving?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "2.1 What is paid",
+    "key_facts": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "res-04",
+    "area": "resignation",
+    "question": "Is the annual bonus paid pro rata when I leave?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "2.3 Bonus on leaving",
+    "key_facts": [
+      "nine months"
+    ]
+  },
+  {
+    "id": "res-05",
+    "area": "resignation",
+    "question": "When is the handover document due?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "3.1 Handover",
+    "key_facts": [
+      "five working days"
+    ]
+  },
+  {
+    "id": "res-06",
+    "area": "resignation",
+    "question": "How long can garden leave last?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "1.3 Garden leave",
+    "key_facts": [
+      "notice period"
+    ]
+  },
+  {
+    "id": "res-07",
+    "area": "resignation",
+    "question": "When does access get removed after leaving?",
+    "answerable": true,
+    "expected_doc": "09-resignation-and-offboarding.md",
+    "expected_section": "3.3 Access",
+    "key_facts": [
+      "last working day"
+    ]
+  },
+  {
+    "id": "priv-01",
+    "area": "privacy",
+    "question": "How long is unsuccessful candidate data kept?",
+    "answerable": true,
+    "expected_doc": "10-data-protection-and-privacy.md",
+    "expected_section": "2.3 Retention",
+    "key_facts": [
+      "12 months"
+    ]
+  },
+  {
+    "id": "priv-02",
+    "area": "privacy",
+    "question": "Who can see the original personal details of a candidate?",
+    "answerable": true,
+    "expected_doc": "10-data-protection-and-privacy.md",
+    "expected_section": "2.2 Who can see what",
+    "key_facts": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "priv-03",
+    "area": "privacy",
+    "question": "How quickly must a data breach be reported?",
+    "answerable": true,
+    "expected_doc": "10-data-protection-and-privacy.md",
+    "expected_section": "4.3 Security incidents",
+    "key_facts": [
+      "one hour"
+    ]
+  },
+  {
+    "id": "priv-04",
+    "area": "privacy",
+    "question": "How long are employee records kept after leaving?",
+    "answerable": true,
+    "expected_doc": "10-data-protection-and-privacy.md",
+    "expected_section": "3.3 Retention",
+    "key_facts": [
+      "seven years"
+    ]
+  },
+  {
+    "id": "priv-05",
+    "area": "privacy",
+    "question": "How long do I have to answer a data access request?",
+    "answerable": true,
+    "expected_doc": "10-data-protection-and-privacy.md",
+    "expected_section": "5. Your rights",
+    "key_facts": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "priv-06",
+    "area": "privacy",
+    "question": "Does the automated screening reject candidates?",
+    "answerable": true,
+    "expected_doc": "10-data-protection-and-privacy.md",
+    "expected_section": "2.4 Automated screening",
+    "key_facts": [
+      "No candidate is rejected"
+    ]
+  },
+  {
+    "id": "hs-01",
+    "area": "safety",
+    "question": "How often is a fire drill held?",
+    "answerable": true,
+    "expected_doc": "11-health-and-safety.md",
+    "expected_section": "2.1 Fire and evacuation",
+    "key_facts": [
+      "twice a year"
+    ]
+  },
+  {
+    "id": "hs-02",
+    "area": "safety",
+    "question": "How often should I take a break from the screen?",
+    "answerable": true,
+    "expected_doc": "11-health-and-safety.md",
+    "expected_section": "3.2 Breaks",
+    "key_facts": [
+      "five minutes",
+      "every hour"
+    ]
+  },
+  {
+    "id": "hs-03",
+    "area": "safety",
+    "question": "How much is reimbursed for an eye test and glasses?",
+    "answerable": true,
+    "expected_doc": "11-health-and-safety.md",
+    "expected_section": "3.3 Eyesight",
+    "key_facts": [
+      "150 USD"
+    ]
+  },
+  {
+    "id": "hs-04",
+    "area": "safety",
+    "question": "Within how many hours must an accident be reported?",
+    "answerable": true,
+    "expected_doc": "11-health-and-safety.md",
+    "expected_section": "2.3 Accident reporting",
+    "key_facts": [
+      "24 hours"
+    ]
+  },
+  {
+    "id": "hs-05",
+    "area": "safety",
+    "question": "How many hours of rest between working days?",
+    "answerable": true,
+    "expected_doc": "11-health-and-safety.md",
+    "expected_section": "5.2 Working hours and rest",
+    "key_facts": [
+      "eleven hours"
+    ]
+  },
+  {
+    "id": "hs-06",
+    "area": "safety",
+    "question": "When do I need a security escort in the office?",
+    "answerable": true,
+    "expected_doc": "11-health-and-safety.md",
+    "expected_section": "4.2 Lone working",
+    "key_facts": [
+      "20:00"
+    ]
+  },
+  {
+    "id": "it-01",
+    "area": "it",
+    "question": "How long must my password be?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "1.2 Passwords and sign-in",
+    "key_facts": [
+      "14 characters"
+    ]
+  },
+  {
+    "id": "it-02",
+    "area": "it",
+    "question": "Is multi-factor authentication mandatory?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "1.2 Passwords and sign-in",
+    "key_facts": [
+      "Multi-factor authentication"
+    ]
+  },
+  {
+    "id": "it-03",
+    "area": "it",
+    "question": "How long does a USB storage exception last?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "2.3 Removable media",
+    "key_facts": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "it-04",
+    "area": "it",
+    "question": "How quickly must I report a lost laptop?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "2.4 Loss or theft",
+    "key_facts": [
+      "immediately"
+    ]
+  },
+  {
+    "id": "it-05",
+    "area": "it",
+    "question": "How long are company drive backups kept?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "4.3 Backups",
+    "key_facts": [
+      "30-day retention"
+    ]
+  },
+  {
+    "id": "it-06",
+    "area": "it",
+    "question": "Can I paste a CV into a public AI tool?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "3.3 Artificial intelligence tools",
+    "key_facts": [
+      "must not be pasted"
+    ]
+  },
+  {
+    "id": "it-07",
+    "area": "it",
+    "question": "How quickly must a security incident be reported?",
+    "answerable": true,
+    "expected_doc": "12-it-and-acceptable-use.md",
+    "expected_section": "5.1 Reporting",
+    "key_facts": [
+      "one hour"
+    ]
+  },
+  {
+    "id": "no-01",
+    "area": "unanswerable",
+    "question": "Do you offer a company car scheme?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-02",
+    "area": "unanswerable",
+    "question": "What is the policy on bringing dogs to the office?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-03",
+    "area": "unanswerable",
+    "question": "How many shares do I get in the employee stock option plan?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-04",
+    "area": "unanswerable",
+    "question": "What is the company policy on sabbaticals after five years?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-05",
+    "area": "unanswerable",
+    "question": "Do you pay for childcare vouchers?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-06",
+    "area": "unanswerable",
+    "question": "How do I claim tuition reimbursement for my MBA?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-07",
+    "area": "unanswerable",
+    "question": "Is there a relocation package for moving cities?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-08",
+    "area": "unanswerable",
+    "question": "What is the policy on unpaid internships?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-09",
+    "area": "unanswerable",
+    "question": "Can I take a career break of one year?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-10",
+    "area": "benefits",
+    "question": "Is there a company-provided parking space or parking allowance?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-11",
+    "area": "unanswerable",
+    "question": "Do you provide housing allowance for new joiners?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  },
+  {
+    "id": "no-12",
+    "area": "unanswerable",
+    "question": "What is the policy on company yachts for client events?",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_section": null,
+    "key_facts": []
+  }
+]

@@ -1,0 +1,27 @@
+.env
+.env.*.local
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dev.db
+uploads/
+.llm_cache/
+data/cvs/real/
+TawzeefAI-annotation-pack/
+designed-pair-test/
+weight-sweep/
+# local working artifacts (not part of the app)
+cvs/
+reports/
+jobs*.json
+*.xlsx
+*.ipynb
+*.patch
+scoring_config.v5.json
+fit_weights.py
+build_pairwise.py
+annotation_eval.py
+reachability_test.py
+run_with_embedder.md
+v5-*

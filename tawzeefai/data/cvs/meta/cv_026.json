@@ -1,0 +1,44 @@
+{
+  "cv_id": "cv_026",
+  "file": "cv_026.pdf",
+  "target_job": "ml_engineer",
+  "pool": "dev",
+  "language": "ar",
+  "format": "pdf",
+  "quality_label": "average",
+  "planted_pii": {
+    "name": "هبة زكي",
+    "email": "heba.zaki09@example.com",
+    "phone": "01000046309",
+    "governorate": "القليوبية",
+    "dob": "19/01/2001",
+    "gender": "female",
+    "university": "جامعة المستقبل في مصر"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Deep Learning Frameworks",
+      "Docker",
+      "Teamwork",
+      "Azure",
+      "Python",
+      "model training",
+      "Time Management",
+      "version control"
+    ],
+    "evidence_skills": [
+      "Python",
+      "model training",
+      "Deep Learning Frameworks",
+      "Docker",
+      "version control",
+      "Azure"
+    ],
+    "relevant_years": 3,
+    "education_field": "Software Engineering",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

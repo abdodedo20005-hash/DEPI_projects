@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_059",
+  "file": "cv_059.docx",
+  "target_job": "frontend_developer",
+  "pool": "edge",
+  "language": "mixed",
+  "format": "docx",
+  "quality_label": "career_changer",
+  "planted_pii": {
+    "name": "حسن ناصر",
+    "email": "hassan.nasser32@example.com",
+    "phone": "01000004432",
+    "governorate": "الدقهلية",
+    "dob": "16/05/1996",
+    "gender": "male",
+    "university": "جامعة القاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "State Management",
+      "Git",
+      "TypeScript",
+      "Microsoft Office",
+      "HTML and CSS",
+      "Teamwork"
+    ],
+    "evidence_skills": [
+      "Git",
+      "TypeScript",
+      "HTML and CSS",
+      "State Management"
+    ],
+    "relevant_years": 3,
+    "education_field": "Tourism",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Completed"
+  }
+}

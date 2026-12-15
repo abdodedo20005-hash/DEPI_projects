@@ -1,0 +1,45 @@
+{
+  "cv_id": "cv_003",
+  "file": "cv_003.pdf",
+  "target_job": "data_analyst",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Aya Zaki",
+    "email": "aya.zaki41@example.com",
+    "phone": "01000078041",
+    "governorate": "Gharbia",
+    "dob": "03/10/2001",
+    "gender": "female",
+    "university": "Ain Shams University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Big Data",
+      "Blockchain",
+      "A/B Testing",
+      "Google Sheets",
+      "Data Studio",
+      "Power BI",
+      "Pandas",
+      "Agile",
+      "Microsoft Excel",
+      "PostgreSQL",
+      "Descriptive Statistics",
+      "hypothesis testing",
+      "SQL",
+      "ETL",
+      "GA4",
+      "Digital Transformation"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Commerce",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

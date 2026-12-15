@@ -1,0 +1,4 @@
+# Test and build tooling: installed on top of the runtime requirements, never into the app image.
+-r requirements.txt
+pytest==9.2.0
+reportlab==4.5.1     # builds data/handbook/hr_handbook.pdf, and the PDF fixture in tests/ingest/test_hardening_ingest.py

@@ -1,0 +1,46 @@
+{
+  "cv_id": "cv_027",
+  "file": "cv_027.pdf",
+  "target_job": "ml_engineer",
+  "pool": "dev",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Salma Badawi",
+    "email": "salma.badawi31@example.com",
+    "phone": "01000090431",
+    "governorate": "Qalyubia",
+    "dob": "27/02/2000",
+    "gender": "female",
+    "university": "Mansoura University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Big Data",
+      "NumPy",
+      "prompt engineering",
+      "Azure",
+      "scikit-learn",
+      "Blockchain",
+      "model training",
+      "Kubernetes",
+      "Agile",
+      "FastAPI",
+      "Cloud Computing",
+      "Docker",
+      "GitHub",
+      "Spark",
+      "PyTorch",
+      "CI/CD for ML",
+      "Deep Learning Frameworks"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 4,
+    "education_field": "Software Engineering",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

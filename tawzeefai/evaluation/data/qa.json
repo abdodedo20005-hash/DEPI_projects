@@ -1,0 +1,620 @@
+[
+  {
+    "q_id": "qa_01",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "How many annual leave days do I get?",
+    "answerable": true,
+    "key_facts": [
+      "21 working days",
+      "30 working days",
+      "10 years of service"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_02",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "لو خلّصت أيام الإجازة المرضية يحصل إيه؟",
+    "answerable": true,
+    "key_facts": [
+      "annual leave balance"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_03",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "Can I get paid leave for Hajj?",
+    "answerable": true,
+    "key_facts": [
+      "30 calendar days",
+      "after 5 years of service"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 5
+  },
+  {
+    "q_id": "qa_04",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "فترة الإخطار قبل الاستقالة كام يوم؟",
+    "answerable": true,
+    "key_facts": [
+      "30 days",
+      "60 days for managers"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 15
+  },
+  {
+    "q_id": "qa_05",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "What are the disciplinary steps?",
+    "answerable": true,
+    "key_facts": [
+      "verbal warning",
+      "final written warning"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 14
+  },
+  {
+    "q_id": "qa_06",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "فيه عيدية؟ وقدها إيه؟",
+    "answerable": true,
+    "key_facts": [
+      "half a month",
+      "Eid al-Fitr and Eid al-Adha"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 6
+  },
+  {
+    "q_id": "qa_07",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "How often are performance reviews held?",
+    "answerable": true,
+    "key_facts": [
+      "June and December",
+      "1 to 5"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 9
+  },
+  {
+    "q_id": "qa_08",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "لو عندي تضارب مصالح أبلّغ امتى؟",
+    "answerable": true,
+    "key_facts": [
+      "within 7 days"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 12
+  },
+  {
+    "q_id": "qa_09",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "Who is eligible for the annual bonus?",
+    "answerable": true,
+    "key_facts": [
+      "at least 6 months of service",
+      "December 31"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 6
+  },
+  {
+    "q_id": "qa_10",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "إزاي أقدّم شكوى؟ وبترد عليها امتى؟",
+    "answerable": true,
+    "key_facts": [
+      "5 working days",
+      "10 working days"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 14
+  },
+  {
+    "q_id": "qa_11",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "By what time must I report an absence?",
+    "answerable": true,
+    "key_facts": [
+      "before 10:00"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 2
+  },
+  {
+    "q_id": "qa_12",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "التأمينات الاجتماعية بتبدأ امتى؟",
+    "answerable": true,
+    "key_facts": [
+      "first day of employment"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 8
+  },
+  {
+    "q_id": "qa_13",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "key_facts": [
+      "4 months",
+      "three times"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_14",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "لو غبت من غير سبب يحصل إيه؟",
+    "answerable": true,
+    "key_facts": [
+      "Three consecutive days"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 14
+  },
+  {
+    "q_id": "qa_15",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "Do I have to repay training costs if I resign?",
+    "answerable": true,
+    "key_facts": [
+      "within 12 months",
+      "repay the course fee"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 10
+  },
+  {
+    "q_id": "qa_16",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "فيه مقابلة خروج؟ وامتى؟",
+    "answerable": true,
+    "key_facts": [
+      "last week of employment"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 15
+  },
+  {
+    "q_id": "qa_17",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "How much is the life insurance coverage?",
+    "answerable": true,
+    "key_facts": [
+      "24 times"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 8
+  },
+  {
+    "q_id": "qa_18",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "فترة الاختبار كام شهر؟ والإخطار خلالها كام يوم؟",
+    "answerable": true,
+    "key_facts": [
+      "3 months",
+      "7 days written notice"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 9
+  },
+  {
+    "q_id": "qa_19",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "How does casual leave work?",
+    "answerable": true,
+    "key_facts": [
+      "6 days per year",
+      "2 consecutive days"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_20",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "باخد كام من مرتبي وأنا في إجازة مرضية؟",
+    "answerable": true,
+    "key_facts": [
+      "first 5 days",
+      "75%"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_21",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "When do I get my final settlement after leaving?",
+    "answerable": true,
+    "key_facts": [
+      "within 14 days",
+      "equipment is returned"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 15
+  },
+  {
+    "q_id": "qa_22",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "لو هاخد إجازة أكتر من 3 أيام لازم أقدّم قبلها بقد إيه؟",
+    "answerable": true,
+    "key_facts": [
+      "longer than 3 days",
+      "7 days in advance"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_23",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "When is salary paid?",
+    "answerable": true,
+    "key_facts": [
+      "25th of each month",
+      "bank transfer"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 6
+  },
+  {
+    "q_id": "qa_24",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "كام يوم إجازة مرضية في السنة؟",
+    "answerable": true,
+    "key_facts": [
+      "15 days per year",
+      "approved clinic"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_25",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "How many remote work days per week are allowed?",
+    "answerable": true,
+    "key_facts": [
+      "2 days per week",
+      "completing probation"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 3
+  },
+  {
+    "q_id": "qa_26",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "Will the company pay for my master's degree?",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_27",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "أقدر آخد إجازة سنة تفرّغ (sabbatical)؟",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_28",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "Does the company pay a childcare or nursery allowance?",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_29",
+    "split": "test",
+    "type": "policy",
+    "lang": "ar",
+    "question": "فيه إجازة لتبنّي طفل؟",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_30",
+    "split": "test",
+    "type": "policy",
+    "lang": "en",
+    "question": "Does the company provide a company car?",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_31",
+    "split": "dev",
+    "type": "policy",
+    "lang": "en",
+    "question": "How many unused leave days can I carry over to next year?",
+    "answerable": true,
+    "key_facts": [
+      "Up to 7 unused",
+      "March 31"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_32",
+    "split": "dev",
+    "type": "policy",
+    "lang": "ar",
+    "question": "بونص الأداء السنوي كام وبيتصرف امتى؟",
+    "answerable": true,
+    "key_facts": [
+      "0 to 3 months",
+      "paid in January"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 6
+  },
+  {
+    "q_id": "qa_33",
+    "split": "dev",
+    "type": "policy",
+    "lang": "en",
+    "question": "How much is the referral bonus?",
+    "answerable": true,
+    "key_facts": [
+      "EGP 5,000",
+      "completes probation"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 6
+  },
+  {
+    "q_id": "qa_34",
+    "split": "dev",
+    "type": "policy",
+    "lang": "ar",
+    "question": "الموظف الجديد يقدر ياخد إجازة سنوية بعد قد إيه؟",
+    "answerable": true,
+    "key_facts": [
+      "6 months of continuous service"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 4
+  },
+  {
+    "q_id": "qa_35",
+    "split": "dev",
+    "type": "policy",
+    "lang": "en",
+    "question": "How is overtime paid?",
+    "answerable": true,
+    "key_facts": [
+      "1.5 times",
+      "2 times"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 7
+  },
+  {
+    "q_id": "qa_36",
+    "split": "dev",
+    "type": "policy",
+    "lang": "ar",
+    "question": "آخر ميعاد لتقديم المصروفات امتى؟",
+    "answerable": true,
+    "key_facts": [
+      "within 30 days",
+      "above EGP 1,000"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 11
+  },
+  {
+    "q_id": "qa_37",
+    "split": "dev",
+    "type": "policy",
+    "lang": "en",
+    "question": "What should I do if a client gives me an expensive gift?",
+    "answerable": true,
+    "key_facts": [
+      "more than EGP 500",
+      "declared to HR"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 12
+  },
+  {
+    "q_id": "qa_38",
+    "split": "dev",
+    "type": "policy",
+    "lang": "ar",
+    "question": "ميزانية التدريب السنوية للموظف كام؟",
+    "answerable": true,
+    "key_facts": [
+      "EGP 10,000",
+      "approved by the line manager before enrollment"
+    ],
+    "source_doc": "hr_handbook.pdf",
+    "source_page": 10
+  },
+  {
+    "q_id": "qa_39",
+    "split": "dev",
+    "type": "policy",
+    "lang": "en",
+    "question": "Is there a relocation allowance if I move to another city?",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_40",
+    "split": "dev",
+    "type": "policy",
+    "lang": "ar",
+    "question": "اشتراك الجيم متغطّي؟",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "q_id": "qa_101",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "Which role builds dashboards in Power BI or Tableau and writes SQL for management reporting?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "data_analyst"
+  },
+  {
+    "q_id": "qa_102",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "I am strong in statistics and A/B testing but I do not deploy models. Which role fits me?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "data_scientist"
+  },
+  {
+    "q_id": "qa_103",
+    "split": "test",
+    "type": "job",
+    "lang": "ar",
+    "question": "أنهي وظيفة بتتطلب PyTorch ومعاها نشر الموديلات بـ Docker وMLflow؟",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "ml_engineer"
+  },
+  {
+    "q_id": "qa_104",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "Which role builds applications on top of LLM APIs using RAG and vector databases?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "ai_engineer"
+  },
+  {
+    "q_id": "qa_105",
+    "split": "test",
+    "type": "job",
+    "lang": "ar",
+    "question": "أنهي وظيفة بتحتاج Hugging Face ومعالجة النصوص العربية زي AraBERT؟",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "nlp_engineer"
+  },
+  {
+    "q_id": "qa_106",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "Which role needs OpenCV and object detection models such as YOLO?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "computer_vision_engineer"
+  },
+  {
+    "q_id": "qa_107",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "Which role is responsible for Airflow pipelines and data warehouse modeling such as star schema?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "data_engineer"
+  },
+  {
+    "q_id": "qa_108",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "Which role designs cloud networks (VPC, IAM) and provisions them with Terraform, focused on architecture?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "cloud_engineer"
+  },
+  {
+    "q_id": "qa_109",
+    "split": "test",
+    "type": "job",
+    "lang": "ar",
+    "question": "أنهي وظيفة بتحتاج Selenium أو Cypress وPostman لاختبار الـ API؟",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "qa_automation_engineer"
+  },
+  {
+    "q_id": "qa_110",
+    "split": "test",
+    "type": "job",
+    "lang": "en",
+    "question": "Which role requires a master's degree and a record of peer-reviewed research papers?",
+    "answerable": true,
+    "key_facts": [],
+    "expected_job_id": "ai_research_scientist"
+  }
+]

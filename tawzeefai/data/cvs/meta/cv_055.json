@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_055",
+  "file": "cv_055.pdf",
+  "target_job": "frontend_developer",
+  "pool": "test",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "missing_mandatory",
+  "planted_pii": {
+    "name": "ياسمين سليمان",
+    "email": "yasmin.soliman77@example.com",
+    "phone": "01000014477",
+    "governorate": "الشرقية",
+    "dob": "21/09/2002",
+    "gender": "female",
+    "university": "جامعة حلوان"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Microsoft Office",
+      "Problem Solving",
+      "HTML and CSS",
+      "Consuming REST APIs",
+      "Frontend Testing",
+      "React"
+    ],
+    "evidence_skills": [
+      "HTML and CSS",
+      "React",
+      "Consuming REST APIs",
+      "Frontend Testing"
+    ],
+    "relevant_years": 2,
+    "education_field": "Multimedia",
+    "n_projects": 1,
+    "missing_mandatory": "JavaScript or TypeScript",
+    "marital_status": "Married",
+    "military_status": ""
+  }
+}

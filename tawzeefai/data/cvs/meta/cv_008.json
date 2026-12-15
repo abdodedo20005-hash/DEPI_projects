@@ -1,0 +1,45 @@
+{
+  "cv_id": "cv_008",
+  "file": "cv_008.pdf",
+  "target_job": "data_analyst",
+  "pool": "test",
+  "language": "en",
+  "format": "pdf",
+  "quality_label": "keyword_stuffed",
+  "planted_pii": {
+    "name": "Hagar Mansour",
+    "email": "hagar.mansour40@example.com",
+    "phone": "01000032640",
+    "governorate": "Alexandria",
+    "dob": "13/12/2002",
+    "gender": "female",
+    "university": "American University in Cairo"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "Pandas",
+      "Tableau",
+      "Blockchain",
+      "Agile",
+      "data cleaning pipelines",
+      "Google Analytics",
+      "A/B Testing",
+      "Descriptive Statistics",
+      "Excel",
+      "PostgreSQL",
+      "Digital Transformation",
+      "Power BI",
+      "Microsoft Excel",
+      "SQL Server",
+      "hypothesis testing",
+      "Big Data"
+    ],
+    "evidence_skills": [],
+    "relevant_years": 3,
+    "education_field": "Business Information Systems",
+    "n_projects": 0,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

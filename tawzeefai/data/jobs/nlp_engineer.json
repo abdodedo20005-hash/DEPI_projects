@@ -1,0 +1,122 @@
+{
+  "job_id": "nlp_engineer",
+  "title": "NLP Engineer",
+  "title_ar": "مهندس معالجة لغات طبيعية",
+  "department": "AI Engineering",
+  "seniority": "mid",
+  "min_years": 3,
+  "education": {
+    "level": "bachelor",
+    "fields": [
+      "Computer Science",
+      "Software Engineering",
+      "Computer Engineering",
+      "Information Systems",
+      "Data Science",
+      "Linguistics (computational)"
+    ],
+    "required": false
+  },
+  "must_have": [
+    {
+      "skill": "Python",
+      "aliases": [
+        "NLTK",
+        "spaCy"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "NLP Fundamentals",
+      "aliases": [
+        "tokenization",
+        "text classification",
+        "named entity recognition",
+        "sentiment analysis",
+        "embeddings"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Transformers and Hugging Face",
+      "aliases": [
+        "BERT",
+        "Hugging Face Transformers",
+        "fine-tuning",
+        "sequence classification"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Deep Learning Frameworks",
+      "aliases": [
+        "PyTorch",
+        "TensorFlow",
+        "Keras"
+      ],
+      "mandatory": true
+    },
+    {
+      "skill": "Text Model Evaluation",
+      "aliases": [
+        "F1 score",
+        "BLEU",
+        "ROUGE",
+        "error analysis"
+      ],
+      "mandatory": false
+    }
+  ],
+  "nice_to_have": [
+    {
+      "skill": "Arabic NLP",
+      "aliases": [
+        "AraBERT",
+        "CAMeL Tools",
+        "Farasa",
+        "Arabic dialects",
+        "Egyptian Arabic"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Speech Recognition",
+      "aliases": [
+        "ASR",
+        "Whisper",
+        "speech-to-text"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Model Compression",
+      "aliases": [
+        "quantization",
+        "distillation",
+        "ONNX"
+      ],
+      "mandatory": false
+    },
+    {
+      "skill": "Information Extraction",
+      "aliases": [
+        "relation extraction",
+        "document parsing"
+      ],
+      "mandatory": false
+    }
+  ],
+  "responsibilities": [
+    "Train and fine-tune language models for classification, extraction and search",
+    "Prepare and clean large text datasets, including Arabic and mixed-language text",
+    "Evaluate models with proper metrics and error analysis",
+    "Deploy NLP models behind APIs with acceptable latency"
+  ],
+  "description_text": "We are looking for an NLP Engineer to build language understanding systems for Arabic and English text. You will prepare text corpora, fine-tune transformer models for tasks like classification, entity extraction and semantic search, and evaluate them with the right metrics. Experience with Arabic and Egyptian dialect text is valuable. Compared with the AI Engineer role, the focus here is on training and adapting models and on linguistic data quality, rather than on assembling applications around hosted model APIs.",
+  "tier": "catalog",
+  "confusable_with": [
+    "ai_engineer",
+    "ai_research_scientist",
+    "data_scientist"
+  ]
+}

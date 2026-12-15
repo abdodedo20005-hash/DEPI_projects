@@ -1,0 +1,36 @@
+{
+  "cv_id": "cv_004",
+  "file": "cv_004.docx",
+  "target_job": "data_analyst",
+  "pool": "dev",
+  "language": "mixed",
+  "format": "docx",
+  "quality_label": "weak",
+  "planted_pii": {
+    "name": "دينا رمضان",
+    "email": "dina.ramadan38@example.com",
+    "phone": "01000039038",
+    "governorate": "الشرقية",
+    "dob": "10/08/2004",
+    "gender": "female",
+    "university": "الجامعة الأمريكية بالقاهرة"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "statistics basics",
+      "SQL",
+      "Microsoft Office",
+      "Teamwork"
+    ],
+    "evidence_skills": [
+      "SQL",
+      "statistics basics"
+    ],
+    "relevant_years": 1,
+    "education_field": "Arts",
+    "n_projects": 0,
+    "missing_mandatory": "Data Visualization",
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}

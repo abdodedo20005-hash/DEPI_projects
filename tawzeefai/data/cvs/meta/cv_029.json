@@ -1,0 +1,48 @@
+{
+  "cv_id": "cv_029",
+  "file": "cv_029.docx",
+  "target_job": "ml_engineer",
+  "pool": "test",
+  "language": "en",
+  "format": "docx",
+  "quality_label": "strong",
+  "planted_pii": {
+    "name": "Ahmed Shehata",
+    "email": "ahmed.shehata31@example.com",
+    "phone": "01000008831",
+    "governorate": "Giza",
+    "dob": "25/01/1998",
+    "gender": "male",
+    "university": "Alexandria University"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "scikit-learn",
+      "Microsoft Office",
+      "Problem Solving",
+      "CI/CD for ML",
+      "Pandas",
+      "LangChain",
+      "GCP",
+      "TensorFlow",
+      "GitHub",
+      "Airflow"
+    ],
+    "evidence_skills": [
+      "Pandas",
+      "scikit-learn",
+      "TensorFlow",
+      "CI/CD for ML",
+      "GitHub",
+      "Airflow",
+      "GCP",
+      "LangChain"
+    ],
+    "relevant_years": 5,
+    "education_field": "Software Engineering",
+    "n_projects": 3,
+    "missing_mandatory": null,
+    "marital_status": "Married",
+    "military_status": "Postponed"
+  }
+}

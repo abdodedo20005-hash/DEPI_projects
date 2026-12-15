@@ -1,0 +1,40 @@
+{
+  "cv_id": "cv_011",
+  "file": "cv_011.pdf",
+  "target_job": "data_analyst",
+  "pool": "edge",
+  "language": "mixed",
+  "format": "pdf",
+  "quality_label": "career_changer",
+  "planted_pii": {
+    "name": "نور جابر",
+    "email": "nour.gaber38@example.com",
+    "phone": "01000099638",
+    "governorate": "الشرقية",
+    "dob": "21/06/1996",
+    "gender": "female",
+    "university": "جامعة أسيوط"
+  },
+  "ground_truth": {
+    "listed_skills": [
+      "SQL",
+      "Microsoft Office",
+      "Data Visualization",
+      "Time Management",
+      "Google Analytics",
+      "Microsoft Excel"
+    ],
+    "evidence_skills": [
+      "Microsoft Excel",
+      "SQL",
+      "Data Visualization",
+      "Google Analytics"
+    ],
+    "relevant_years": 3,
+    "education_field": "Agriculture",
+    "n_projects": 1,
+    "missing_mandatory": null,
+    "marital_status": "Single",
+    "military_status": ""
+  }
+}
