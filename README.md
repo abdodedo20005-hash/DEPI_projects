@@ -10,4 +10,4 @@ This repository holds two separate DEPI projects, one folder each. They share no
 Each folder has its own README with the full setup steps, the tests and the evaluation commands.
 
 **Single archive for submission:** `DEPI_Projects_Submission.zip` in this root holds both projects, in the two folders `ShopAgent-AI/` and `tawzeefai/`. It contains no `.git`, no caches and no virtual environments, and it adds nothing that is not already in those two folders.
-DEPI_Projects_Submission.zip`، جواه المشروعين في فولدرين، وكل فولدر جواه README بخطوات التشغيل والاختبارات.
+
